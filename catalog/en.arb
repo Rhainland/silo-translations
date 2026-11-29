@@ -14840,6 +14840,10 @@
   "@error.field.password_too_short": {
     "description": "Error shown next to or about a new-password field when the server reports the field-error code `password_too_short`, for a new password shorter than the minimum length in the server's password policy. Clients show it instead of the server's English detail in a translated interface."
   },
+  "error.field.reordered_series": "This series uses its own episode order. Reset the whole series instead of one season or episode.",
+  "@error.field.reordered_series": {
+    "description": "Error shown about a Reset to Provider request when the server reports the field-error code `reordered_series`: the admin reset one season or episode of a series that uses its own episode order, which only a reset of the whole series can do. Clients show it instead of the server's English detail in a translated interface."
+  },
   "error.field.required": "This is required.",
   "@error.field.required": {
     "description": "Error shown next to or about one request field when the server reports the field-error code `required`. Clients show it instead of the server's English detail in a translated interface."
@@ -68980,9 +68984,9 @@
       "web"
     ]
   },
-  "web.admin.common.libraryEditor.metadata.episodeOrderOverride": "Any show can override this from its page: Manage → Episode order.",
+  "web.admin.common.libraryEditor.metadata.episodeOrderOverride": "Any show can override this from its page: Manage → Episode Order.",
   "@web.admin.common.libraryEditor.metadata.episodeOrderOverride": {
-    "description": "Web admin, library editor dialog, under Episode order. Manage → Episode order names a menu path on a show's page.",
+    "description": "Web admin, library editor dialog, under Episode order. Manage → Episode Order names a menu path on a show's page; Episode Order is the menu entry web.detail.actions.episodeOrder.",
     "x-platforms": [
       "web"
     ]
@@ -142829,13 +142833,6 @@
       }
     }
   },
-  "web.detail.actions.arrangeSeries": "Arrange Series",
-  "@web.detail.actions.arrangeSeries": {
-    "description": "Web, series page: Manage menu entry that opens the Arrange series dialog, where the series' episode order and season layout are chosen and seasons arranged (admins and metadata curators).",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.detail.actions.browseSeries": "Browse Series",
   "@web.detail.actions.browseSeries": {
     "description": "Web: primary button on a series page when no episode can be played; scrolls to the episode list.",
@@ -142860,6 +142857,13 @@
   "web.detail.actions.editMetadata": "Edit Metadata",
   "@web.detail.actions.editMetadata": {
     "description": "Web: admin or curator action in the Manage submenu of a detail page's More menu; opens the metadata editor for this item.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.actions.episodeOrder": "Episode Order",
+  "@web.detail.actions.episodeOrder": {
+    "description": "Web, series page: Manage menu entry that opens the Episode order dialog, where the series' episode order and season layout are chosen and seasons arranged (admins and metadata curators). Title Case like the menu's other entries.",
     "x-platforms": [
       "web"
     ]
@@ -152054,6 +152058,13 @@
       "web"
     ]
   },
+  "web.item.arrangeSeasons.conflictInline": "Someone else changed this series' seasons since you opened them. Save again to replace their changes, or start over.",
+  "@web.item.arrangeSeasons.conflictInline": {
+    "description": "Web, season arranger: warning shown when saving failed because another admin saved the series' order or seasons in the meantime. The arranger keeps the admin's seasons.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.item.arrangeSeasons.custom": "Custom",
   "@web.item.arrangeSeasons.custom": {
     "description": "Web, season arranger: marks a title or description the admin wrote.",
@@ -152312,13 +152323,6 @@
       "web"
     ]
   },
-  "web.item.arrangeSeasons.posterAdded": "Poster added",
-  "@web.item.arrangeSeasons.posterAdded": {
-    "description": "Web, season arranger: toast after a poster upload. It is saved with the seasons.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.item.arrangeSeasons.posterFailed": "Couldn't upload the poster. Use a JPEG, PNG or WebP image of at most 10 MB.",
   "@web.item.arrangeSeasons.posterFailed": {
     "description": "Web, season arranger: toast when a poster upload failed.",
@@ -152364,28 +152368,6 @@
   "web.item.arrangeSeasons.save": "Save seasons",
   "@web.item.arrangeSeasons.save": {
     "description": "Web, season arranger: button that saves the seasons.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.item.arrangeSeasons.saved": "Saved {count, plural, one {# season} other {# seasons}} for {title}",
-  "@web.item.arrangeSeasons.saved": {
-    "description": "Web, toast after saving arranged seasons. {title} is the show's title.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "title": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.item.arrangeSeasons.savedBody": "Silo is renumbering the episodes. Watch history stays with each episode.",
-  "@web.item.arrangeSeasons.savedBody": {
-    "description": "Web, toast after saving arranged seasons: explanation.",
     "x-platforms": [
       "web"
     ]
@@ -153235,21 +153217,21 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.applied": "Reordering {title}",
-  "@web.item.episodeOrder.applied": {
-    "description": "Web, toast after saving an episode order. {title} is the show's title.",
+  "web.item.episodeOrder.appliedBody": "Silo is renumbering the episodes. Watch history stays with each episode.",
+  "@web.item.episodeOrder.appliedBody": {
+    "description": "Web, toast after saving an episode order: explanation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.appliedDone": "Renumbered {title}",
+  "@web.item.episodeOrder.appliedDone": {
+    "description": "Web: notification when the refresh that applies a saved episode order or arrangement finished. {title} is the series' title.",
     "placeholders": {
       "title": {
         "type": "String"
       }
     },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.item.episodeOrder.appliedBody": "Silo is renumbering the episodes. Watch history stays with each episode.",
-  "@web.item.episodeOrder.appliedBody": {
-    "description": "Web, toast after saving an episode order: explanation.",
     "x-platforms": [
       "web"
     ]
@@ -153261,9 +153243,26 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.arrange": "Arrange seasons",
-  "@web.item.episodeOrder.arrange": {
-    "description": "Web, Episode order dialog: button that opens the season arranger for the custom layout.",
+  "web.item.episodeOrder.applyFailed": "The order is saved, but renumbering {title} failed. Refresh the series to try again.",
+  "@web.item.episodeOrder.applyFailed": {
+    "description": "Web: error notification when the refresh that applies a saved episode order or arrangement failed. {title} is the series' title.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.applying": "Renumbering {title}…",
+  "@web.item.episodeOrder.applying": {
+    "description": "Web: progress notification while the refresh that applies a saved episode order or arrangement runs. {title} is the series' title.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -153282,9 +153281,9 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.conflict": "Someone else changed this series' episode order. Reopen the dialog to see it.",
-  "@web.item.episodeOrder.conflict": {
-    "description": "Web, toast when the episode order was changed by someone else since the dialog opened.",
+  "web.item.episodeOrder.conflictInline": "Someone else changed this series' episode order since you opened it. Review your choice, then apply again to replace it.",
+  "@web.item.episodeOrder.conflictInline": {
+    "description": "Web, Episode order dialog: warning shown in the dialog when applying failed because another admin saved the order in the meantime. The dialog keeps the admin's choice.",
     "x-platforms": [
       "web"
     ]
@@ -153303,9 +153302,28 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.files.fit": "{matched}/{total} matched",
+  "web.item.episodeOrder.discardBody": "The series keeps its current episode order.",
+  "@web.item.episodeOrder.discardBody": {
+    "description": "Web, Episode order dialog: body of the Discard your changes? confirmation when the admin closes the dialog with an order chosen but not applied.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.files.compact": "File naming: {naming}",
+  "@web.item.episodeOrder.files.compact": {
+    "description": "Web, Episode order dialog: a link in place of the File naming picker when every file fits; selecting it shows the picker. {naming} names the order the files follow, for example TVDB aired order.",
+    "placeholders": {
+      "naming": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.files.fit": "{matched} of {total} files placed",
   "@web.item.episodeOrder.files.fit": {
-    "description": "Web, Episode order dialog: next to a file naming option, how many of the show's files its episode numbers match, for example 12/14 matched.",
+    "description": "Web, Episode order dialog: badge next to the chosen order and each file naming option: how many of the show's files land on an episode, for example 12 of 14 files placed.",
     "placeholders": {
       "matched": {
         "type": "int"
@@ -153318,9 +153336,9 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.files.fitsAll": "All files matched",
+  "web.item.episodeOrder.files.fitsAll": "Every file placed",
   "@web.item.episodeOrder.files.fitsAll": {
-    "description": "Web, Episode order dialog: mark next to a file naming option whose episode numbers match every file of the show.",
+    "description": "Web, Episode order dialog: badge next to the chosen order or a file naming option when every file of the show lands on an episode.",
     "x-platforms": [
       "web"
     ]
@@ -153335,6 +153353,28 @@
   "web.item.episodeOrder.files.label": "File naming",
   "@web.item.episodeOrder.files.label": {
     "description": "Web, Episode order dialog: label of the choice of the order the show's file names follow.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.files.order": "Same as the episode order",
+  "@web.item.episodeOrder.files.order": {
+    "description": "Web, Episode order dialog: File naming option for files named in the order chosen above itself (for example S02E05 is season 2, episode 5 of that DVD order), rather than in a provider's default order.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.files.titlesMatch": "{matches} of {titled} file titles match",
+  "@web.item.episodeOrder.files.titlesMatch": {
+    "description": "Web, Episode order dialog: under the chosen order, how many of the files whose names carry an episode title name the episode they land on, for example 58 of 60 file titles match.",
+    "placeholders": {
+      "matches": {
+        "type": "int"
+      },
+      "titled": {
+        "type": "int"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -153360,7 +153400,7 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.kind.absolute": "Absolute",
+  "web.item.episodeOrder.kind.absolute": "Continuous numbering",
   "@web.item.episodeOrder.kind.absolute": {
     "description": "Web, Episode order dialog: kind of an episode order (one continuous numbering), in the Order picker.",
     "x-platforms": [
@@ -153416,7 +153456,7 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.layout.absolute": "Absolute",
+  "web.item.episodeOrder.layout.absolute": "One season",
   "@web.item.episodeOrder.layout.absolute": {
     "description": "Web, Episode order dialog: layout option that numbers every episode in one season.",
     "x-platforms": [
@@ -153430,7 +153470,7 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.layout.custom": "Custom",
+  "web.item.episodeOrder.layout.custom": "Arrange myself",
   "@web.item.episodeOrder.layout.custom": {
     "description": "Web, episode order dialog: layout switch option where the admin arranges the seasons by hand.",
     "x-platforms": [
@@ -153451,7 +153491,7 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.layout.seasons": "Seasons",
+  "web.item.episodeOrder.layout.seasons": "Provider seasons",
   "@web.item.episodeOrder.layout.seasons": {
     "description": "Web, episode order dialog: layout switch option that keeps the seasons as the order lists them.",
     "x-platforms": [
@@ -153511,7 +153551,7 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.order.helpLibrary": "Pick TVDB or TMDB above to choose another order.",
+  "web.item.episodeOrder.order.helpLibrary": "Pick TVDB or TMDB under Source to choose another order.",
   "@web.item.episodeOrder.order.helpLibrary": {
     "description": "Web, Episode order dialog: help under the Order picker while the show follows the library default.",
     "x-platforms": [
@@ -153573,17 +153613,9 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.preview.files": "{matched}/{total, plural, one {# file} other {# files}} matched",
-  "@web.item.episodeOrder.preview.files": {
-    "description": "Web, Episode order dialog: how many of the show's files the previewed order places.",
-    "placeholders": {
-      "matched": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    },
+  "web.item.episodeOrder.preview.hideFiles": "Hide files",
+  "@web.item.episodeOrder.preview.hideFiles": {
+    "description": "Web, Episode order dialog: button in the warning about files that don't fit; hides their names again.",
     "x-platforms": [
       "web"
     ]
@@ -153595,27 +153627,12 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.preview.moreFiles": "{names} and {count, plural, one {# more} other {# more}}",
+  "web.item.episodeOrder.preview.moreFiles": "{count, plural, one {and # more} other {and # more}}",
   "@web.item.episodeOrder.preview.moreFiles": {
-    "description": "Web, Episode order dialog: a list of file names cut short. {names} is up to three file names; count is how many more there are.",
+    "description": "Web, Episode order dialog: last line of the list of files that don't fit, for the files the list leaves out.",
     "placeholders": {
-      "names": {
-        "type": "String"
-      },
       "count": {
         "type": "int"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.item.episodeOrder.preview.onDisk": "{count} on disk",
-  "@web.item.episodeOrder.preview.onDisk": {
-    "description": "Web, Episode order dialog: in the season picker, how many of the season's episodes have a file.",
-    "placeholders": {
-      "count": {
-        "type": "String"
       }
     },
     "x-platforms": [
@@ -153634,25 +153651,44 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.preview.unmatchedBody": "{count, plural, one {{files} names an episode this order doesn't have. It stays} other {{files} name episodes this order doesn't have. They stay}} unplaced until the file naming or the order changes.",
-  "@web.item.episodeOrder.preview.unmatchedBody": {
-    "description": "Web, Episode order dialog: warning text. {files} is a list of up to three file names, maybe followed by how many more; {count} is how many files that is.",
+  "web.item.episodeOrder.preview.showFiles": "Show files",
+  "@web.item.episodeOrder.preview.showFiles": {
+    "description": "Web, Episode order dialog: button in the warning about files that don't fit; shows their names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.preview.specialsCount": "{count, plural, one {# special} other {# specials}}",
+  "@web.item.episodeOrder.preview.specialsCount": {
+    "description": "Web, Episode order dialog: count of the show's special episodes (season 0), beside the season and episode counts.",
     "placeholders": {
       "count": {
         "type": "int"
-      },
-      "files": {
-        "type": "String"
       }
     },
     "x-platforms": [
       "web"
     ]
   },
-  "web.item.episodeOrder.preview.unmatchedTitle": "{count, plural, one {# file doesn't fit this order} other {# files don't fit this order}}",
+  "web.item.episodeOrder.preview.unmatchedTitle": "{count, plural, one {# file doesn't fit this order and won't be linked} other {# files don't fit this order and won't be linked}}",
   "@web.item.episodeOrder.preview.unmatchedTitle": {
-    "description": "Web, Episode order dialog: warning title when files name episodes the order does not have.",
+    "description": "Web, Episode order dialog: warning title when files name episodes the chosen order does not have; those files link to no episode.",
     "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.preview.withFile": "{linked} of {count, plural, one {# episode has a file} other {# episodes have a file}}",
+  "@web.item.episodeOrder.preview.withFile": {
+    "description": "Web, Episode order dialog: how many of the episodes shown, in the whole show or one season, link to a file, for example 30 of 36 episodes have a file.",
+    "placeholders": {
+      "linked": {
+        "type": "int"
+      },
       "count": {
         "type": "int"
       }
@@ -153676,9 +153712,23 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.readOnlyHint": "To move episodes, split seasons or rename them, arrange the seasons yourself.",
+  "web.item.episodeOrder.readOnlyHint": "To move episodes, split seasons or rename them, choose Arrange myself.",
   "@web.item.episodeOrder.readOnlyHint": {
-    "description": "Web, episode order dialog: note above the read-only Seasons and Absolute layouts, next to the Arrange seasons button that switches to the Custom layout.",
+    "description": "Web, Episode order dialog: hint above the read-only season layouts. Arrange myself is the layout option web.item.episodeOrder.layout.custom.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.refreshSeries": "Refresh series",
+  "@web.item.episodeOrder.refreshSeries": {
+    "description": "Web, Episode order dialog: button that starts a metadata refresh of the series, which renumbers its episodes in the saved order.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.renumbering": "Renumbering…",
+  "@web.item.episodeOrder.renumbering": {
+    "description": "Web, series page: shown in place of the episode order note's Change link while a saved order renumbers the series.",
     "x-platforms": [
       "web"
     ]
@@ -153686,6 +153736,13 @@
   "web.item.episodeOrder.saveFailed": "Couldn't save the episode order.",
   "@web.item.episodeOrder.saveFailed": {
     "description": "Web, toast when saving an episode order failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.savedNotApplied": "The episode order is saved, but renumbering didn't start.",
+  "@web.item.episodeOrder.savedNotApplied": {
+    "description": "Web, Episode order dialog: warning when the server stored the order but could not start the refresh that renumbers the episodes. Shown with the Refresh series button.",
     "x-platforms": [
       "web"
     ]
@@ -153750,7 +153807,7 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.summaryAbsolute": "{order} · Absolute",
+  "web.item.episodeOrder.summaryAbsolute": "{order} · one season",
   "@web.item.episodeOrder.summaryAbsolute": {
     "description": "Web, series page: the episode order summary with the absolute layout. {order} names the order.",
     "placeholders": {
@@ -153762,7 +153819,7 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.summaryCustom": "{order} · Custom seasons",
+  "web.item.episodeOrder.summaryCustom": "{order} · arranged by hand",
   "@web.item.episodeOrder.summaryCustom": {
     "description": "Web, series page: the episode order summary with arranged seasons. {order} names the order they start from.",
     "placeholders": {
@@ -153801,9 +153858,21 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.title": "Arrange series",
+  "web.item.episodeOrder.title": "Episode order",
   "@web.item.episodeOrder.title": {
     "description": "Web, series page: title of the Arrange series dialog, which picks the episode order and season layout and arranges seasons.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.unplacedShort": "{count, plural, one {# file won't be placed} other {# files won't be placed}}",
+  "@web.item.episodeOrder.unplacedShort": {
+    "description": "Web, Episode order dialog: note beside the Apply order button when some files fit no episode of the chosen order.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
     "x-platforms": [
       "web"
     ]
