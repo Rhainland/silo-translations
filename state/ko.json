@@ -10133,6 +10133,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "error.field.reordered_series": {
+    "source": "533436dfeac2e7a4",
+    "value": "380b9d41a86a193e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "error.field.required": {
     "source": "aad913bee8eae6b1",
     "value": "49452eff23848ada",
@@ -49184,6 +49190,42 @@
   "web.admin.common.libraryEditor.metadata.autoTranslateHelp": {
     "source": "465409b0832a465a",
     "value": "5b27469238fa91f9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.common.libraryEditor.metadata.episodeOrder": {
+    "source": "0eda3d53820510bb",
+    "value": "675d9916184c5dc7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.common.libraryEditor.metadata.episodeOrderChange": {
+    "source": "178cecfcfc71c0a0",
+    "value": "5ce120afd6616bed",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.common.libraryEditor.metadata.episodeOrderFallback": {
+    "source": "e9f4edf67776a3ed",
+    "value": "fa08fa2fda2db01a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.common.libraryEditor.metadata.episodeOrderHelp": {
+    "source": "405f89763f760c02",
+    "value": "515dc0625e87f030",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.common.libraryEditor.metadata.episodeOrderNoFallback": {
+    "source": "ad5a9c4f6aa78b4e",
+    "value": "a6927fd5287e3c9a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.common.libraryEditor.metadata.episodeOrderOverride": {
+    "source": "36bb2e12ac08c0f9",
+    "value": "9bb893d2042fb556",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -102365,6 +102407,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.detail.actions.episodeOrder": {
+    "source": "61ea5fae38c1d4fc",
+    "value": "675d9916184c5dc7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.detail.actions.favorite": {
     "source": "bd894e585b86f40a",
     "value": "063c9db5e3a8f778",
@@ -108725,6 +108773,312 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.item.arrangeSeasons.addSeason": {
+    "source": "60fb605cc941d342",
+    "value": "36167900b87377fb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.clear": {
+    "source": "ad7dadbb620de4d4",
+    "value": "c8dbc399b9247135",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.conflictInline": {
+    "source": "8c77bf6f7148cf3d",
+    "value": "5d68c3ad73042257",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.custom": {
+    "source": "60bb39abf57366eb",
+    "value": "eb613054f6c6a566",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.delete": {
+    "source": "8388dba60adc1687",
+    "value": "57e0bae564458822",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.deleteBody": {
+    "source": "2cb43cb9706113e3",
+    "value": "9cebee7d3b841a0f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.deleteConfirm": {
+    "source": "169e0b0f408e7e2e",
+    "value": "57e0bae564458822",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.deleteTitle": {
+    "source": "fb1435ebab127e1f",
+    "value": "d141b7008967c8fd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.descriptionLabel": {
+    "source": "4d9c7ddaf275dbbe",
+    "value": "8c3f651d3083e63d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.descriptionPlaceholder": {
+    "source": "76b3415a5c4d0a6a",
+    "value": "40b1ab5236578d89",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.discard": {
+    "source": "f9e34e0675e2bc4e",
+    "value": "8ea6dda9b86ce4e7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.discardBody": {
+    "source": "c431a833b7e810c6",
+    "value": "76891f64669568a8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.discardTitle": {
+    "source": "3616ff3e8948dac9",
+    "value": "46c028549e9c25d7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.drag": {
+    "source": "18d3cf1e77210002",
+    "value": "b6d227c551e78fd0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.dragMany": {
+    "source": "1cef3b9650cbe329",
+    "value": "088b3884d0c1c757",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.dragTip": {
+    "source": "bdd29154d90058f4",
+    "value": "445453c8d395cc56",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.empty": {
+    "source": "2d4a81918a8abb40",
+    "value": "ade12398519bdd8b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.episodeCount": {
+    "source": "301eba093f9cf761",
+    "value": "992fc2d23bf970fa",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.failed": {
+    "source": "ca1b1bb5976ee042",
+    "value": "d95ade10817d660e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.footer": {
+    "source": "ac1abdcffd087825",
+    "value": "05ad9791bf3de2eb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.from": {
+    "source": "e37e84de408b36c6",
+    "value": "a233e631f2589e03",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.fromProvider": {
+    "source": "d066bf0b9f99a0ac",
+    "value": "346b29b70f1cbcd1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.keepEditing": {
+    "source": "1254fb7e4c0c861f",
+    "value": "0120b5eb9a8d6f42",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.metaNoteSeasons": {
+    "source": "d50c24d4a82b7974",
+    "value": "33710ec78428ccb0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.moveTo": {
+    "source": "2c56b4b8df8dc149",
+    "value": "7dd1e4847bed0c57",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.moved": {
+    "source": "ef32e1f2485fb76a",
+    "value": "0d5e5b938bf7eac4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.newSeason": {
+    "source": "c226444e76317f18",
+    "value": "90d1685fabfd9d9d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.noEpisodes": {
+    "source": "9befa187849164b4",
+    "value": "5db988a2ccf7ae68",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.noFile": {
+    "source": "24e3fad527c4a387",
+    "value": "55c7961182264fae",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.none": {
+    "source": "a976f2dcb9276ef8",
+    "value": "72ea3d64ace5bc94",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.placedAutomatically": {
+    "source": "714c8fc8cb067d82",
+    "value": "c1768432f2b9b4ae",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.posterFailed": {
+    "source": "5e84a6c8567a6c76",
+    "value": "79cebaf70ea75f27",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.posterNone": {
+    "source": "6f1b8fb3514e192d",
+    "value": "2fa5153c9284f9a9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.posterRemove": {
+    "source": "9ede5742f2fa8c8a",
+    "value": "ab6625092d13f484",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.posterReplace": {
+    "source": "4dab12bd838b7f1b",
+    "value": "084c5a6dd787cccb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.posterUpload": {
+    "source": "bdafd747c749b152",
+    "value": "9b6bde16f4eb9085",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.rename": {
+    "source": "a94cf2a27e47b43e",
+    "value": "9994d358564bbf3d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.save": {
+    "source": "677fb449541e7f1f",
+    "value": "111d65fa298521fb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.seasonCount": {
+    "source": "53cd6179125fbce7",
+    "value": "ec2625e81bf50765",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.seasonTitled": {
+    "source": "1ee40461cec6d8a9",
+    "value": "716dc31b432d5cf3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.seasons": {
+    "source": "2b7ad71bdfdb33fe",
+    "value": "a3142392a362d1ea",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.seasonsHint": {
+    "source": "b5eef1bd792dcdd1",
+    "value": "d41c0abc3c50b161",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.select": {
+    "source": "3f497d2a10c585da",
+    "value": "c213c496440259b3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.selected": {
+    "source": "e80df13a913dbcea",
+    "value": "5212632a03c2cd10",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.specialsMeta": {
+    "source": "5bb58f64c6b6bc81",
+    "value": "07d0715401c423fc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.splitHere": {
+    "source": "6842783a65cff2d0",
+    "value": "35fe8c85e5c9718e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.splitTitle": {
+    "source": "f266d853118e0b7e",
+    "value": "cd286b43f873f23d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.startOver": {
+    "source": "e4344360afe8a32d",
+    "value": "865edb31b8bb3f22",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.startOverBody": {
+    "source": "df103e8cdd4c4acd",
+    "value": "317cf6529f108223",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.titleLabel": {
+    "source": "9af787401fb234ce",
+    "value": "08b17e433630742b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.useProvider": {
+    "source": "5d817e3795966270",
+    "value": "6e22f4abc666ef4c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.item.card.addedAgo": {
     "source": "51a4611aac2f141d",
     "value": "e89d0d172e6f1b25",
@@ -109280,6 +109634,450 @@
   "web.item.editPerson.title": {
     "source": "374f548e794edde6",
     "value": "ef4f863f124111c2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.airedOrder": {
+    "source": "7240a63811b90e3b",
+    "value": "2bfad66dd92c9e0d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.appliedBody": {
+    "source": "9bb7f5c587b27f01",
+    "value": "57a8f746abffc19b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.appliedDone": {
+    "source": "4e5209f3736f3dac",
+    "value": "6bc845049f0980b6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.apply": {
+    "source": "ffca6c54be7c0906",
+    "value": "37155b0226c7e38b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.applyFailed": {
+    "source": "275c28060d154848",
+    "value": "b32408d2c1d6d772",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.applying": {
+    "source": "146b2ee8ef4dd2a5",
+    "value": "c232343af8c920e7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.basedOn": {
+    "source": "ba33a45a2c20c1f0",
+    "value": "aaef7d904680968a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.change": {
+    "source": "f312763a6515fabf",
+    "value": "16f64fe47b163b81",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.conflictInline": {
+    "source": "f01dc63ccfe97aed",
+    "value": "056747fb3cebe828",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.defaultOrder": {
+    "source": "5f0dbb7c784d1e9f",
+    "value": "a9e7497fab01ae32",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.description": {
+    "source": "df76781870772c96",
+    "value": "8f469a4fc3be0d08",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.discardBody": {
+    "source": "ef6c155f82a06d70",
+    "value": "82f27afa3e3e7c7b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.files.compact": {
+    "source": "1c49f80daf5b7945",
+    "value": "2a260c132e9d30dc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.files.fit": {
+    "source": "1e82ba38ef38b666",
+    "value": "dbcc75d4f5640d42",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.files.fitsAll": {
+    "source": "f581c7d12d3b9e6a",
+    "value": "359088d510386191",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.files.help": {
+    "source": "11e76b0273153efa",
+    "value": "00b1c3b45fff6631",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.files.label": {
+    "source": "3b3cad6381e7958f",
+    "value": "4a3c33b9beb245ba",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.files.order": {
+    "source": "1414f93165ff0668",
+    "value": "c24dbc5f5aab01b0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.files.titlesMatch": {
+    "source": "dbcd7afdf7cedff1",
+    "value": "f689f3d5c67ca3c3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.files.tmdb": {
+    "source": "122650f7d44b81b5",
+    "value": "0e6928158d406324",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.files.tvdb": {
+    "source": "352be0de816c79a1",
+    "value": "8b5d773e29a78321",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.footer": {
+    "source": "1b31c9320ebf35b8",
+    "value": "f59ab71b9c35780c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.kind.absolute": {
+    "source": "dcd46c5e871a29ae",
+    "value": "7363c7272ce73d43",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.kind.aired": {
+    "source": "d1aa98afd43b93b5",
+    "value": "9ab1ab4ce818dbf8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.kind.alternate": {
+    "source": "c83cb1e0dcf11c10",
+    "value": "baa66ff689021a3f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.kind.digital": {
+    "source": "ffebd07c683039a8",
+    "value": "e97bc66e6e5a5d4b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.kind.dvd": {
+    "source": "668468afd1ba5f79",
+    "value": "8e4b1ec158ffb418",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.kind.production": {
+    "source": "5a0fd254439f278c",
+    "value": "f74cf45e654861b1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.kind.storyArc": {
+    "source": "fa16eb46f170943a",
+    "value": "cc7d21ec693a5013",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.kind.tv": {
+    "source": "aa9dec28fc2b1cf8",
+    "value": "ca62d5e073f52f3c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.layout.absolute": {
+    "source": "eda95da45bbe60a8",
+    "value": "6a948dfe2fd22e41",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.layout.absoluteBody": {
+    "source": "ba7cf8c711996a75",
+    "value": "d7badb03e47aebe5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.layout.custom": {
+    "source": "50662ee2a8e13000",
+    "value": "dd27606f200842e7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.layout.customBody": {
+    "source": "7040b4f22d81a6c9",
+    "value": "911b592cdade7f3b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.layout.label": {
+    "source": "1d89d4eb5e2c76ac",
+    "value": "735fe0ee634914e7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.layout.seasons": {
+    "source": "c9e03bea9e480de6",
+    "value": "6548b2f181859967",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.layout.seasonsBody": {
+    "source": "d230074f1b2ce310",
+    "value": "a0aa2ec2fd044daa",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.namedOrder": {
+    "source": "f568083744c34768",
+    "value": "d9b5b370db2b010e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.order.episodes": {
+    "source": "a6c6c9501e7bc81f",
+    "value": "992fc2d23bf970fa",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.order.failed": {
+    "source": "41b001b182f3d124",
+    "value": "e87f53f8ca962248",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.order.help": {
+    "source": "2416be494cb6d23d",
+    "value": "6937703024c6cd83",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.order.helpLibrary": {
+    "source": "e528177439897bfc",
+    "value": "4468e7f8a95e84b7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.order.label": {
+    "source": "75f615d39b285d8e",
+    "value": "ef711cfc76747ee6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.order.seasons": {
+    "source": "eb1ce0ff12eb9ef6",
+    "value": "ec2625e81bf50765",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.order.unsupported": {
+    "source": "9b3b4b691e7101a7",
+    "value": "2fc7246817de905c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.empty": {
+    "source": "81d2a22567beba3b",
+    "value": "d9c74efe840238f2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.failed": {
+    "source": "74e61beed18fcc13",
+    "value": "d9ec5753aad48e09",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.fallback": {
+    "source": "f42bb1c89bf70b69",
+    "value": "95b8be492eece731",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.hideFiles": {
+    "source": "9d2f8a014f1678d7",
+    "value": "aa8b947ba121b843",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.loading": {
+    "source": "495bb65bd6793ee8",
+    "value": "25b621228f6372ca",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.moreFiles": {
+    "source": "69235b22c35d6d5f",
+    "value": "d7ec7a91f345e63c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.readAs": {
+    "source": "485e713809ec44d3",
+    "value": "885748dbbb861d55",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.showFiles": {
+    "source": "2ad72c818587540c",
+    "value": "6eaa7493cf46f736",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.specialsCount": {
+    "source": "3e3009246a7b5bc2",
+    "value": "77b18ddfb5d209df",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.unmatchedTitle": {
+    "source": "d814a3d2649c9d6f",
+    "value": "d2a6c1e80e9ee8d3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.withFile": {
+    "source": "d598674947082974",
+    "value": "b49793641e732372",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.providerOrder": {
+    "source": "6eb75772ebf2c1de",
+    "value": "5ff7f11b3b104dc7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.readOnlyHint": {
+    "source": "35efbcc9c24ddb3c",
+    "value": "d37f6849e417bff5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.refreshSeries": {
+    "source": "35b075a857d5306a",
+    "value": "5356e6ec8fc1efde",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.renumbering": {
+    "source": "3fc650cbc93d6018",
+    "value": "9b1cbbb4cc3c2e04",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.saveFailed": {
+    "source": "d858051b4fd26a81",
+    "value": "b9fdeb8559b8fa35",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.savedNotApplied": {
+    "source": "c1625d3f8dbc4004",
+    "value": "fd7bd89a11aa5519",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.source.label": {
+    "source": "a9be35dba26d3820",
+    "value": "ffa449b1814256e3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.source.library": {
+    "source": "72bf4cada2fadba6",
+    "value": "63e05fdb651af116",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.source.libraryBody": {
+    "source": "9cabdb05195b88fe",
+    "value": "b345aca4db217b0f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.source.tmdbBody": {
+    "source": "7261d79a3a2049fc",
+    "value": "dd63dc7c1bc63d22",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.source.tvdbBody": {
+    "source": "5f75eb9ac565306a",
+    "value": "49010ed9100ab20f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.summary": {
+    "source": "dc5563a50e279088",
+    "value": "c6da1792201eecdc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.summaryAbsolute": {
+    "source": "b5411a863d3350c7",
+    "value": "d85283a0bc8ad7da",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.summaryCustom": {
+    "source": "5676c49e35c2c2f8",
+    "value": "3edd01d28fc6252d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.summaryFiles": {
+    "source": "99c0143768edcf09",
+    "value": "1857ac7481f907e3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.summaryLibrary": {
+    "source": "ccd064d926a8730c",
+    "value": "43539b98c95175c6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.title": {
+    "source": "758676cbb85afbe4",
+    "value": "675d9916184c5dc7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.unplacedShort": {
+    "source": "c34f7d79401d2e94",
+    "value": "abaf0dcb894332d8",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
