@@ -152349,7 +152349,7 @@
   },
   "web.item.arrangeSeasons.deleteBody": "{count, plural, one {Its episode moves} other {Its # episodes move}} to {heir}. Nothing is deleted from disk.",
   "@web.item.arrangeSeasons.deleteBody": {
-    "description": "Web, season arranger: confirmation text for deleting a season. {heir} names the season that takes its episodes.",
+    "description": "Web, season arranger: confirmation text for deleting a season. {count} is the number of episodes that move; {heir} names the season that takes them.",
     "placeholders": {
       "count": {
         "type": "int"
@@ -152502,7 +152502,7 @@
   },
   "web.item.arrangeSeasons.fromProvider": "From {provider} season {number}",
   "@web.item.arrangeSeasons.fromProvider": {
-    "description": "Web, season arranger: marks a title or description taken from the provider's season. {provider} is TVDB or TMDB.",
+    "description": "Web, season arranger: marks a title or description taken from the provider's season. {provider} is TVDB or TMDB; {number} is that provider's season number.",
     "placeholders": {
       "provider": {
         "type": "String"
@@ -152654,7 +152654,7 @@
   },
   "web.item.arrangeSeasons.seasonTitled": "Season {number} · {title}",
   "@web.item.arrangeSeasons.seasonTitled": {
-    "description": "Web, season arranger: name of a season with its title.",
+    "description": "Web, season arranger: name of a season with its title. {number} is the season number; {title} is the season's title.",
     "placeholders": {
       "number": {
         "type": "String"
