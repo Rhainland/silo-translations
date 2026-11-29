@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Poista tekstitys käytöstä",
   "web.subtitles.menu.enableCaptions": "Ota tekstitys käyttöön",
+  "web.subtitles.menu.generateWithAi": "Luo tekstitys tekoälyllä…",
   "web.subtitles.menu.heading": "Tekstitys",
   "web.subtitles.menu.noMatch": "Ei vastaa tämän videon ääntä; todennäköisesti tarkoitettu eri julkaisulle.",
   "web.subtitles.menu.off": "Pois",

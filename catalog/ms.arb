@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Lumpuhkan kapsyen",
   "web.subtitles.menu.enableCaptions": "Dayakan kapsyen",
+  "web.subtitles.menu.generateWithAi": "Jana sari kata dengan AI…",
   "web.subtitles.menu.heading": "Sari kata",
   "web.subtitles.menu.noMatch": "Tidak sepadan dengan audio video ini; mungkin untuk keluaran lain.",
   "web.subtitles.menu.off": "Mati",

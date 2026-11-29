@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "تعطيل الترجمة",
   "web.subtitles.menu.enableCaptions": "تفعيل الترجمة",
+  "web.subtitles.menu.generateWithAi": "إنشاء ترجمة باستخدام الذكاء الاصطناعي…",
   "web.subtitles.menu.heading": "الترجمة",
   "web.subtitles.menu.noMatch": "لا تتطابق مع صوت هذا الفيديو؛ ربما تخص إصدارًا آخر.",
   "web.subtitles.menu.off": "إيقاف",

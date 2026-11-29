@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} 毫秒",
   "web.subtitles.menu.disableCaptions": "關閉字幕",
   "web.subtitles.menu.enableCaptions": "開啟字幕",
+  "web.subtitles.menu.generateWithAi": "使用 AI 產生字幕……",
   "web.subtitles.menu.heading": "字幕",
   "web.subtitles.menu.noMatch": "與此影片的音訊不符，可能適用於其他版本。",
   "web.subtitles.menu.off": "關閉",

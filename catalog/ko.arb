@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "자막 끄기",
   "web.subtitles.menu.enableCaptions": "자막 켜기",
+  "web.subtitles.menu.generateWithAi": "AI로 자막 생성…",
   "web.subtitles.menu.heading": "자막",
   "web.subtitles.menu.noMatch": "이 동영상의 오디오와 맞지 않아요. 다른 릴리스용 자막일 수 있어요.",
   "web.subtitles.menu.off": "끔",

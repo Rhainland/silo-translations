@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Išjungti subtitrus",
   "web.subtitles.menu.enableCaptions": "Įjungti subtitrus",
+  "web.subtitles.menu.generateWithAi": "Generuoti subtitrus naudojant DI…",
   "web.subtitles.menu.heading": "Subtitrai",
   "web.subtitles.menu.noMatch": "Nesutampa su šio vaizdo įrašo garsu; tikriausiai skirti kitam leidimui.",
   "web.subtitles.menu.off": "Išjungta",

@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Stäng av undertexter",
   "web.subtitles.menu.enableCaptions": "Slå på undertexter",
+  "web.subtitles.menu.generateWithAi": "Skapa undertexter med AI…",
   "web.subtitles.menu.heading": "Undertexter",
   "web.subtitles.menu.noMatch": "Matchar inte videons ljud; troligen avsedd för en annan utgåva.",
   "web.subtitles.menu.off": "Av",

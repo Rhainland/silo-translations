@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Ondertitels uitzetten",
   "web.subtitles.menu.enableCaptions": "Ondertitels aanzetten",
+  "web.subtitles.menu.generateWithAi": "Ondertitels genereren met AI…",
   "web.subtitles.menu.heading": "Ondertitels",
   "web.subtitles.menu.noMatch": "Komt niet overeen met de audio van deze video; waarschijnlijk voor een andere release.",
   "web.subtitles.menu.off": "Uit",

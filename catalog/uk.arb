@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} мс",
   "web.subtitles.menu.disableCaptions": "Вимкнути субтитри",
   "web.subtitles.menu.enableCaptions": "Увімкнути субтитри",
+  "web.subtitles.menu.generateWithAi": "Створити субтитри за допомогою ШІ…",
   "web.subtitles.menu.heading": "Субтитри",
   "web.subtitles.menu.noMatch": "Не збігається з аудіо цього відео; імовірно, це субтитри до іншого релізу.",
   "web.subtitles.menu.off": "Вимк.",

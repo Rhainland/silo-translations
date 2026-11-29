@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Nonaktifkan subtitel",
   "web.subtitles.menu.enableCaptions": "Aktifkan subtitel",
+  "web.subtitles.menu.generateWithAi": "Buat subtitel dengan AI…",
   "web.subtitles.menu.heading": "Subtitel",
   "web.subtitles.menu.noMatch": "Tidak cocok dengan audio video ini; kemungkinan untuk rilis lain.",
   "web.subtitles.menu.off": "Nonaktif",

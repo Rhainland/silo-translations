@@ -128505,6 +128505,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.subtitles.menu.generateWithAi": {
+    "source": "977bc168dd80af73",
+    "value": "1b8073c7827888a5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.subtitles.menu.heading": {
     "source": "298617b353aa1820",
     "value": "7618f19c5dfad687",

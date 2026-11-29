@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Vypnout titulky",
   "web.subtitles.menu.enableCaptions": "Zapnout titulky",
+  "web.subtitles.menu.generateWithAi": "Vytvořit titulky pomocí AI…",
   "web.subtitles.menu.heading": "Titulky",
   "web.subtitles.menu.noMatch": "Neodpovídá zvuku tohoto videa; nejspíš patří k jinému vydání.",
   "web.subtitles.menu.off": "Vypnuto",

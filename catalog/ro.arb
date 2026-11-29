@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Dezactivați subtitrările",
   "web.subtitles.menu.enableCaptions": "Activați subtitrările",
+  "web.subtitles.menu.generateWithAi": "Generați subtitrări cu AI…",
   "web.subtitles.menu.heading": "Subtitrări",
   "web.subtitles.menu.noMatch": "Nu se potrivește cu sunetul acestui videoclip; probabil este pentru altă versiune.",
   "web.subtitles.menu.off": "Dezactivat",

@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "ปิดคำบรรยาย",
   "web.subtitles.menu.enableCaptions": "เปิดคำบรรยาย",
+  "web.subtitles.menu.generateWithAi": "สร้างคำบรรยายด้วย AI…",
   "web.subtitles.menu.heading": "คำบรรยาย",
   "web.subtitles.menu.noMatch": "ไม่ตรงกับเสียงของวิดีโอนี้ อาจเป็นคำบรรยายสำหรับเวอร์ชันอื่น",
   "web.subtitles.menu.off": "ปิด",

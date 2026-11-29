@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Απενεργοποίηση υποτίτλων",
   "web.subtitles.menu.enableCaptions": "Ενεργοποίηση υποτίτλων",
+  "web.subtitles.menu.generateWithAi": "Δημιουργία υποτίτλων με AI…",
   "web.subtitles.menu.heading": "Υπότιτλοι",
   "web.subtitles.menu.noMatch": "Δεν ταιριάζει με τον ήχο αυτού του βίντεο – πιθανότατα είναι για άλλη έκδοση.",
   "web.subtitles.menu.off": "Ανενεργό",

@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Lülita subtiitrid välja",
   "web.subtitles.menu.enableCaptions": "Lülita subtiitrid sisse",
+  "web.subtitles.menu.generateWithAi": "Loo subtiitrid AI-ga…",
   "web.subtitles.menu.heading": "Subtiitrid",
   "web.subtitles.menu.noMatch": "Ei sobi selle video heliga; tõenäoliselt mõeldud teisele väljalaskele.",
   "web.subtitles.menu.off": "Väljas",

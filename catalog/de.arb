@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Untertitel ausschalten",
   "web.subtitles.menu.enableCaptions": "Untertitel einschalten",
+  "web.subtitles.menu.generateWithAi": "Untertitel mit KI erstellen…",
   "web.subtitles.menu.heading": "Untertitel",
   "web.subtitles.menu.noMatch": "Passt nicht zum Ton dieses Videos; vermutlich für eine andere Version.",
   "web.subtitles.menu.off": "Aus",

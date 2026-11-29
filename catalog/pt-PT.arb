@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Desativar legendas",
   "web.subtitles.menu.enableCaptions": "Ativar legendas",
+  "web.subtitles.menu.generateWithAi": "Gerar legendas com IA…",
   "web.subtitles.menu.heading": "Legendas",
   "web.subtitles.menu.noMatch": "Não corresponde ao áudio deste vídeo; provavelmente é de outra versão.",
   "web.subtitles.menu.off": "Desativado",

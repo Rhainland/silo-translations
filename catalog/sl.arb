@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Izklopi podnapise",
   "web.subtitles.menu.enableCaptions": "Vklopi podnapise",
+  "web.subtitles.menu.generateWithAi": "Ustvari podnapise z UI …",
   "web.subtitles.menu.heading": "Podnapisi",
   "web.subtitles.menu.noMatch": "Ne ujema se z zvokom tega videoposnetka; verjetno je za drugo izdajo.",
   "web.subtitles.menu.off": "Izklopljeno",

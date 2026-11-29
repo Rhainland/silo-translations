@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Tắt phụ đề",
   "web.subtitles.menu.enableCaptions": "Bật phụ đề",
+  "web.subtitles.menu.generateWithAi": "Tạo phụ đề bằng AI…",
   "web.subtitles.menu.heading": "Phụ đề",
   "web.subtitles.menu.noMatch": "Không khớp với âm thanh của video này; có thể dành cho bản phát hành khác.",
   "web.subtitles.menu.off": "Tắt",

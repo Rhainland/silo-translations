@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Izslēgt subtitrus",
   "web.subtitles.menu.enableCaptions": "Ieslēgt subtitrus",
+  "web.subtitles.menu.generateWithAi": "Ģenerēt subtitrus ar MI…",
   "web.subtitles.menu.heading": "Subtitri",
   "web.subtitles.menu.noMatch": "Neatbilst šī video audio; iespējams, paredzēti citam izdevumam.",
   "web.subtitles.menu.off": "Izslēgts",

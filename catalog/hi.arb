@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "कैप्शन बंद करें",
   "web.subtitles.menu.enableCaptions": "कैप्शन चालू करें",
+  "web.subtitles.menu.generateWithAi": "AI से सबटाइटल बनाएँ…",
   "web.subtitles.menu.heading": "सबटाइटल",
   "web.subtitles.menu.noMatch": "इस वीडियो के ऑडियो से मेल नहीं खाता; शायद किसी दूसरी रिलीज़ के लिए है।",
   "web.subtitles.menu.off": "बंद",

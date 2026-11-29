@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Wyłącz napisy",
   "web.subtitles.menu.enableCaptions": "Włącz napisy",
+  "web.subtitles.menu.generateWithAi": "Wygeneruj napisy z AI…",
   "web.subtitles.menu.heading": "Napisy",
   "web.subtitles.menu.noMatch": "Nie pasują do dźwięku tego wideo; prawdopodobnie są do innego wydania.",
   "web.subtitles.menu.off": "Wyłączone",

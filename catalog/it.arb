@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Disattiva sottotitoli",
   "web.subtitles.menu.enableCaptions": "Attiva sottotitoli",
+  "web.subtitles.menu.generateWithAi": "Genera sottotitoli con l’AI…",
   "web.subtitles.menu.heading": "Sottotitoli",
   "web.subtitles.menu.noMatch": "Non corrisponde all’audio di questo video; probabilmente è per un’altra versione.",
   "web.subtitles.menu.off": "Disattivato",

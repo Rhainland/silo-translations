@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Isključi titlove",
   "web.subtitles.menu.enableCaptions": "Uključi titlove",
+  "web.subtitles.menu.generateWithAi": "Generiraj titlove pomoću AI-ja…",
   "web.subtitles.menu.heading": "Titlovi",
   "web.subtitles.menu.noMatch": "Ne odgovara zvuku ovog videozapisa; vjerojatno je za drugo izdanje.",
   "web.subtitles.menu.off": "Isključeno",

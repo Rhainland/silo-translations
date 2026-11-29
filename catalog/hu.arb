@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Feliratok kikapcsolása",
   "web.subtitles.menu.enableCaptions": "Feliratok bekapcsolása",
+  "web.subtitles.menu.generateWithAi": "Feliratok létrehozása MI-vel…",
   "web.subtitles.menu.heading": "Feliratok",
   "web.subtitles.menu.noMatch": "Nem illik ennek a videónak a hangjához; valószínűleg egy másik kiadáshoz készült.",
   "web.subtitles.menu.off": "Ki",

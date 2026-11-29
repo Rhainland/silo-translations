@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "Altyazıları kapat",
   "web.subtitles.menu.enableCaptions": "Altyazıları aç",
+  "web.subtitles.menu.generateWithAi": "Yapay zekâ ile altyazı oluştur…",
   "web.subtitles.menu.heading": "Altyazılar",
   "web.subtitles.menu.noMatch": "Bu videonun sesiyle eşleşmiyor; muhtemelen başka bir sürüme ait.",
   "web.subtitles.menu.off": "Kapalı",

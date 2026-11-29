@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} мс",
   "web.subtitles.menu.disableCaptions": "Изключване на субтитрите",
   "web.subtitles.menu.enableCaptions": "Включване на субтитрите",
+  "web.subtitles.menu.generateWithAi": "Генериране на субтитри с AI…",
   "web.subtitles.menu.heading": "Субтитри",
   "web.subtitles.menu.noMatch": "Не съвпадат с аудиото на това видео – вероятно са за друго издание.",
   "web.subtitles.menu.off": "Изключено",

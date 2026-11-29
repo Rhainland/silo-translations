@@ -21422,6 +21422,7 @@
   "web.subtitles.menu.delayValue": "{delay} ms",
   "web.subtitles.menu.disableCaptions": "כיבוי כתוביות",
   "web.subtitles.menu.enableCaptions": "הפעלת כתוביות",
+  "web.subtitles.menu.generateWithAi": "יצירת כתוביות באמצעות AI…",
   "web.subtitles.menu.heading": "כתוביות",
   "web.subtitles.menu.noMatch": "הכתוביות לא תואמות לשמע של הסרטון הזה; כנראה הן מיועדות לגרסה אחרת.",
   "web.subtitles.menu.off": "כבוי",
