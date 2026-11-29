@@ -16187,6 +16187,20 @@
       "android"
     ]
   },
+  "firstRun.tvKeyboard.body": "Select a field to open the on-screen keyboard.",
+  "@firstRun.tvKeyboard.body": {
+    "description": "Body of the TV setup hint. Selecting a text field with the remote opens the television’s keyboard.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "firstRun.tvKeyboard.title": "Use the TV keyboard",
+  "@firstRun.tvKeyboard.title": {
+    "description": "Title of the TV setup hint explaining how to enter text with the remote.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "forYou.empty": "No recommendations yet",
   "@forYou.empty": {
     "description": "Roku For You screen: empty-state title when no recommendations exist. iPhone and Android phone: also the title on the For You tab's Recommendations page when no recommendation is of the type picked in the tab's All / Movies / TV Shows menu.",
@@ -35299,9 +35313,51 @@
       "apple"
     ]
   },
+  "settings.general.posterDeviceOverrideTv": "This TV has older device-specific settings. Clear them to use the TV-family choices shared by this profile.",
+  "@settings.general.posterDeviceOverrideTv": {
+    "description": "Footer beneath Use Synced TV Settings on the Vega TV General pane. Clearing this TV’s older override reveals the poster size the profile shares with other TVs.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.general.posterSizeSyncsTv": "Poster size syncs with other TV-family devices on this profile.",
   "@settings.general.posterSizeSyncsTv": {
     "description": "Apple TV Settings > General: explanation under Poster Size: the size is shared with the profile's other TVs.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.general.posterSyncCheckingTv": "Checking whether this server supports synced interface settings…",
+  "@settings.general.posterSyncCheckingTv": {
+    "description": "Server Support note in Vega TV General settings while Silo checks that the server can read and save this profile’s TV poster size.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.general.posterSyncPendingTv": "Saved on this device. Sync will resume when the server is reachable.",
+  "@settings.general.posterSyncPendingTv": {
+    "description": "Note below Poster Size in Vega TV General settings after an edit has been saved locally. Silo still needs to send the edit to the server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.general.posterSyncRefusedTv": "The server didn’t accept this change, so it wasn’t saved.",
+  "@settings.general.posterSyncRefusedTv": {
+    "description": "Note below Poster Size in Vega TV General settings after the server definitively rejects an edit.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.general.posterSyncUnavailableTv": "Interface settings are read-only until server support can be verified.",
+  "@settings.general.posterSyncUnavailableTv": {
+    "description": "Server Support note in Vega TV General settings when Silo cannot verify the server’s support for synced interface settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.general.posterSyncUpgradeTv": "Update this Silo server to use synced interface settings.",
+  "@settings.general.posterSyncUpgradeTv": {
+    "description": "Server Support note in Vega TV General settings when the connected Silo server needs an update before Poster Size can sync.",
     "x-platforms": [
       "apple"
     ]
@@ -35369,6 +35425,13 @@
       "apple"
     ]
   },
+  "settings.general.themeMusicFooterTvDevice": "Play a title’s theme song from your library while its page is open. Only affects this TV.",
+  "@settings.general.themeMusicFooterTvDevice": {
+    "description": "Vega TV Settings > General > Theme Music: explanation under the switches. The Vega app reads this string from the Apple catalog export.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.general.themeMusicHeaderTv": "THEME MUSIC",
   "@settings.general.themeMusicHeaderTv": {
     "description": "Apple TV Settings > General: uppercase heading of the theme music switches. Keep it uppercase where the script has case.",
@@ -35383,6 +35446,13 @@
       "apple"
     ]
   },
+  "settings.general.titleArtAllOffTvDevice": "Title art is off on every device signed into this profile. Changing it here changes it everywhere. Turn off Apply to All Devices to choose for this TV only.",
+  "@settings.general.titleArtAllOffTvDevice": {
+    "description": "Vega TV Settings > General > Title Pages: note while Apply to All Devices is on and Show Title Art is off. Title art is logo artwork used as a title’s name. The Vega app reads this string from the Apple catalog export.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.general.titleArtAllOnTv": "Title art is on on every device signed into this profile. Changing it here changes it everywhere. Turn off Apply to All Devices to choose for this Apple TV only.",
   "@settings.general.titleArtAllOnTv": {
     "description": "Apple TV Settings > General > Title Pages: note while Apply to All Devices and Show Title Art are both on. Title art is logo artwork used as a title's name.",
@@ -35390,9 +35460,23 @@
       "apple"
     ]
   },
+  "settings.general.titleArtAllOnTvDevice": "Title art is on on every device signed into this profile. Changing it here changes it everywhere. Turn off Apply to All Devices to choose for this TV only.",
+  "@settings.general.titleArtAllOnTvDevice": {
+    "description": "Vega TV Settings > General > Title Pages: note while Apply to All Devices and Show Title Art are both on. Title art is logo artwork used as a title’s name. The Vega app reads this string from the Apple catalog export.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.general.titleArtThisAppleTv": "Use logo artwork as the title when available. Only affects this Apple TV. Your other devices keep their own setting.",
   "@settings.general.titleArtThisAppleTv": {
     "description": "Apple TV Settings > General > Title Pages: note while Apply to All Devices is off.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.general.titleArtThisTvDevice": "Use logo artwork as the title when available. Only affects this TV. Your other devices keep their own setting.",
+  "@settings.general.titleArtThisTvDevice": {
+    "description": "Vega TV Settings > General > Title Pages: note while Apply to All Devices is off. The Vega app reads this string from the Apple catalog export.",
     "x-platforms": [
       "apple"
     ]
@@ -35421,6 +35505,13 @@
   "settings.general.useSyncedTvSettings": "Use Synced TV Settings",
   "@settings.general.useSyncedTvSettings": {
     "description": "Apple TV Settings > General: button that drops this Apple TV's older own card settings and uses the ones synced across the profile's TVs.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.heldChange.body": "A change couldn’t be saved to the server. It stays on this device until you try again or discard it.",
+  "@settings.heldChange.body": {
+    "description": "Footer under Try Again and Discard Held Change in Vega TV General settings. Automatic retries for the poster preference have run out and the setting remains saved locally.",
     "x-platforms": [
       "apple"
     ]
@@ -36318,7 +36409,8 @@
   "@settings.picker.backToClose": {
     "description": "Android TV Settings: hint in the corner of every settings picker sheet that the remote's Back button closes it.",
     "x-platforms": [
-      "android"
+      "android",
+      "apple"
     ]
   },
   "settings.picker.chooseOption": "Choose an option",
@@ -40067,6 +40159,44 @@
       "roku"
     ]
   },
+  "settingsManifest.playback.connection_path.description": "Direct only still uses the local network connection when one is available.",
+  "@settingsManifest.playback.connection_path.description": {
+    "description": "Help text under the playback.connection_path setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.playback.connection_path.label": "Connection path",
+  "@settingsManifest.playback.connection_path.label": {
+    "description": "Label of the playback.connection_path setting in settings screens. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.playback.connection_path.option.automatic": "Automatic",
+  "@settingsManifest.playback.connection_path.option.automatic": {
+    "description": "Choice \"automatic\" for the playback.connection_path setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settingsManifest.playback.connection_path.option.direct_only": "Direct only",
+  "@settingsManifest.playback.connection_path.option.direct_only": {
+    "description": "Choice \"direct_only\" for the playback.connection_path setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "settingsManifest.playback.intro_skip_mode.description": "What Silo does when an intro starts: leave it alone, offer a Skip Intro button, or skip it and offer an undo.",
   "@settingsManifest.playback.intro_skip_mode.description": {
     "description": "Help text under the playback.intro_skip_mode setting. From the server's settings manifest.",
@@ -42429,6 +42559,13 @@
     "description": "Roku server setup screen (first screen with no server): button beside Connect that automatically connects to Silo's public demo server with a demo account.",
     "x-platforms": [
       "roku"
+    ]
+  },
+  "setup.tv.headline": "Connect to\nSilo",
+  "@setup.tv.headline": {
+    "description": "Heading shown when adding a server during TV setup. Keep the two lines, with the app name Silo on its own line.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "shell.card.boxSet": "Box set",
@@ -45427,7 +45564,8 @@
   "@subtitleSearch.stored": {
     "description": "Message in the Roku player after a subtitle was downloaded but could not be switched on during this playback.",
     "x-platforms": [
-      "roku"
+      "roku",
+      "apple"
     ]
   },
   "subtitleSearch.suggestedHeader": "Suggested",
@@ -45464,7 +45602,8 @@
   "@subtitleSearch.unconfirmed": {
     "description": "Message in the Roku player when the server did not confirm the subtitle download. Silo is the app name.",
     "x-platforms": [
-      "roku"
+      "roku",
+      "apple"
     ]
   },
   "subtitleSearch.unnamedRelease": "Unnamed release",
@@ -104771,6 +104910,13 @@
       "web"
     ]
   },
+  "web.admin.settings.network.direct.connected.emptyOnThisServer": "No device is connected directly to this server.",
+  "@web.admin.settings.network.direct.connected.emptyOnThisServer": {
+    "description": "Web admin, Network Access settings page, Direct connections section: shown in place of the table when the server that answered lists no device connected over a direct path. Other API servers can have direct connections of their own.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.network.direct.connected.peerEndpoint": "Remote address",
   "@web.admin.settings.network.direct.connected.peerEndpoint": {
     "description": "Web admin, Network Access settings page, Direct connections section: column heading of the connected devices table, the network address the device connects from.",
@@ -104969,6 +105115,13 @@
   "web.admin.settings.network.direct.listeners": "Listeners",
   "@web.admin.settings.network.direct.listeners": {
     "description": "Web admin, Network Access settings page, Direct connections section: heading above the list of a host's listeners, the API, Jellyfin, Audiobookshelf and proxy endpoints that accept connections.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.loadError": "Could not load the direct connection settings. Retry before editing.",
+  "@web.admin.settings.network.direct.loadError": {
+    "description": "Web admin, Network Access settings page, Direct connections section: shown with a Retry button when the section's settings failed to load; the toggle stays disabled until they load.",
     "x-platforms": [
       "web"
     ]
@@ -135750,6 +135903,27 @@
       "web"
     ]
   },
+  "web.collections.copy.yourMdblistLists": "Your MDBList lists",
+  "@web.collections.copy.yourMdblistLists": {
+    "description": "Web collections: Synced list editor, heading of the group of lists from the MDBList account whose API key Silo reads with.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.copy.yourMdblistListsProfileHelp": "From this profile's MDBList connection, private ones too",
+  "@web.collections.copy.yourMdblistListsProfileHelp": {
+    "description": "Web collections: Synced list editor, personal collections, help after the bold \"Your MDBList lists\" heading. The lists come from the MDBList account this profile connected under Watch providers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.copy.yourMdblistListsServerHelp": "From the account that owns the server's MDBList API key, private ones too",
+  "@web.collections.copy.yourMdblistListsServerHelp": {
+    "description": "Web collections: Synced list editor, server collections, help after the bold \"Your MDBList lists\" heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.count.unavailable": "Count unavailable",
   "@web.collections.count.unavailable": {
     "description": "Web Collections lists, cards, pickers and the collection editor: shown in place of a title count when the server couldn't count the collection's titles. The collection and its titles are still there.",
@@ -139247,6 +139421,18 @@
       "web"
     ]
   },
+  "web.collections.templateGallery.accountListsFailed": "Couldn't load your MDBList lists. {detail}",
+  "@web.collections.templateGallery.accountListsFailed": {
+    "description": "Web synced list step: error when Silo can't read the MDBList account's own lists. {detail}: the server's reason, or empty.",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.templateGallery.allThemes": "All",
   "@web.collections.templateGallery.allThemes": {
     "description": "Web synced list step: the theme filter button that shows every popular pick.",
@@ -139262,6 +139448,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.connectForOwnLists": "Connect MDBList in <link>Settings › Watch providers</link> to pick from your own lists, private ones included. Connecting also starts syncing watch history with MDBList, which you can turn off there.",
+  "@web.collections.templateGallery.connectForOwnLists": {
+    "description": "Web synced list step, personal collections, MDBList tab: note for a profile without an MDBList connection. <link> opens the profile's watch provider settings. Connecting MDBList there turns on watch history sync by default.",
     "x-platforms": [
       "web"
     ]
@@ -139293,9 +139486,37 @@
       "web"
     ]
   },
+  "web.collections.templateGallery.listLiked": "Liked",
+  "@web.collections.templateGallery.listLiked": {
+    "description": "Web synced list step, an MDBList list's meta line: the account liked this list; someone else made it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.listPrivate": "Private",
+  "@web.collections.templateGallery.listPrivate": {
+    "description": "Web synced list step, an MDBList list's meta line: only the list's owner can see the list on MDBList.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.listViews": "Lists to show",
+  "@web.collections.templateGallery.listViews": {
+    "description": "Web synced list step, MDBList tab: accessible name of the switch between \"Your lists\" and \"Browse MDBList\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.templateGallery.lists": "Lists",
   "@web.collections.templateGallery.lists": {
     "description": "Web synced list step: accessible name of the list of lists to pick from.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.loadingOwnLists": "Loading your lists…",
+  "@web.collections.templateGallery.loadingOwnLists": {
+    "description": "Web synced list step, \"Your lists\": shown while Silo reads the MDBList account's own lists.",
     "x-platforms": [
       "web"
     ]
@@ -139312,9 +139533,35 @@
       "web"
     ]
   },
+  "web.collections.templateGallery.noOwnMatches": "None of your lists match “{query}”.",
+  "@web.collections.templateGallery.noOwnMatches": {
+    "description": "Web synced list step, \"Your lists\": when none of the MDBList account's own lists match the search. {query}: the typed text.",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.templateGallery.noPicks": "No popular picks here. Search MDBList or paste a link.",
   "@web.collections.templateGallery.noPicks": {
     "description": "Web synced list step: when no popular pick matches the search or theme.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.pasteLinkPrivateProfile": "Private lists work too if they belong to this profile's connected MDBList account.",
+  "@web.collections.templateGallery.pasteLinkPrivateProfile": {
+    "description": "Web synced list step, personal collections: help under the field for pasting an MDBList link. The connection is the profile's MDBList watch provider connection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.pasteLinkPrivateServer": "Private lists work too if the server's MDBList API key belongs to the account that owns them.",
+  "@web.collections.templateGallery.pasteLinkPrivateServer": {
+    "description": "Web synced list step, server collections: help under the field for pasting an MDBList link.",
     "x-platforms": [
       "web"
     ]
@@ -139348,6 +139595,13 @@
   "web.collections.templateGallery.searchOff": "Search is off",
   "@web.collections.templateGallery.searchOff": {
     "description": "Web synced list step: placeholder of the list search box when MDBList search is off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.searchOwnLists": "Search your lists",
+  "@web.collections.templateGallery.searchOwnLists": {
+    "description": "Web synced list step, MDBList tab: search box placeholder while \"Your lists\" is shown. It filters the account's own lists by name.",
     "x-platforms": [
       "web"
     ]
@@ -139396,6 +139650,20 @@
   "web.collections.templateGallery.themes": "Themes",
   "@web.collections.templateGallery.themes": {
     "description": "Web synced list step: accessible name of the theme filter buttons.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.viewBrowse": "Browse MDBList",
+  "@web.collections.templateGallery.viewBrowse": {
+    "description": "Web synced list step, MDBList tab: the switch option that shows popular picks and searches MDBList's public lists.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.viewOwnLists": "Your lists",
+  "@web.collections.templateGallery.viewOwnLists": {
+    "description": "Web synced list step, MDBList tab: the switch option that shows the lists of the MDBList account Silo reads with (the profile's connection, or the server's API key for server collections), private ones included.",
     "x-platforms": [
       "web"
     ]
