@@ -18150,7 +18150,7 @@
   "web.item.arrangeSeasons.failed": "No s’han pogut carregar les temporades. Comprova que els proveïdors de metadades siguin accessibles.",
   "web.item.arrangeSeasons.footer": "L’historial de visualització es manté amb cada episodi. Els fitxers del disc mai no es canvien de nom ni es mouen.",
   "web.item.arrangeSeasons.from": "Episodis segons {order}",
-  "web.item.arrangeSeasons.fromProvider": "Origen: {provider}, temporada {number}",
+  "web.item.arrangeSeasons.fromProvider": "De la temporada {number} del proveïdor {provider}",
   "web.item.arrangeSeasons.keepEditing": "Continua editant",
   "web.item.arrangeSeasons.metaNoteSeasons": "Els detalls de les temporades provenen del proveïdor {provider} segons el número de temporada. Si mous aquesta temporada, agafa els detalls del seu nou número; un títol, una descripció o un pòster personalitzats es mantenen amb ella.",
   "web.item.arrangeSeasons.moveTo": "Mou a…",

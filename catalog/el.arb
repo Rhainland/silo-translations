@@ -18134,7 +18134,7 @@
   "web.item.arrangeSeasons.conflictInline": "Κάποιος άλλος άλλαξε τις σεζόν αυτής της σειράς αφότου τις ανοίξατε. Αποθηκεύστε ξανά για να αντικαταστήσετε εκείνες τις αλλαγές ή ξεκινήστε από την αρχή.",
   "web.item.arrangeSeasons.custom": "Προσαρμοσμένο",
   "web.item.arrangeSeasons.delete": "Διαγραφή σεζόν",
-  "web.item.arrangeSeasons.deleteBody": "{count, plural, one {Το επεισόδιό της μεταφέρεται} other {Τα # επεισόδιά της μεταφέρονται}} εδώ: {heir}. Δεν διαγράφεται τίποτα από τον δίσκο.",
+  "web.item.arrangeSeasons.deleteBody": "{count, plural, one {Το επεισόδιό της μεταφέρεται} other {Τα # επεισόδιά της μεταφέρονται}} σε: {heir}. Δεν διαγράφεται τίποτα από τον δίσκο.",
   "web.item.arrangeSeasons.deleteConfirm": "Διαγραφή σεζόν",
   "web.item.arrangeSeasons.deleteTitle": "Διαγραφή: {season};",
   "web.item.arrangeSeasons.descriptionLabel": "Περιγραφή",

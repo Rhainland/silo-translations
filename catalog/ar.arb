@@ -18134,7 +18134,7 @@
   "web.item.arrangeSeasons.conflictInline": "غيّر شخص آخر مواسم هذا المسلسل منذ فتحتها. احفظ مرة أخرى لاستبدال تغييراته، أو ابدأ من جديد.",
   "web.item.arrangeSeasons.custom": "مخصص",
   "web.item.arrangeSeasons.delete": "حذف الموسم",
-  "web.item.arrangeSeasons.deleteBody": "{count, plural, zero {لا تنتقل أي حلقة} one {تنتقل الحلقة التي فيه} two {تنتقل حلقتاه} few {تنتقل حلقاته الـ#} many {تنتقل حلقاته الـ#} other {تنتقل حلقاته الـ#}} إلى {heir}. لا يُحذف أي شيء من القرص.",
+  "web.item.arrangeSeasons.deleteBody": "{count, plural, zero {لا تنتقل أي حلقة} one {تنتقل حلقته} two {تنتقل حلقتاه} few {تنتقل # حلقات منه} many {تنتقل # حلقة منه} other {تنتقل # حلقة منه}} إلى {heir}. لا يُحذف أي شيء من القرص.",
   "web.item.arrangeSeasons.deleteConfirm": "حذف الموسم",
   "web.item.arrangeSeasons.deleteTitle": "حذف {season}؟",
   "web.item.arrangeSeasons.descriptionLabel": "الوصف",

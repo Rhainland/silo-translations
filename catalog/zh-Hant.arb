@@ -18134,7 +18134,7 @@
   "web.item.arrangeSeasons.conflictInline": "你開啟此影集的季之後，有其他人變更了它們。請再次儲存以取代對方的變更，或重新開始。",
   "web.item.arrangeSeasons.custom": "自訂",
   "web.item.arrangeSeasons.delete": "刪除季",
-  "web.item.arrangeSeasons.deleteBody": "{count, plural, other {其中的 # 集}}將移至 {heir}。不會從磁碟刪除任何內容。",
+  "web.item.arrangeSeasons.deleteBody": "{count, plural, other {這一季的 # 集}}將移至 {heir}。不會從磁碟刪除任何內容。",
   "web.item.arrangeSeasons.deleteConfirm": "刪除季",
   "web.item.arrangeSeasons.deleteTitle": "要刪除{season}嗎？",
   "web.item.arrangeSeasons.descriptionLabel": "描述",

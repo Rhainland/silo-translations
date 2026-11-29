@@ -18134,7 +18134,7 @@
   "web.item.arrangeSeasons.conflictInline": "מישהו אחר שינה את העונות של הסדרה הזו מאז שפתחת אותן. אפשר לשמור שוב כדי להחליף את השינויים האלה, או להתחיל מחדש.",
   "web.item.arrangeSeasons.custom": "מותאם אישית",
   "web.item.arrangeSeasons.delete": "מחיקת עונה",
-  "web.item.arrangeSeasons.deleteBody": "{count, plural, one {הפרק שלה יועבר} two {# הפרקים שלה יועברו} other {# הפרקים שלה יועברו}} אל {heir}. שום דבר לא נמחק מהדיסק.",
+  "web.item.arrangeSeasons.deleteBody": "{count, plural, one {הפרק שלה יועבר} two {# הפרקים שלה יועברו} other {# הפרקים שלה יועברו}} אל {heir}. שום דבר לא יימחק מהדיסק.",
   "web.item.arrangeSeasons.deleteConfirm": "מחיקת עונה",
   "web.item.arrangeSeasons.deleteTitle": "למחוק את {season}?",
   "web.item.arrangeSeasons.descriptionLabel": "תיאור",

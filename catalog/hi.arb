@@ -18150,7 +18150,7 @@
   "web.item.arrangeSeasons.failed": "सीज़न लोड नहीं किए जा सके। जाँचें कि मेटाडेटा प्रोवाइडर तक पहुँचा जा सकता है।",
   "web.item.arrangeSeasons.footer": "देखने का इतिहास हर एपिसोड के साथ बना रहता है। डिस्क पर मौजूद फ़ाइलों का न तो कभी नाम बदला जाता है, न ही उन्हें कहीं और ले जाया जाता है।",
   "web.item.arrangeSeasons.from": "{order} से एपिसोड",
-  "web.item.arrangeSeasons.fromProvider": "{provider} सीज़न {number} से",
+  "web.item.arrangeSeasons.fromProvider": "{provider} के सीज़न {number} से",
   "web.item.arrangeSeasons.keepEditing": "एडिट करना जारी रखें",
   "web.item.arrangeSeasons.metaNoteSeasons": "सीज़न की जानकारी {provider} से सीज़न नंबर के हिसाब से आती है। इस सीज़न को दूसरी जगह ले जाने पर इसे अपने नए नंबर की जानकारी मिलती है; कस्टम टाइटल, विवरण या पोस्टर इसके साथ बना रहता है।",
   "web.item.arrangeSeasons.moveTo": "यहाँ ले जाएँ…",

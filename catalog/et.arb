@@ -18150,7 +18150,7 @@
   "web.item.arrangeSeasons.failed": "Hooaegade laadimine ebaõnnestus. Kontrollige, kas metaandmete teenusepakkujad on kättesaadavad.",
   "web.item.arrangeSeasons.footer": "Vaatamisajalugu jääb iga osa juurde. Kettal olevaid faile ei nimetata kunagi ümber ega teisaldata.",
   "web.item.arrangeSeasons.from": "Osade allikas: {order}",
-  "web.item.arrangeSeasons.fromProvider": "Allikas: {provider}, hooaeg {number}",
+  "web.item.arrangeSeasons.fromProvider": "Allikas: {provider}, {number}. hooaeg",
   "web.item.arrangeSeasons.keepEditing": "Jätka muutmist",
   "web.item.arrangeSeasons.metaNoteSeasons": "Hooaja üksikasjad tulevad teenusepakkujalt {provider} hooaja numbri järgi. Kui teisaldate selle hooaja, saab see oma uue numbri üksikasjad; kohandatud pealkiri, kirjeldus või plakat jääb selle juurde.",
   "web.item.arrangeSeasons.moveTo": "Teisalda…",

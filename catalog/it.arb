@@ -18134,7 +18134,7 @@
   "web.item.arrangeSeasons.conflictInline": "Qualcun altro ha modificato le stagioni di questa serie dopo che le hai aperte. Salva di nuovo per sostituire le sue modifiche, oppure ricomincia.",
   "web.item.arrangeSeasons.custom": "Personalizzato",
   "web.item.arrangeSeasons.delete": "Elimina stagione",
-  "web.item.arrangeSeasons.deleteBody": "{count, plural, one {Il suo episodio passa} many {I suoi # di episodi passano} other {I suoi # episodi passano}} a {heir}. Nulla viene eliminato dal disco.",
+  "web.item.arrangeSeasons.deleteBody": "{count, plural, one {Il suo episodio viene spostato} many {I suoi # di episodi vengono spostati} other {I suoi # episodi vengono spostati}} in {heir}. Nulla viene eliminato dal disco.",
   "web.item.arrangeSeasons.deleteConfirm": "Elimina stagione",
   "web.item.arrangeSeasons.deleteTitle": "Eliminare {season}?",
   "web.item.arrangeSeasons.descriptionLabel": "Descrizione",
