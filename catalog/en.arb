@@ -71918,6 +71918,13 @@
       "web"
     ]
   },
+  "web.admin.common.title.header.metadata": "Metadata manager",
+  "@web.admin.common.title.header.metadata": {
+    "description": "Web admin, page name in the phone header bar of the Metadata manager page; the tab title is “Admin Metadata manager”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.title.header.nodes": "Nodes",
   "@web.admin.common.title.header.nodes": {
     "description": "Web admin, page name in the phone header bar of the Nodes page; the tab title is “Admin Nodes”.",
@@ -72152,6 +72159,13 @@
   "web.admin.common.title.tab.markerHistory": "Admin Marker History",
   "@web.admin.common.title.tab.markerHistory": {
     "description": "Web admin, browser tab title (the server name follows it) of the Marker History page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.title.tab.metadata": "Admin Metadata manager",
+  "@web.admin.common.title.tab.metadata": {
+    "description": "Web admin, browser tab title (the server name follows it) of the Metadata manager page.",
     "x-platforms": [
       "web"
     ]
@@ -92598,6 +92612,487 @@
   "web.admin.markers.providers.testSucceededDefault": "Marker provider connection successful",
   "@web.admin.markers.providers.testSucceededDefault": {
     "description": "Web admin, marker provider settings: toast after a marker provider's connection test passes, when the provider has no display name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.allLibraries": "All libraries",
+  "@web.admin.metadata.allLibraries": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): first option of the library filter, listing titles from every library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.allLocked": "All artwork is locked.",
+  "@web.admin.metadata.artwork.allLocked": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: notice when a movie's Lock all artwork lock is on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.allLockedShow": "All artwork is locked, including seasons and episodes.",
+  "@web.admin.metadata.artwork.allLockedShow": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: notice when a show's Lock all artwork lock is on, which also covers its seasons and episodes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.backdrop": "Backdrop",
+  "@web.admin.metadata.artwork.backdrop": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: label of the backdrop image tile (the wide background image).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.change": "Change",
+  "@web.admin.metadata.artwork.change": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: button under an image tile that opens the image picker for that image.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.intro": "Lock an image to keep it through metadata refreshes. Choosing or uploading an image locks it.",
+  "@web.admin.metadata.artwork.intro": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: notice above the image tiles explaining image locks.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.lockAll": "Lock all artwork",
+  "@web.admin.metadata.artwork.lockAll": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: button that locks every image of the title so metadata refreshes keep them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.logo": "Logo",
+  "@web.admin.metadata.artwork.logo": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: label of the logo image tile (the title's transparent logo).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.movie": "Movie artwork",
+  "@web.admin.metadata.artwork.movie": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: heading of a movie's own images.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.none": "None",
+  "@web.admin.metadata.artwork.none": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: shown in an image tile when the title has no image of that kind.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.poster": "Poster",
+  "@web.admin.metadata.artwork.poster": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: label of the poster image tile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.seasonBackdrops": "Season backdrops",
+  "@web.admin.metadata.artwork.seasonBackdrops": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: heading of a show's season backdrop tiles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.seasonPosters": "Season posters",
+  "@web.admin.metadata.artwork.seasonPosters": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: heading of a show's season poster tiles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.show": "Show artwork",
+  "@web.admin.metadata.artwork.show": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: heading of a show's own images.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.artwork.unlockAll": "Unlock all artwork",
+  "@web.admin.metadata.artwork.unlockAll": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: button that removes the Lock all artwork lock.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.back": "All titles",
+  "@web.admin.metadata.back": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page), phone layout: back button from a title's editor to the list of titles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.changeArtwork": "Change artwork",
+  "@web.admin.metadata.changeArtwork": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: button on the season summary that opens the season's image picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.changeStill": "Change still",
+  "@web.admin.metadata.changeStill": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: button on an episode row that opens the episode's still picker (a still is a frame image from the episode).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.count": "Titles: {count}",
+  "@web.admin.metadata.count": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): heading above the list of titles. {count}: how many titles are listed, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.countMore": "Titles: {count}+",
+  "@web.admin.metadata.countMore": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): heading above the list of titles while more can load as the list scrolls; the + says there are more. {count}: how many titles are listed so far, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.editEpisode": "Edit episode",
+  "@web.admin.metadata.editEpisode": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: button on an episode row that opens the episode's editor.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.editSeason": "Edit season",
+  "@web.admin.metadata.editSeason": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: button on the season summary that opens the season's editor.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.empty.body": "Edit its text and artwork, and lock what you change so a metadata refresh keeps it.",
+  "@web.admin.metadata.empty.body": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): text in the editor area before a title is chosen from the list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.empty.title": "Choose a movie or show",
+  "@web.admin.metadata.empty.title": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): heading in the editor area before a title is chosen from the list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.episodeCount": "Episodes: {count}",
+  "@web.admin.metadata.episodeCount": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: under each season poster and on the season summary. {count}: the season's number of episodes, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.episodeFallback": "Episode {number}",
+  "@web.admin.metadata.episodeFallback": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: episode row title when the episode has no title. {number}: the episode number, already formatted.",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.episodeNumber": "E{number}",
+  "@web.admin.metadata.episodeNumber": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: short episode number before the episode title on a row, as in E3. {number}: the episode number, already formatted.",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.episodes": "Episodes",
+  "@web.admin.metadata.episodes": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: heading of the selected season's episode list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.filter.all": "All",
+  "@web.admin.metadata.filter.all": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): filter chip that shows movies and shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.filter.locked": "Has locks",
+  "@web.admin.metadata.filter.locked": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): filter chip that keeps titles with at least one locked field, including their seasons and episodes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.filter.missingArtwork": "Missing artwork",
+  "@web.admin.metadata.filter.missingArtwork": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): filter chip that keeps titles missing a poster, backdrop, season poster or episode still; also the tooltip of the missing-artwork icon on a list row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.filter.movies": "Movies",
+  "@web.admin.metadata.filter.movies": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): filter chip that shows only movies.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.filter.shows": "Shows",
+  "@web.admin.metadata.filter.shows": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): filter chip that shows only TV shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.library": "Library",
+  "@web.admin.metadata.library": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): accessible label of the library filter.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.listFailed": "The titles could not be loaded.",
+  "@web.admin.metadata.listFailed": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): shown in the list when the titles could not be loaded; a Try again button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.loadFailed": "This title could not be loaded.",
+  "@web.admin.metadata.loadFailed": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page): shown when the chosen title could not be loaded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.loading": "Loading…",
+  "@web.admin.metadata.loading": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): heading above the list of titles while the first titles load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.lock.inheritedHint": "Locked by “Lock all artwork”",
+  "@web.admin.metadata.lock.inheritedHint": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: tooltip of an image's lock button when Lock all artwork already locks it; the quoted text is the button web.admin.metadata.artwork.lockAll.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.lock.locked": "Locked",
+  "@web.admin.metadata.lock.locked": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: short label beside the lock icon of a locked image.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.lock.lockedHint": "Locked: refreshes keep this image. Click to unlock.",
+  "@web.admin.metadata.lock.lockedHint": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: tooltip of a locked image's lock button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.lock.slot": "Lock {name}",
+  "@web.admin.metadata.lock.slot": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: accessible label of an image's lock button. {name}: the image's label, such as Poster or a season's title.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.lock.still": "Lock still",
+  "@web.admin.metadata.lock.still": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: accessible label of the lock button on an episode's still.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.lock.stillLockedHint": "Locked: refreshes keep this still. Click to unlock.",
+  "@web.admin.metadata.lock.stillLockedHint": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: tooltip of a locked episode still's lock button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.lock.stillUnlockedHint": "Unlocked: a refresh may replace this still. Click to lock.",
+  "@web.admin.metadata.lock.stillUnlockedHint": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: tooltip of an unlocked episode still's lock button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.lock.unlockedHint": "Unlocked: a refresh may replace this image. Click to lock.",
+  "@web.admin.metadata.lock.unlockedHint": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Artwork tab: tooltip of an unlocked image's lock button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.lockCount": "Locked: {count}",
+  "@web.admin.metadata.lockCount": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): tooltip of the lock badge on a list row. {count}: how many fields of the title, its seasons and episodes are locked, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.lockedFields": "Locked fields: {count}",
+  "@web.admin.metadata.lockedFields": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page): in the title header and on the season summary. {count}: how many fields are locked, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.noLocks": "No locked fields",
+  "@web.admin.metadata.noLocks": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page): in the title header when no field is locked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.noMatches": "No titles match these filters.",
+  "@web.admin.metadata.noMatches": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): shown in the list when no title matches the search and filters.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.noOverview": "No overview.",
+  "@web.admin.metadata.noOverview": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: shown on a season summary or episode row without an overview (description).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.noSeasons": "This show has no seasons yet.",
+  "@web.admin.metadata.noSeasons": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page), Seasons & episodes tab: shown when the show has no seasons.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.openTitle": "Open title page",
+  "@web.admin.metadata.openTitle": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page): button in the title header that opens the title's own page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.page.subtitle": "Edit details and artwork for every movie and show, and lock what a refresh should keep.",
+  "@web.admin.metadata.page.subtitle": {
+    "description": "Web: admin Metadata manager page: subtitle under the page title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.page.title": "Metadata manager",
+  "@web.admin.metadata.page.title": {
+    "description": "Web: admin Metadata manager page: page title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.refresh": "Refresh metadata",
+  "@web.admin.metadata.refresh": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page): button in the title header that refreshes the title's metadata from its providers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.retry": "Try again",
+  "@web.admin.metadata.retry": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): button that loads the list of titles again after it failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.search": "Search titles",
+  "@web.admin.metadata.search": {
+    "description": "Web: Metadata manager page (admin Libraries › Metadata manager, and the curator page): placeholder and accessible label of the search field above the list of titles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.tab.artwork": "Artwork",
+  "@web.admin.metadata.tab.artwork": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page): tab with every image of the title and its seasons, and their locks.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.tab.details": "Details",
+  "@web.admin.metadata.tab.details": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page): tab with the title's text fields.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.tab.seasons": "Seasons & episodes",
+  "@web.admin.metadata.tab.seasons": {
+    "description": "Web: Metadata manager title editor (on the Metadata manager page and in the Edit Metadata dialog of a movie, show, season or episode page): tab of a show with its seasons and their episodes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.type.movie": "Movie",
+  "@web.admin.metadata.type.movie": {
+    "description": "Web: Metadata manager: type of a title in the list and the title header.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.type.show": "Show",
+  "@web.admin.metadata.type.show": {
+    "description": "Web: Metadata manager: type of a title in the list and the title header (a TV show).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.metadata.unmatched": "Unmatched",
+  "@web.admin.metadata.unmatched": {
+    "description": "Web: Metadata manager: badge on a title that no metadata provider matched.",
     "x-platforms": [
       "web"
     ]
@@ -119988,6 +120483,20 @@
   "web.admin.shell.nav.page.markers.label": "Markers",
   "@web.admin.shell.nav.page.markers.label": {
     "description": "Web admin sidebar: name of the Markers admin page, in the sidebar and the admin search (⌘K) results.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.shell.nav.page.metadataManager.description": "Edit details and artwork for every movie and show, and lock them against refreshes",
+  "@web.admin.shell.nav.page.metadataManager.description": {
+    "description": "Web: admin sidebar and command palette: description of the Metadata manager page, under the Libraries topic.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.shell.nav.page.metadataManager.label": "Metadata manager",
+  "@web.admin.shell.nav.page.metadataManager.label": {
+    "description": "Web: admin sidebar and command palette: name of the Metadata manager page, under the Libraries topic.",
     "x-platforms": [
       "web"
     ]
@@ -155537,6 +156046,32 @@
       "web"
     ]
   },
+  "web.item.editMetadata.saveBar.label": "Unsaved changes to {title}",
+  "@web.item.editMetadata.saveBar.label": {
+    "description": "Web: Metadata manager: accessible label of the floating bar at the bottom of the screen that saves or discards an editor's changes. {title}: the title, season or episode being edited.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.editMetadata.saveBar.saveShort": "Save",
+  "@web.item.editMetadata.saveBar.saveShort": {
+    "description": "Web: Metadata manager: Save button of the floating save bar on narrow screens; wider screens show the longer Save Changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.editMetadata.saveBar.title": "Unsaved changes",
+  "@web.item.editMetadata.saveBar.title": {
+    "description": "Web: Metadata manager: heading of the floating bar at the bottom of the screen that appears while an editor has changes to save or discard.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.item.editMetadata.saveChanges": "Save Changes",
   "@web.item.editMetadata.saveChanges": {
     "description": "Web: button in the Edit Metadata footer that saves the edits and closes the dialog.",
@@ -156394,7 +156929,14 @@
   },
   "web.item.images.applyPoster": "Apply Poster",
   "@web.item.images.applyPoster": {
-    "description": "Web: button under the image grid that makes the selected image the item's poster.",
+    "description": "Web: button in the Images section's toolbar of the Edit Metadata dialog that makes the selected image the item's poster.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.images.applyStill": "Apply Still",
+  "@web.item.images.applyStill": {
+    "description": "Web: Images section of the Edit Metadata dialog for an episode: button that makes the selected image the episode's still.",
     "x-platforms": [
       "web"
     ]
@@ -156481,6 +157023,13 @@
       "web"
     ]
   },
+  "web.item.images.stills": "Stills",
+  "@web.item.images.stills": {
+    "description": "Web: tab in the Images section of the Edit Metadata dialog for an episode that lists episode stills (frame images from the episode).",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.item.images.textless": "Textless",
   "@web.item.images.textless": {
     "description": "Web: toggle button in the Images section that shows only artwork without any text on it.",
@@ -156519,6 +157068,13 @@
   "web.item.images.uploadPoster": "Upload poster",
   "@web.item.images.uploadPoster": {
     "description": "Web: accessible label of the Upload button on the Posters tab; picks an image file to use as the poster.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.images.uploadStill": "Upload still",
+  "@web.item.images.uploadStill": {
+    "description": "Web: Images section of the Edit Metadata dialog for an episode: button that uploads an image file as the episode's still.",
     "x-platforms": [
       "web"
     ]
@@ -158892,6 +159448,20 @@
   "web.markers.saveFailed": "Failed to save markers",
   "@web.markers.saveFailed": {
     "description": "Web: error in the player's marker editor panel when saving failed without a reason from the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.metadataManager.page.subtitle": "Edit details for the movies and shows in your libraries, and lock what a refresh should keep.",
+  "@web.metadataManager.page.subtitle": {
+    "description": "Web: Metadata manager page for metadata curators (people who may edit metadata but are not administrators): subtitle under the page title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.metadataManager.page.title": "Metadata manager",
+  "@web.metadataManager.page.title": {
+    "description": "Web: Metadata manager page for metadata curators: page title.",
     "x-platforms": [
       "web"
     ]
@@ -181850,6 +182420,13 @@
   "web.shell.sidebar.mainNavigation": "Main navigation",
   "@web.shell.sidebar.mainNavigation": {
     "description": "Web app sidebar: accessible name of the main navigation landmark. Not visible text.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.shell.sidebar.metadataManager": "Metadata manager",
+  "@web.shell.sidebar.metadataManager": {
+    "description": "Web: main sidebar link to the Metadata manager, shown to metadata curators who are not administrators.",
     "x-platforms": [
       "web"
     ]
