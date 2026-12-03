@@ -86709,9 +86709,9 @@
       "web"
     ]
   },
-  "web.admin.insights.ai.empty": "No AI usage in this period. Silo counts tokens for every request an AI provider answers.",
+  "web.admin.insights.ai.empty": "No AI usage in this period.",
   "@web.admin.insights.ai.empty": {
-    "description": "Web admin, Insights page, AI usage tab: shown instead of the tab's content when no AI request was answered in the selected period.",
+    "description": "Web admin, Insights page, AI usage tab: shown instead of the tab's content when no AI request was counted in the selected period.",
     "x-platforms": [
       "web"
     ]
