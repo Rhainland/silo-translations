@@ -19138,7 +19138,7 @@
   "web.markers.history.cleared": "Wyczyszczono: {kind}",
   "web.markers.history.empty": "Brak zapisanych zmian znaczników.",
   "web.markers.history.none": "brak",
-  "web.markers.history.reset": "Przywrócono automatyczny znacznik: {kind}",
+  "web.markers.history.reset": "Przełączono na automatyczne: {kind}",
   "web.markers.history.set": "Ustawiono: {kind}",
   "web.markers.history.title": "Ostatnie zmiany",
   "web.markers.history.unknownUser": "Nieznany użytkownik",

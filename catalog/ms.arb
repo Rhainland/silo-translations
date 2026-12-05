@@ -19122,7 +19122,7 @@
   "web.library.watchlist.titlesHintRequested": "Tajuk ini belum ada dalam pustaka, jadi tidak boleh dimainkan. Tajuk ini telah diminta untuk anda. Apabila satu tajuk tiba, ia dipindahkan ke Dalam pustaka anda dan anda menerima pemberitahuan.",
   "web.library.watchlist.updateFailed": "Gagal mengemas kini senarai tontonan",
   "web.markers.dialog.clearLabel": "Kosongkan {kind}",
-  "web.markers.dialog.description": "Tetapkan masa intro, imbasan semula, kredit dan pratonton. Gunakan m:ss atau h:mm:ss; biarkan kedua-dua medan kosong untuk mengalih keluar penanda. Penanda yang dialih keluar kekal tiada melalui pengesanan dan imbasan semula sehingga anda menetapkannya lagi atau menggunakan penanda automatik.",
+  "web.markers.dialog.description": "Tetapkan masa intro, imbas kembali, kredit dan pratonton. Gunakan m:ss atau h:mm:ss; biarkan kedua-dua medan kosong untuk mengalih keluar penanda. Penanda yang dialih keluar kekal tiada melalui pengesanan dan imbasan semula sehingga anda menetapkannya lagi atau menggunakan penanda automatik.",
   "web.markers.dialog.endBeforeStart": "{kind}: tamat mesti selepas mula.",
   "web.markers.dialog.endLabel": "Tamat {kind}",
   "web.markers.dialog.endPlaceholder": "tamat",
