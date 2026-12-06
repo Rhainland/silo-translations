@@ -102312,6 +102312,30 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.collections.syncedList.listOrder": {
+    "source": "f61e6d312591958f",
+    "value": "a9502edc91777be1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.syncedList.listOrderCustom": {
+    "source": "c5319eb2370dd531",
+    "value": "a2c469e8bbd6a43e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.syncedList.listOrderHelp": {
+    "source": "51733d18775375a8",
+    "value": "1c3f24b4ee7583cd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.syncedList.listOrderRank": {
+    "source": "771aebe87128c588",
+    "value": "71224ca4efc618db",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.collections.syncedList.matchInto": {
     "source": "b7b3eee3ca1891be",
     "value": "022f561414d265a3",
