@@ -17064,7 +17064,7 @@
   "web.collections.syncedList.follows": "Følger",
   "web.collections.syncedList.listOrder": "MDBList-rækkefølge",
   "web.collections.syncedList.listOrderCustom": "Tilpasset rækkefølge",
-  "web.collections.syncedList.listOrderHelp": "Tilpasset rækkefølge følger den rækkefølge, der er sat manuelt med Custom Order på listens MDBList-side. Behold MDBList-rangering for lister, som ingen har omarrangeret. Private lister kommer altid i MDBList-rangering. Behold Rækkefølge sat til Listerækkefølge for at vise titlerne i denne rækkefølge.",
+  "web.collections.syncedList.listOrderHelp": "Tilpasset rækkefølge følger den rækkefølge, der er sat manuelt med Custom Order på listens MDBList-side. Behold MDBList-rangering for lister, som ingen har omarrangeret. Private lister kommer altid i MDBList-rangering. Behold Rækkefølge sat til Listens rækkefølge for at vise titlerne i denne rækkefølge.",
   "web.collections.syncedList.listOrderRank": "MDBList-rangering",
   "web.collections.syncedList.matchInto": "Match til",
   "web.collections.syncedList.onlyKind": "{kind, select, movies {Denne liste har kun film.} other {Denne liste har kun serier.}}",

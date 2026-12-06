@@ -17064,7 +17064,7 @@
   "web.collections.syncedList.follows": "Следва",
   "web.collections.syncedList.listOrder": "Подредба в MDBList",
   "web.collections.syncedList.listOrderCustom": "Персонализирана подредба",
-  "web.collections.syncedList.listOrderHelp": "Опцията „Персонализирана подредба“ следва реда, зададен ръчно с Custom Order на страницата на списъка в MDBList. Оставете „Класиране в MDBList“ за списъци, които никой не е пренареждал. Частните списъци винаги идват по класирането в MDBList. За да се показват заглавията в този ред, оставете за „Подредба“ стойността „Подредба на списъка“.",
+  "web.collections.syncedList.listOrderHelp": "Опцията „Персонализирана подредба“ следва реда, зададен ръчно с Custom Order на страницата на списъка в MDBList. Оставете „Класиране в MDBList“ за списъци, които никой не е пренареждал. Частните списъци винаги идват по класирането в MDBList. За да се показват заглавията в този ред, оставете за „Подредба“ стойността „Ред в списъка“.",
   "web.collections.syncedList.listOrderRank": "Класиране в MDBList",
   "web.collections.syncedList.matchInto": "Съпоставяне в",
   "web.collections.syncedList.onlyKind": "{kind, select, movies {Този списък съдържа само филми.} other {Този списък съдържа само сериали.}}",
