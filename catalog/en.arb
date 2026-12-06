@@ -143292,6 +143292,34 @@
       "web"
     ]
   },
+  "web.collections.syncedList.listOrder": "MDBList order",
+  "@web.collections.syncedList.listOrder": {
+    "description": "Web synced list editor, MDBList source: label of the choice between MDBList's ranking and the list owner's hand-arranged order.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.syncedList.listOrderCustom": "Custom order",
+  "@web.collections.syncedList.listOrderCustom": {
+    "description": "Web synced list editor, List order option: follow the order the list's owner arranged by hand on MDBList (MDBList calls it Custom Order).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.syncedList.listOrderHelp": "Custom order follows the order set by hand with Custom Order on the list's MDBList page. Keep MDBList ranking for lists nobody reordered. Private lists always come in MDBList ranking. To show titles in this order, keep Order set to List order.",
+  "@web.collections.syncedList.listOrderHelp": {
+    "description": "Web synced list editor, help under MDBList order. \"Custom Order\" is MDBList's own name for its sort and stays in English. \"Order\" and \"List order\" name the collection's Order field and its List order option; translate them as those labels are translated.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.syncedList.listOrderRank": "MDBList ranking",
+  "@web.collections.syncedList.listOrderRank": {
+    "description": "Web synced list editor, List order option: MDBList's own ranking of the list, the default.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.syncedList.matchInto": "Match into",
   "@web.collections.syncedList.matchInto": {
     "description": "Web synced list editor: lead before the libraries the list's titles are matched into.",
