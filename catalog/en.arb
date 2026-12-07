@@ -28230,6 +28230,59 @@
       "android"
     ]
   },
+  "player.subtitles.brightness": "Brightness",
+  "@player.subtitles.brightness": {
+    "description": "Video player subtitle menu: row label and section heading for subtitle brightness, which dims subtitles separately for SDR, HDR and Dolby Vision video.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.brightnessActiveRange": "{range} Brightness",
+  "@player.subtitles.brightnessActiveRange": {
+    "description": "Video player subtitle menu: quick row that adjusts subtitle brightness for the dynamic range of the video now playing. {range}: the dynamic range name, one of player.subtitles.brightnessSdr, player.subtitles.brightnessHdr or player.subtitles.brightnessDolbyVision (for example “HDR” or “Dolby Vision”).",
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.brightnessDolbyVision": "Dolby Vision",
+  "@player.subtitles.brightnessDolbyVision": {
+    "description": "Video player subtitle menu > Brightness: short label for Dolby Vision video, beside its brightness value. Dolby Vision is a brand name. Also passed as {range} to player.subtitles.brightnessActiveRange.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.brightnessHdr": "HDR",
+  "@player.subtitles.brightnessHdr": {
+    "description": "Video player subtitle menu > Brightness: short label for HDR video (HDR10, HDR10+, HLG), beside its brightness value. Also passed as {range} to player.subtitles.brightnessActiveRange.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.brightnessNote": "Dims subtitles without making them transparent. Applies to text, ASS, and image-based subtitles.",
+  "@player.subtitles.brightnessNote": {
+    "description": "Video player subtitle menu > Brightness: note under the brightness controls. ASS is a subtitle format name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.brightnessSdr": "SDR",
+  "@player.subtitles.brightnessSdr": {
+    "description": "Video player subtitle menu > Brightness: short label for standard dynamic range video, beside its brightness value. Also passed as {range} to player.subtitles.brightnessActiveRange.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "player.subtitles.builtInStylingNote": "Subtitles with their own built-in styling keep their original appearance; image-based subtitles keep their authored fonts and colors but follow the size, position, and background settings.",
   "@player.subtitles.builtInStylingNote": {
     "description": "Apple iOS: note under the device settings switches on the Subtitle Appearance page of the iPhone and iPad player settings sheet while Use device settings is off.",
@@ -39069,6 +39122,69 @@
       "android"
     ]
   },
+  "settings.subtitles.brightness": "Brightness",
+  "@settings.subtitles.brightness": {
+    "description": "Settings > Subtitles (Apple and Android apps): section heading and row label for the subtitle brightness settings, which dim subtitles separately for SDR, HDR and Dolby Vision video.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessDolbyVision": "Dolby Vision Brightness",
+  "@settings.subtitles.brightnessDolbyVision": {
+    "description": "Settings > Subtitles > Brightness: row label and picker title for subtitle brightness during Dolby Vision playback. Dolby Vision is a brand name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessFooter": "Dims subtitles without making them transparent. Applies to text, ASS, and image-based subtitles.",
+  "@settings.subtitles.brightnessFooter": {
+    "description": "Settings > Subtitles > Brightness: help footer under the subtitle brightness controls. ASS is a subtitle format name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessHdr": "HDR Brightness",
+  "@settings.subtitles.brightnessHdr": {
+    "description": "Settings > Subtitles > Brightness: row label and picker title for subtitle brightness during HDR10, HDR10+ and HLG playback.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessScopeDeviceOnly": "Brightness is saved only on this device. Other devices use the profile’s settings.",
+  "@settings.subtitles.brightnessScopeDeviceOnly": {
+    "description": "Settings > Subtitles > Brightness (phone, tablet, Mac, Android TV): footer while subtitle brightness is set for this device only.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessScopeDeviceOnlyAppleTv": "Brightness is saved only on this Apple TV. Other devices use the profile’s settings.",
+  "@settings.subtitles.brightnessScopeDeviceOnlyAppleTv": {
+    "description": "Apple TV Settings > Subtitles > Brightness: footer while subtitle brightness is set for this Apple TV only.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.subtitles.brightnessScopeProfile": "Brightness is saved for this profile on all devices.",
+  "@settings.subtitles.brightnessScopeProfile": {
+    "description": "Settings > Subtitles > Brightness: footer while subtitle brightness follows the profile, so it applies on every device.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessSdr": "SDR Brightness",
+  "@settings.subtitles.brightnessSdr": {
+    "description": "Settings > Subtitles > Brightness: row label and picker title for subtitle brightness during SDR (standard dynamic range) playback.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "settings.subtitles.color.black": "Black",
   "@settings.subtitles.color.black": {
     "description": "Android phone: subtitle color choice on Settings → Subtitles.",
@@ -39377,6 +39493,14 @@
       "android"
     ]
   },
+  "settings.subtitles.resetBrightness": "Reset Brightness",
+  "@settings.subtitles.resetBrightness": {
+    "description": "Settings > Subtitles > Brightness (Apple and Android apps): destructive action that resets SDR, HDR and Dolby Vision subtitle brightness to 100%.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "settings.subtitles.resetConfirm": "Reset",
   "@settings.subtitles.resetConfirm": {
     "description": "Android TV Settings > Subtitles: confirm button of the dialog that resets subtitle appearance. Apple TV Settings > Subtitles: confirm button of the Reset Appearance dialog.",
@@ -39558,6 +39682,13 @@
   "settings.subtitles.tvHeader.appearance": "APPEARANCE",
   "@settings.subtitles.tvHeader.appearance": {
     "description": "Apple TV Settings > Subtitles: uppercase section heading over the subtitle preview and style options. Keep it uppercase where the script has case.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.subtitles.tvHeader.brightness": "BRIGHTNESS",
+  "@settings.subtitles.tvHeader.brightness": {
+    "description": "Apple TV Settings > Subtitles: uppercase section heading over the subtitle brightness options for SDR, HDR and Dolby Vision. Keep it uppercase where the script has case.",
     "x-platforms": [
       "apple"
     ]
@@ -40599,6 +40730,24 @@
   "settingsManifest.playback.subtitle_appearance.label": "Subtitle appearance",
   "@settingsManifest.playback.subtitle_appearance.label": {
     "description": "Label of the playback.subtitle_appearance setting in settings screens. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.playback.subtitle_brightness.description": "Set separate subtitle brightness for SDR, HDR, and Dolby Vision playback.",
+  "@settingsManifest.playback.subtitle_brightness.description": {
+    "description": "Help text under the playback.subtitle_brightness setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.playback.subtitle_brightness.label": "Subtitle brightness",
+  "@settingsManifest.playback.subtitle_brightness.label": {
+    "description": "Label of the playback.subtitle_brightness setting in settings screens. From the server's settings manifest.",
     "x-platforms": [
       "web",
       "apple",
@@ -77693,6 +77842,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.subtitleBrightnessTitle": "Subtitle brightness",
+  "@web.admin.devices.subtitleBrightnessTitle": {
+    "description": "Web: admin Devices page: heading of the dialog that edits one device’s subtitle brightness override for SDR, HDR and Dolby Vision.",
     "x-platforms": [
       "web"
     ]
@@ -172776,6 +172932,13 @@
       "web"
     ]
   },
+  "web.settings.device.changeBrightness": "Change brightness",
+  "@web.settings.device.changeBrightness": {
+    "description": "Web Device Settings: button that opens the editor for this device’s subtitle brightness (SDR, HDR and Dolby Vision), which overrides the profile’s brightness on this device.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.device.changedCount": "{count, plural, one {{count_text} thing set differently} other {{count_text} things set differently}}",
   "@web.settings.device.changedCount": {
     "description": "Web Settings → Your Devices: part of the device summary line (joined with \" · \"): how many settings this device overrides. {count}: number of overridden settings. {count_text}: the same number, as written.",
@@ -180004,6 +180167,69 @@
       "web"
     ]
   },
+  "web.settings.subtitleAppearance.brightness.description": "Set separate subtitle brightness for SDR, HDR, and Dolby Vision playback. Dims text, ASS, and PGS subtitles without transparency.",
+  "@web.settings.subtitleAppearance.brightness.description": {
+    "description": "Web Settings > Subtitle appearance: description under the Brightness card title. ASS and PGS are subtitle format names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.dolbyVisionDescription": "Brightness for Dolby Vision playback.",
+  "@web.settings.subtitleAppearance.brightness.dolbyVisionDescription": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: help under the Dolby Vision brightness slider. Dolby Vision is a brand name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.dolbyVisionLabel": "Dolby Vision brightness",
+  "@web.settings.subtitleAppearance.brightness.dolbyVisionLabel": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: label of the slider for subtitle brightness during Dolby Vision playback. Dolby Vision is a brand name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.hdrDescription": "Brightness for HDR10, HDR10+, and HLG playback.",
+  "@web.settings.subtitleAppearance.brightness.hdrDescription": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: help under the HDR brightness slider.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.hdrLabel": "HDR brightness",
+  "@web.settings.subtitleAppearance.brightness.hdrLabel": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: label of the slider for subtitle brightness during HDR playback.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.previewRange": "Preview range",
+  "@web.settings.subtitleAppearance.brightness.previewRange": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: label of the choice of dynamic range (SDR, HDR or Dolby Vision) whose brightness the subtitle preview shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.sdrDescription": "Brightness for standard dynamic range playback.",
+  "@web.settings.subtitleAppearance.brightness.sdrDescription": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: help under the SDR brightness slider.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.sdrLabel": "SDR brightness",
+  "@web.settings.subtitleAppearance.brightness.sdrLabel": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: label of the slider for subtitle brightness during SDR (standard dynamic range) playback.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.title": "Brightness",
+  "@web.settings.subtitleAppearance.brightness.title": {
+    "description": "Web Settings > Subtitle appearance: title of the card that sets subtitle brightness separately for SDR, HDR and Dolby Vision video.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.subtitleAppearance.language.spokenDescription": "Prefer a spoken language for this profile when multiple tracks are available.",
   "@web.settings.subtitleAppearance.language.spokenDescription": {
     "description": "Web Settings → Language & Subtitles: Spoken language row description.",
@@ -180554,6 +180780,53 @@
   "web.settings.subtitlePanel.backgroundOpacity": "Background opacity",
   "@web.settings.subtitlePanel.backgroundOpacity": {
     "description": "Web subtitle appearance panel: screen-reader name of the background box opacity percentage field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightness": "Brightness",
+  "@web.settings.subtitlePanel.brightness": {
+    "description": "Web subtitle appearance panel: label of the subtitle brightness section, which dims subtitles separately for SDR, HDR and Dolby Vision video.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightnessActiveRange": "Playing in {range}",
+  "@web.settings.subtitlePanel.brightnessActiveRange": {
+    "description": "Web subtitle appearance panel, Brightness section: note naming the dynamic range of the video now playing. {range}: one of web.settings.subtitlePanel.brightnessSdr, web.settings.subtitlePanel.brightnessHdr or web.settings.subtitlePanel.brightnessDolbyVision (for example “Dolby Vision”).",
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightnessDescription": "Dims text, ASS, and PGS subtitles without making them transparent.",
+  "@web.settings.subtitlePanel.brightnessDescription": {
+    "description": "Web subtitle appearance panel, Brightness section: help under the brightness sliders. ASS and PGS are subtitle format names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightnessDolbyVision": "Dolby Vision",
+  "@web.settings.subtitlePanel.brightnessDolbyVision": {
+    "description": "Web subtitle appearance panel, Brightness section: label of the slider for Dolby Vision video. Dolby Vision is a brand name. Also passed as {range} to web.settings.subtitlePanel.brightnessActiveRange.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightnessHdr": "HDR",
+  "@web.settings.subtitlePanel.brightnessHdr": {
+    "description": "Web subtitle appearance panel, Brightness section: label of the slider for HDR video (HDR10, HDR10+, HLG). Also passed as {range} to web.settings.subtitlePanel.brightnessActiveRange.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightnessSdr": "SDR",
+  "@web.settings.subtitlePanel.brightnessSdr": {
+    "description": "Web subtitle appearance panel, Brightness section: label of the slider for standard dynamic range video. Also passed as {range} to web.settings.subtitlePanel.brightnessActiveRange.",
     "x-platforms": [
       "web"
     ]
