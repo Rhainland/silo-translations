@@ -20525,6 +20525,42 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "player.subtitles.brightness": {
+    "source": "f916a404bfcc256b",
+    "value": "4b60ba389afc1f9c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.subtitles.brightnessActiveRange": {
+    "source": "e08810bdbe8d7719",
+    "value": "756bc6c7940a7dee",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.subtitles.brightnessDolbyVision": {
+    "source": "35ae38a66eea4a72",
+    "value": "fa509ea61d64b81c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.subtitles.brightnessHdr": {
+    "source": "df66205e21930a82",
+    "value": "607901812664e226",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.subtitles.brightnessNote": {
+    "source": "bbb495f9437f7950",
+    "value": "b386d936d1d189d4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.subtitles.brightnessSdr": {
+    "source": "3f1eea5f334ad608",
+    "value": "3e2137826a13d4db",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "player.subtitles.builtInStylingNote": {
     "source": "e07033b57d1ae0b8",
     "value": "e32b918ebf0a9791",
@@ -28451,6 +28487,54 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "settings.subtitles.brightness": {
+    "source": "75f54b983422c3af",
+    "value": "4b60ba389afc1f9c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessDolbyVision": {
+    "source": "608f1990397c36b0",
+    "value": "7c07db45a007c46e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessFooter": {
+    "source": "45c756a423cfc434",
+    "value": "b386d936d1d189d4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessHdr": {
+    "source": "9ac89d354ed75a68",
+    "value": "d93be83551956ac4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessScopeDeviceOnly": {
+    "source": "443fdd8a277d3018",
+    "value": "e11720c6629469de",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessScopeDeviceOnlyAppleTv": {
+    "source": "c4914479af006794",
+    "value": "c99375db86f389a4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessScopeProfile": {
+    "source": "6ca3bf6390779bef",
+    "value": "fbd23be1b655f862",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessSdr": {
+    "source": "25f9c3f979d568a4",
+    "value": "50dc65238cc9fd8e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "settings.subtitles.color.black": {
     "source": "dffdde17a4e7c811",
     "value": "efd2ae43a0cf5f1a",
@@ -28697,6 +28781,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "settings.subtitles.resetBrightness": {
+    "source": "3991e7f354d188f1",
+    "value": "9f2d153c92b61b9e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "settings.subtitles.resetConfirm": {
     "source": "98a626ad2381d0c5",
     "value": "252d16cdec9c65d4",
@@ -28844,6 +28934,12 @@
   "settings.subtitles.tvHeader.appearance": {
     "source": "a79de14d6bd3be91",
     "value": "f1cd655a5837981f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.tvHeader.brightness": {
+    "source": "99ba8df8d4543aa8",
+    "value": "4b60ba389afc1f9c",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -29552,6 +29648,18 @@
   "settingsManifest.playback.subtitle_appearance.label": {
     "source": "c20eb1852697653a",
     "value": "35bfe6a52a750ca0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settingsManifest.playback.subtitle_brightness.description": {
+    "source": "521c9b44c89aa7a0",
+    "value": "4d0593bf0aca432a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settingsManifest.playback.subtitle_brightness.label": {
+    "source": "25a37dc3e1426075",
+    "value": "38fe4c07f22336d5",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -55148,6 +55256,12 @@
   "web.admin.devices.subtitle": {
     "source": "36940b3eb2318bd7",
     "value": "472789b0ca833e63",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.devices.subtitleBrightnessTitle": {
+    "source": "6963a3d7997b3488",
+    "value": "38fe4c07f22336d5",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -123754,6 +123868,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.settings.device.changeBrightness": {
+    "source": "1271f7e555103a03",
+    "value": "6ed6c0c02d91cdf4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.settings.device.changedCount": {
     "source": "b48534c32b535d1e",
     "value": "c5cc38223b22a783",
@@ -129262,6 +129382,60 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.settings.subtitleAppearance.brightness.description": {
+    "source": "46be74b185d3d0f6",
+    "value": "b51eee94caf97fab",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.dolbyVisionDescription": {
+    "source": "ab2ebb4a0a1c6d3b",
+    "value": "b50426bd37c81a78",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.dolbyVisionLabel": {
+    "source": "c63b56ef5c563b8d",
+    "value": "7c07db45a007c46e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.hdrDescription": {
+    "source": "bc01ca723e3e1013",
+    "value": "bc2fa26710e8d02b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.hdrLabel": {
+    "source": "1aab6c4bff94fa4e",
+    "value": "d93be83551956ac4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.previewRange": {
+    "source": "196459cb68b7aa4e",
+    "value": "25a23c156970686b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.sdrDescription": {
+    "source": "64d4db0a938a9903",
+    "value": "e7d97ba4a7e14e99",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.sdrLabel": {
+    "source": "9b30e9d5cf1f4c35",
+    "value": "50dc65238cc9fd8e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.title": {
+    "source": "d292f2584220eca7",
+    "value": "4b60ba389afc1f9c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.settings.subtitleAppearance.language.spokenDescription": {
     "source": "f82be3e3282a5628",
     "value": "bb64ad8db4a537ef",
@@ -129721,6 +129895,42 @@
   "web.settings.subtitlePanel.backgroundOpacity": {
     "source": "a76000fd6573b9d4",
     "value": "e82d182c24460f34",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightness": {
+    "source": "5dfb7ef4481cd7be",
+    "value": "4b60ba389afc1f9c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightnessActiveRange": {
+    "source": "cd38c9ab070c5a1c",
+    "value": "461521d250796f71",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightnessDescription": {
+    "source": "8e00e1716b3a41be",
+    "value": "3473d8aa9c5ce700",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightnessDolbyVision": {
+    "source": "7a0a7242404b4fea",
+    "value": "fa509ea61d64b81c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightnessHdr": {
+    "source": "33b14eea0d5ac493",
+    "value": "607901812664e226",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightnessSdr": {
+    "source": "e08728cc857a47e7",
+    "value": "3e2137826a13d4db",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
