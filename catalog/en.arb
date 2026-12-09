@@ -8192,6 +8192,18 @@
       }
     }
   },
+  "detail.missing.optionsToRequest": "Options: request Season {season}",
+  "@detail.missing.optionsToRequest": {
+    "description": "Roku: chip on a focused card standing for several missing episodes, where OK unfolds the run and the remote's Options (✱) button requests the season. Roku's counterpart of detail.missing.holdToRequest, which has no long press. {season}: the season number.",
+    "x-platforms": [
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
   "detail.missing.request": "Request",
   "@detail.missing.request": {
     "description": "Button on a missing episode's card (Apple; Android; Roku). It requests the episode's whole season, since requests name seasons.",
