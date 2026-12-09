@@ -149975,17 +149975,12 @@
       }
     }
   },
-  "web.detail.missing.fold": "{count, plural, one {Fold # missing episode} other {Fold # missing episodes}}",
+  "web.detail.missing.fold": "Fold",
   "@web.detail.missing.fold": {
-    "description": "Web: card at each end of an unfolded run of missing episodes; it folds them back into one card. {count}: how many, at least 4.",
+    "description": "Web: title of the card at each end of an unfolded run of missing episodes; it folds them back into one card. web.detail.missing.stackCount (“12 missing episodes”) sits underneath. Verb.",
     "x-platforms": [
       "web"
-    ],
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
+    ]
   },
   "web.detail.missing.request": "Request",
   "@web.detail.missing.request": {
@@ -150009,6 +150004,13 @@
   "web.detail.missing.requested": "Requested",
   "@web.detail.missing.requested": {
     "description": "Web: label on a missing episode's card once its season has been requested.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.requesting": "Requesting…",
+  "@web.detail.missing.requesting": {
+    "description": "Web: label on a missing episode's request button while the season request is being sent.",
     "x-platforms": [
       "web"
     ]
@@ -150047,7 +150049,7 @@
       }
     }
   },
-  "web.detail.missing.stackLabel": "{count, plural, one {# missing episode, {first} to {last}. Show it.} other {# missing episodes, {first} to {last}. Show them all.}}",
+  "web.detail.missing.stackLabel": "{count, plural, one {# missing episode} other {# missing episodes}}, {first} to {last}. Show all.",
   "@web.detail.missing.stackLabel": {
     "description": "Web: screen reader label of a folded run of missing episodes; activating it unfolds them. {count}: how many, at least 4. {first}, {last}: episode codes such as “S60E101”.",
     "x-platforms": [
@@ -150057,21 +150059,6 @@
       "count": {
         "type": "int"
       },
-      "first": {
-        "type": "String"
-      },
-      "last": {
-        "type": "String"
-      }
-    }
-  },
-  "web.detail.missing.stackTitle": "{first}–{last}",
-  "@web.detail.missing.stackTitle": {
-    "description": "Web: caption under a folded run of missing episodes: the range of episode codes. {first}, {last}: episode codes such as “S60E101” and “S60E200”.",
-    "x-platforms": [
-      "web"
-    ],
-    "placeholders": {
       "first": {
         "type": "String"
       },
