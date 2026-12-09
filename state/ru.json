@@ -10325,6 +10325,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "error.node_pairing_closed": {
+    "source": "26d7c3cd9522e609",
+    "value": "e57d6db76c007919",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "error.not_acceptable": {
     "source": "00c5d035ffdbe612",
     "value": "a66181f808d04886",
@@ -20525,6 +20531,42 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "player.subtitles.brightness": {
+    "source": "f916a404bfcc256b",
+    "value": "94b0411574ad071e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.subtitles.brightnessActiveRange": {
+    "source": "e08810bdbe8d7719",
+    "value": "0a38ce1925c6700a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.subtitles.brightnessDolbyVision": {
+    "source": "35ae38a66eea4a72",
+    "value": "fa509ea61d64b81c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.subtitles.brightnessHdr": {
+    "source": "df66205e21930a82",
+    "value": "607901812664e226",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.subtitles.brightnessNote": {
+    "source": "bbb495f9437f7950",
+    "value": "a075bd419584bd53",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.subtitles.brightnessSdr": {
+    "source": "3f1eea5f334ad608",
+    "value": "3e2137826a13d4db",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "player.subtitles.builtInStylingNote": {
     "source": "e07033b57d1ae0b8",
     "value": "eb277e3edc051d63",
@@ -28451,6 +28493,60 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "settings.subtitles.brightness": {
+    "source": "75f54b983422c3af",
+    "value": "94b0411574ad071e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessDolbyVision": {
+    "source": "608f1990397c36b0",
+    "value": "50a2721d7737c2c8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessFooter": {
+    "source": "45c756a423cfc434",
+    "value": "a075bd419584bd53",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessHdr": {
+    "source": "9ac89d354ed75a68",
+    "value": "6a80a9c5157250db",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessSaveFailed": {
+    "source": "dc8afa10634fefca",
+    "value": "e72dc3b31799d787",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessScopeDeviceOnly": {
+    "source": "443fdd8a277d3018",
+    "value": "ce125db51cfa2beb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessScopeDeviceOnlyAppleTv": {
+    "source": "c4914479af006794",
+    "value": "d99c4ea1bdb60a16",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessScopeProfile": {
+    "source": "6ca3bf6390779bef",
+    "value": "3c8d8ef1a5e76da3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.brightnessSdr": {
+    "source": "25f9c3f979d568a4",
+    "value": "c78a32763d107147",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "settings.subtitles.color.black": {
     "source": "dffdde17a4e7c811",
     "value": "1ca9b6b05dfc4b3d",
@@ -28697,6 +28793,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "settings.subtitles.resetBrightness": {
+    "source": "3991e7f354d188f1",
+    "value": "4947e4452779450e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "settings.subtitles.resetConfirm": {
     "source": "98a626ad2381d0c5",
     "value": "407f871778d31070",
@@ -28844,6 +28946,12 @@
   "settings.subtitles.tvHeader.appearance": {
     "source": "a79de14d6bd3be91",
     "value": "7b9fda1b1e0177cf",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.subtitles.tvHeader.brightness": {
+    "source": "99ba8df8d4543aa8",
+    "value": "f0f34a541b64dd64",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -29552,6 +29660,18 @@
   "settingsManifest.playback.subtitle_appearance.label": {
     "source": "c20eb1852697653a",
     "value": "8a9d1879c247e676",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settingsManifest.playback.subtitle_brightness.description": {
+    "source": "521c9b44c89aa7a0",
+    "value": "ab7ebea0b98ea051",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settingsManifest.playback.subtitle_brightness.label": {
+    "source": "25a37dc3e1426075",
+    "value": "1b5118569086f886",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -55151,6 +55271,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.devices.subtitleBrightnessTitle": {
+    "source": "6963a3d7997b3488",
+    "value": "1b5118569086f886",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.devices.title": {
     "source": "c8d89126fa76ec82",
     "value": "2e29ee032cc0ac5d",
@@ -66713,6 +66839,228 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.nodes.addMac.appHelp": {
+    "source": "334b4a632d4a4d7c",
+    "value": "e5c39548cafe9e95",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.appTab": {
+    "source": "e8eadf31aed09993",
+    "value": "02110d46c22df1b7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.button": {
+    "source": "c1412e7780c41ceb",
+    "value": "01416c3b4c23819a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.cancelPairing": {
+    "source": "917226881df6acff",
+    "value": "e10e0dad8860b0ce",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.connection.custom": {
+    "source": "d4c150bf59de72ca",
+    "value": "e9f4631dc6868704",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.connection.customHint": {
+    "source": "f18e89ad1b39e80b",
+    "value": "b48bd213cf0d9005",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.connection.local": {
+    "source": "bd585348d6f0dc98",
+    "value": "7de9e2be0dd6a306",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.connection.localHint": {
+    "source": "210baef38aeb4f91",
+    "value": "088ddea7ca9e524a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.connection.tailscale": {
+    "source": "889489c2bcb40709",
+    "value": "88d90e2eef3374ce",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.connection.tailscaleHint": {
+    "source": "01693b511e8dd5a1",
+    "value": "9ce266ce014c2e21",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.connectionLabel": {
+    "source": "af5a4ad748fd479c",
+    "value": "543352b081d6da07",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.connectionsFailed": {
+    "source": "ce1361080059c2aa",
+    "value": "7d92ffe662b7fca1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.copied": {
+    "source": "046941cc9908d540",
+    "value": "d2d08c715ee66cbd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.copy": {
+    "source": "84e7f47afcc761dd",
+    "value": "1ecddf40bfeb28ab",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.create": {
+    "source": "eedd695801876984",
+    "value": "f8e07dd74d09ad2a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.description": {
+    "source": "bed5dd39f90c93d8",
+    "value": "46294e52a709db22",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.failure.addressNotAllowed": {
+    "source": "52ac9b06bb712c89",
+    "value": "7cf810b86846a38b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.failure.addressTaken": {
+    "source": "60e47383f7d6f261",
+    "value": "a0a921c9270a85e5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.failure.capabilitiesUnreadable": {
+    "source": "ab9fa6e03f0185a7",
+    "value": "ec7acb154b23a092",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.failure.noVideoToolbox": {
+    "source": "ce27ac615975b76a",
+    "value": "1c76e83b23d883e6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.failure.notThisNode": {
+    "source": "9000e06ce8e6d2f6",
+    "value": "8073ddf76dbae7d8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.failure.unreachable": {
+    "source": "e61511ecb90a02f7",
+    "value": "61fc7a4cb4d1ddd9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.macAddressLabel": {
+    "source": "885fe0d877978259",
+    "value": "f14caf514fee6a46",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.nameLabel": {
+    "source": "1f3d0b8beb638097",
+    "value": "0918b4ba92684eaa",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.publicWarning": {
+    "source": "c464a9cc25a585e0",
+    "value": "95e968e0e6d813f7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.requirements": {
+    "source": "3222d76cbd40c750",
+    "value": "e2fb621137484eb7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.serverAddressLabel": {
+    "source": "fbbbc68ef511897e",
+    "value": "9f02c9f6e34fe5d1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.status.checking": {
+    "source": "cfa7a67190b62f6c",
+    "value": "96b719b71dc75bb2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.status.confirmed": {
+    "source": "80207f2d0a1e3e6a",
+    "value": "b1a96eb31073ce84",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.status.expired": {
+    "source": "dfc34e9220b0a229",
+    "value": "db5d3dba95b62a4f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.status.retrying": {
+    "source": "57e266d5c0098dfe",
+    "value": "a50ae9544b19e2fe",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.status.revoked": {
+    "source": "38a7a578ef73ba9d",
+    "value": "cd1a1ca92497337c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.status.waiting": {
+    "source": "f0068b7f6dfd05ab",
+    "value": "f5b133057bb36506",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.terminalHelp": {
+    "source": "85264feb723d4e10",
+    "value": "b46ffb1b4beba00a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.terminalTab": {
+    "source": "7a83ce5422b36095",
+    "value": "48a1ed3c72a13111",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.title": {
+    "source": "ac3da25e2c62be2b",
+    "value": "01416c3b4c23819a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addMac.unencryptedWarning": {
+    "source": "8f683c7328a2a906",
+    "value": "021e7a099d1f113f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.nodes.backend.devicesInaccessible": {
     "source": "70279c6a94f3f46b",
     "value": "8fd72feace181707",
@@ -66878,6 +67226,18 @@
   "web.admin.nodes.deleteDialog.title": {
     "source": "e4254ad897eaf659",
     "value": "b08a8cb09029d6a8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.deniedFolders.line": {
+    "source": "1a6e752746fa65fc",
+    "value": "d6ee647c91089eae",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.deniedFolders.meaning": {
+    "source": "e61490c008bb270d",
+    "value": "a4bd82d4a478f4c2",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -67184,6 +67544,60 @@
   "web.admin.nodes.form.namePlaceholderTranscode": {
     "source": "225e855a5895c6c4",
     "value": "719759eb8a76fb4c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.form.pathMappings.add": {
+    "source": "292dc92e294b1901",
+    "value": "d45556f3a844db17",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.form.pathMappings.denied": {
+    "source": "6137a40075b898d0",
+    "value": "e94fe1412220f33a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.form.pathMappings.heading": {
+    "source": "b5c039a8e741d203",
+    "value": "315275baee789082",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.form.pathMappings.help": {
+    "source": "a1ee3dd986f7c152",
+    "value": "c9cc39848f22bd8e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.form.pathMappings.incomplete": {
+    "source": "3c343e4374d59625",
+    "value": "1499f8326d158f40",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.form.pathMappings.missing": {
+    "source": "7f028eb2ea9423c3",
+    "value": "d8601aefd0584d65",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.form.pathMappings.nodeLabel": {
+    "source": "ca978c57d47b53d5",
+    "value": "55d1dddf9bbd3558",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.form.pathMappings.removeAria": {
+    "source": "94c8fae7bf7ff7d7",
+    "value": "64803d952bfaf733",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.form.pathMappings.serverLabel": {
+    "source": "5a5bda80fcc43ea1",
+    "value": "6549c4ebd35c2b1c",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -67808,6 +68222,18 @@
   "web.admin.nodes.metric.network": {
     "source": "41e8bfde98d45e5c",
     "value": "8006cb7a49689c48",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.missingFolders.line": {
+    "source": "2ac882ff3f51eb87",
+    "value": "ed6b52c380a7547f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.missingFolders.meaning": {
+    "source": "9b33183c10113065",
+    "value": "76d196f8ab856fbc",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -79796,6 +80222,36 @@
   "web.admin.settings.playback.transcoding.preferLowerDescription": {
     "source": "f79abbf5764138af",
     "value": "98b88cc8e0794615",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.playback.transcoding.preset": {
+    "source": "3a9bf52da5651830",
+    "value": "15e07f3afb1c67e2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.playback.transcoding.presetBalanced": {
+    "source": "f7662e1c8b0fe248",
+    "value": "1dffa040dbd73a5c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.playback.transcoding.presetDescription": {
+    "source": "c098abf2a25bebaa",
+    "value": "2244d1cfef0a542f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.playback.transcoding.presetQuality": {
+    "source": "4da7388257a5f513",
+    "value": "43c6960012437a0a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.playback.transcoding.presetSpeed": {
+    "source": "6726950eb0903a3d",
+    "value": "70e98e32147cf4ec",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -123755,6 +124211,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.settings.device.changeBrightness": {
+    "source": "1271f7e555103a03",
+    "value": "dec384473e9eaeed",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.settings.device.changedCount": {
     "source": "b48534c32b535d1e",
     "value": "0b8027a6199ec4fe",
@@ -129263,6 +129725,60 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.settings.subtitleAppearance.brightness.description": {
+    "source": "46be74b185d3d0f6",
+    "value": "221d932a636178e8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.dolbyVisionDescription": {
+    "source": "ab2ebb4a0a1c6d3b",
+    "value": "c684c93514b2c612",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.dolbyVisionLabel": {
+    "source": "c63b56ef5c563b8d",
+    "value": "50a2721d7737c2c8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.hdrDescription": {
+    "source": "bc01ca723e3e1013",
+    "value": "121da53fbbd664bd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.hdrLabel": {
+    "source": "1aab6c4bff94fa4e",
+    "value": "6a80a9c5157250db",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.previewRange": {
+    "source": "196459cb68b7aa4e",
+    "value": "ef67c5ba0aad459e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.sdrDescription": {
+    "source": "64d4db0a938a9903",
+    "value": "714993ffcd97affa",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.sdrLabel": {
+    "source": "9b30e9d5cf1f4c35",
+    "value": "c78a32763d107147",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitleAppearance.brightness.title": {
+    "source": "d292f2584220eca7",
+    "value": "94b0411574ad071e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.settings.subtitleAppearance.language.spokenDescription": {
     "source": "f82be3e3282a5628",
     "value": "f7aaf993841e1bcf",
@@ -129722,6 +130238,42 @@
   "web.settings.subtitlePanel.backgroundOpacity": {
     "source": "a76000fd6573b9d4",
     "value": "5b73d431c1f36d6b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightness": {
+    "source": "5dfb7ef4481cd7be",
+    "value": "94b0411574ad071e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightnessActiveRange": {
+    "source": "cd38c9ab070c5a1c",
+    "value": "ea9f3ed8e4a04a7c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightnessDescription": {
+    "source": "8e00e1716b3a41be",
+    "value": "140f1f7ec3b1404d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightnessDolbyVision": {
+    "source": "7a0a7242404b4fea",
+    "value": "fa509ea61d64b81c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightnessHdr": {
+    "source": "33b14eea0d5ac493",
+    "value": "607901812664e226",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.subtitlePanel.brightnessSdr": {
+    "source": "e08728cc857a47e7",
+    "value": "3e2137826a13d4db",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
