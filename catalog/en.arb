@@ -8232,7 +8232,7 @@
   },
   "detail.missing.notifying": "Notifying",
   "@detail.missing.notifying": {
-    "description": "Button on a missing episode's card once the viewer asked to be notified about someone else's request for its season; selecting it again stops the notification (Apple; Android; Roku).",
+    "description": "Button on a missing episode's card once the viewer asked to be notified about someone else's request for its season; selecting it again stops the notification (Apple; Android; Roku). On TV it is also the detail page's main button while that card has focus.",
     "x-platforms": [
       "apple",
       "android",
@@ -8362,7 +8362,7 @@
   },
   "detail.missing.stopNotifyHint": "Stops notifying you when the request for Season {season} is complete",
   "@detail.missing.stopNotifyHint": {
-    "description": "Screen reader hint of the Notifying button on a missing episode's card (Apple; Android; Roku). {season}: the season number.",
+    "description": "Screen reader hint of the Notifying button on a missing episode's card: selecting it stops the notification the viewer gets when someone else's request for this season is complete; it does not cancel that request (Apple; Android; Roku). {season}: the season number.",
     "x-platforms": [
       "apple",
       "android",
