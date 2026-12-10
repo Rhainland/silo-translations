@@ -15090,6 +15090,10 @@
   "@error.node_deployment_managed": {
     "description": "Error message shown when the server answers with the v2 problem type `node_deployment_managed` (server title: \"Node managed by deployment configuration\"): an administrator tried to issue a key for, or delete, a transcode node that the API servers' deployment configuration lists. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
+  "error.node_pairing_closed": "This pairing expired, was cancelled, or was already used. Start Add a Mac again in Admin.",
+  "@error.node_pairing_closed": {
+    "description": "Error message shown when the server answers with the v2 problem type `node_pairing_closed` (server title: \"Node pairing closed\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
   "error.not_acceptable": "The server can’t answer in a format this app understands.",
   "@error.not_acceptable": {
     "description": "Error message shown when the server answers with the v2 problem type `not_acceptable` (server title: \"Not acceptable\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
@@ -28230,6 +28234,59 @@
       "android"
     ]
   },
+  "player.subtitles.brightness": "Brightness",
+  "@player.subtitles.brightness": {
+    "description": "Video player subtitle menu: row label and section heading for subtitle brightness, which dims subtitles separately for SDR, HDR and Dolby Vision video.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.brightnessActiveRange": "{range} Brightness",
+  "@player.subtitles.brightnessActiveRange": {
+    "description": "Video player subtitle menu: quick row that adjusts subtitle brightness for the dynamic range of the video now playing. {range}: the dynamic range name, one of player.subtitles.brightnessSdr, player.subtitles.brightnessHdr or player.subtitles.brightnessDolbyVision (for example “HDR” or “Dolby Vision”).",
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.brightnessDolbyVision": "Dolby Vision",
+  "@player.subtitles.brightnessDolbyVision": {
+    "description": "Video player subtitle menu > Brightness: short label for Dolby Vision video, beside its brightness value. Dolby Vision is a brand name. Also passed as {range} to player.subtitles.brightnessActiveRange.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.brightnessHdr": "HDR",
+  "@player.subtitles.brightnessHdr": {
+    "description": "Video player subtitle menu > Brightness: short label for HDR video (HDR10, HDR10+, HLG), beside its brightness value. Also passed as {range} to player.subtitles.brightnessActiveRange.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.brightnessNote": "Dims subtitles without making them transparent. Applies to text, ASS, and image-based subtitles.",
+  "@player.subtitles.brightnessNote": {
+    "description": "Video player subtitle menu > Brightness: note under the brightness controls. ASS is a subtitle format name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.brightnessSdr": "SDR",
+  "@player.subtitles.brightnessSdr": {
+    "description": "Video player subtitle menu > Brightness: short label for standard dynamic range video, beside its brightness value. Also passed as {range} to player.subtitles.brightnessActiveRange.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "player.subtitles.builtInStylingNote": "Subtitles with their own built-in styling keep their original appearance; image-based subtitles keep their authored fonts and colors but follow the size, position, and background settings.",
   "@player.subtitles.builtInStylingNote": {
     "description": "Apple iOS: note under the device settings switches on the Subtitle Appearance page of the iPhone and iPad player settings sheet while Use device settings is off.",
@@ -39069,6 +39126,77 @@
       "android"
     ]
   },
+  "settings.subtitles.brightness": "Brightness",
+  "@settings.subtitles.brightness": {
+    "description": "Settings > Subtitles (Apple and Android apps): section heading and row label for the subtitle brightness settings, which dim subtitles separately for SDR, HDR and Dolby Vision video.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessDolbyVision": "Dolby Vision Brightness",
+  "@settings.subtitles.brightnessDolbyVision": {
+    "description": "Settings > Subtitles > Brightness: row label and picker title for subtitle brightness during Dolby Vision playback. Dolby Vision is a brand name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessFooter": "Dims subtitles without making them transparent. Applies to text, ASS, and image-based subtitles.",
+  "@settings.subtitles.brightnessFooter": {
+    "description": "Settings > Subtitles > Brightness: help footer under the subtitle brightness controls. ASS is a subtitle format name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessHdr": "HDR Brightness",
+  "@settings.subtitles.brightnessHdr": {
+    "description": "Settings > Subtitles > Brightness: row label and picker title for subtitle brightness during HDR10, HDR10+ and HLG playback.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessSaveFailed": "Couldn't save subtitle brightness. Try again.",
+  "@settings.subtitles.brightnessSaveFailed": {
+    "description": "Android TV Settings > Subtitles > Brightness: error under the subtitle brightness controls when this TV couldn't save a brightness change, the Only on This Device switch, or Reset Brightness.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessScopeDeviceOnly": "Brightness is saved only on this device. Other devices use the profile’s settings.",
+  "@settings.subtitles.brightnessScopeDeviceOnly": {
+    "description": "Settings > Subtitles > Brightness (phone, tablet, Mac, Android TV): footer while subtitle brightness is set for this device only.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web"
+    ]
+  },
+  "settings.subtitles.brightnessScopeDeviceOnlyAppleTv": "Brightness is saved only on this Apple TV. Other devices use the profile’s settings.",
+  "@settings.subtitles.brightnessScopeDeviceOnlyAppleTv": {
+    "description": "Apple TV Settings > Subtitles > Brightness: footer while subtitle brightness is set for this Apple TV only.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.subtitles.brightnessScopeProfile": "Brightness is saved for this profile on all devices.",
+  "@settings.subtitles.brightnessScopeProfile": {
+    "description": "Settings > Subtitles > Brightness: footer while subtitle brightness follows the profile, so it applies on every device.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.brightnessSdr": "SDR Brightness",
+  "@settings.subtitles.brightnessSdr": {
+    "description": "Settings > Subtitles > Brightness: row label and picker title for subtitle brightness during SDR (standard dynamic range) playback.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "settings.subtitles.color.black": "Black",
   "@settings.subtitles.color.black": {
     "description": "Android phone: subtitle color choice on Settings → Subtitles.",
@@ -39377,6 +39505,14 @@
       "android"
     ]
   },
+  "settings.subtitles.resetBrightness": "Reset Brightness",
+  "@settings.subtitles.resetBrightness": {
+    "description": "Settings > Subtitles > Brightness (Apple and Android apps): destructive action that resets SDR, HDR and Dolby Vision subtitle brightness to 100%.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "settings.subtitles.resetConfirm": "Reset",
   "@settings.subtitles.resetConfirm": {
     "description": "Android TV Settings > Subtitles: confirm button of the dialog that resets subtitle appearance. Apple TV Settings > Subtitles: confirm button of the Reset Appearance dialog.",
@@ -39558,6 +39694,13 @@
   "settings.subtitles.tvHeader.appearance": "APPEARANCE",
   "@settings.subtitles.tvHeader.appearance": {
     "description": "Apple TV Settings > Subtitles: uppercase section heading over the subtitle preview and style options. Keep it uppercase where the script has case.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.subtitles.tvHeader.brightness": "BRIGHTNESS",
+  "@settings.subtitles.tvHeader.brightness": {
+    "description": "Apple TV Settings > Subtitles: uppercase section heading over the subtitle brightness options for SDR, HDR and Dolby Vision. Keep it uppercase where the script has case.",
     "x-platforms": [
       "apple"
     ]
@@ -40599,6 +40742,24 @@
   "settingsManifest.playback.subtitle_appearance.label": "Subtitle appearance",
   "@settingsManifest.playback.subtitle_appearance.label": {
     "description": "Label of the playback.subtitle_appearance setting in settings screens. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.playback.subtitle_brightness.description": "Set separate subtitle brightness for SDR, HDR, and Dolby Vision playback.",
+  "@settingsManifest.playback.subtitle_brightness.description": {
+    "description": "Help text under the playback.subtitle_brightness setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.playback.subtitle_brightness.label": "Subtitle brightness",
+  "@settingsManifest.playback.subtitle_brightness.label": {
+    "description": "Label of the playback.subtitle_brightness setting in settings screens. From the server's settings manifest.",
     "x-platforms": [
       "web",
       "apple",
@@ -77697,6 +77858,13 @@
       "web"
     ]
   },
+  "web.admin.devices.subtitleBrightnessTitle": "Subtitle brightness",
+  "@web.admin.devices.subtitleBrightnessTitle": {
+    "description": "Web: admin Devices page: heading of the dialog that edits one device’s subtitle brightness override for SDR, HDR and Dolby Vision.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.devices.title": "Devices",
   "@web.admin.devices.title": {
     "description": "Web: admin Devices page: page title.",
@@ -85017,6 +85185,13 @@
       "web"
     ]
   },
+  "web.admin.historyImport.plexLimits.ratings": "Ratings",
+  "@web.admin.historyImport.plexLimits.ratings": {
+    "description": "Web admin, History Import page and add server dialog: list item, something an admin Plex import leaves out.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.historyImport.plexLimits.resumePoints": "Resume points for titles still in progress",
   "@web.admin.historyImport.plexLimits.resumePoints": {
     "description": "Web admin, History Import page and add server dialog: list item, something an admin Plex import leaves out.",
@@ -85260,6 +85435,13 @@
   "web.admin.historyImport.runs.stat.matched": "Matched",
   "@web.admin.historyImport.runs.stat.matched": {
     "description": "Web admin, History Import page: label over the number of plays matched to Silo items, in an expanded import run.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.runs.stat.ratings": "Ratings",
+  "@web.admin.historyImport.runs.stat.ratings": {
+    "description": "Web admin, History Import page: label over the number of ratings imported, in an expanded import run.",
     "x-platforms": [
       "web"
     ]
@@ -94066,6 +94248,271 @@
       "web"
     ]
   },
+  "web.admin.nodes.addMac.appHelp": "Open the Silo Node app on the Mac and paste this text into it. It works once, within an hour.",
+  "@web.admin.nodes.addMac.appHelp": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: instructions for the pairing text. Silo Node is the app's name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.appTab": "Silo Node app",
+  "@web.admin.nodes.addMac.appTab": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: tab with the text to paste into the Silo Node app. Silo Node is the app's name; do not translate it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.button": "Add a Mac",
+  "@web.admin.nodes.addMac.button": {
+    "description": "Web admin, Stream Nodes page: button that opens the dialog for adding a Mac as a transcode node.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.cancelPairing": "Cancel pairing",
+  "@web.admin.nodes.addMac.cancelPairing": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: button that cancels the pairing so the command stops working.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.custom": "Custom addresses",
+  "@web.admin.nodes.addMac.connection.custom": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: connection choice: the administrator types both addresses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.customHint": "Type both addresses yourself, for example behind a reverse proxy.",
+  "@web.admin.nodes.addMac.connection.customHint": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: explanation under the Custom addresses choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.local": "Local network",
+  "@web.admin.nodes.addMac.connection.local": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: connection choice: the server and the Mac are on the same home network.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.localHint": "The server and the Mac are on the same network.",
+  "@web.admin.nodes.addMac.connection.localHint": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: explanation under the Local network choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.tailscale": "Tailscale",
+  "@web.admin.nodes.addMac.connection.tailscale": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: connection choice: the server and the Mac are on the same Tailscale network (tailnet). Tailscale is a product name; do not translate it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.tailscaleHint": "Both are on the same tailnet. Tailscale has to run on the server's machine itself, not only in the Silo Tailscale plugin.",
+  "@web.admin.nodes.addMac.connection.tailscaleHint": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: explanation under the Tailscale choice. Tailscale and tailnet are product terms; do not translate them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connectionLabel": "How the server and the Mac reach each other",
+  "@web.admin.nodes.addMac.connectionLabel": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: label of the choice between local network, Tailscale and custom addresses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connectionsFailed": "Couldn’t load this server’s addresses, so a pairing can’t be created yet.",
+  "@web.admin.nodes.addMac.connectionsFailed": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: shown above the dialog's buttons when the server's connection details (its local address and TLS pin) failed to load. Create pairing stays disabled; a Retry button sits beside this line.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.copied": "Copied",
+  "@web.admin.nodes.addMac.copied": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: confirmation after copying.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.copy": "Copy",
+  "@web.admin.nodes.addMac.copy": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: button that copies the command or the pairing text.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.create": "Create pairing",
+  "@web.admin.nodes.addMac.create": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: button that creates the one-time pairing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.description": "Use a Mac with Apple silicon as a transcode node. It converts video with its own hardware.",
+  "@web.admin.nodes.addMac.description": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: line under the title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.addressNotAllowed": "The Mac reported an address outside your network or Tailscale. Use custom addresses.",
+  "@web.admin.nodes.addMac.failure.addressNotAllowed": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: the Mac's address is not a local-network or Tailscale address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.addressTaken": "Another node already uses the Mac's address.",
+  "@web.admin.nodes.addMac.failure.addressTaken": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: the address belongs to another node.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.capabilitiesUnreadable": "The server reached the Mac but couldn't read what it can do.",
+  "@web.admin.nodes.addMac.failure.capabilitiesUnreadable": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: reading the Mac's capabilities failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.noVideoToolbox": "The Mac's FFmpeg didn't pass the VideoToolbox check. See the node's log on the Mac.",
+  "@web.admin.nodes.addMac.failure.noVideoToolbox": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: its hardware video check failed. FFmpeg and VideoToolbox are product names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.notThisNode": "Something else answers at the Mac's address. Check the port, or use custom addresses.",
+  "@web.admin.nodes.addMac.failure.notThisNode": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: another service answered at the Mac's address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.unreachable": "The server can't reach the Mac. If the Mac's firewall is on, allow incoming connections for the Silo node, or use custom addresses.",
+  "@web.admin.nodes.addMac.failure.unreachable": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: the server's connection to the Mac failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.macAddressLabel": "Address the server uses for the Mac",
+  "@web.admin.nodes.addMac.macAddressLabel": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: label of the Mac's URL, typed for custom addresses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.nameLabel": "Name",
+  "@web.admin.nodes.addMac.nameLabel": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: label of the field that names the new node.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.publicWarning": "This looks like a public address, so the node's video would leave your network. Use a local or Tailscale address if you can.",
+  "@web.admin.nodes.addMac.publicWarning": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: warning when the server address is public or a reverse proxy.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.requirements": "The Mac needs Apple silicon and a user who stays signed in. On a Mac mini without a display, turn on automatic login, and keep it from sleeping.",
+  "@web.admin.nodes.addMac.requirements": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: what the Mac needs before it can be added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.serverAddressLabel": "Address the Mac uses for this server",
+  "@web.admin.nodes.addMac.serverAddressLabel": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: label of the server URL the Mac will connect to.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.checking": "The Mac is installing. The server is checking it can reach it…",
+  "@web.admin.nodes.addMac.status.checking": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: status after the Mac used the pairing, while the server checks the Mac's address and hardware.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.confirmed": "{name} is ready and converts video with VideoToolbox.",
+  "@web.admin.nodes.addMac.status.confirmed": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: status when the Mac was added and enabled. VideoToolbox is Apple's video hardware framework; do not translate it.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Mac mini"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.expired": "This pairing expired. Start again.",
+  "@web.admin.nodes.addMac.status.expired": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: status when the pairing expired before the Mac was added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.retrying": "The Mac keeps trying until this pairing expires.",
+  "@web.admin.nodes.addMac.status.retrying": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: line after a failure reason: the Mac retries on its own.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.revoked": "This pairing was cancelled.",
+  "@web.admin.nodes.addMac.status.revoked": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: status after the pairing was cancelled.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.waiting": "Waiting for the Mac…",
+  "@web.admin.nodes.addMac.status.waiting": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: status until the Mac uses the pairing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.terminalHelp": "Open Terminal on the Mac, paste this command, and press Return. It works once, within an hour.",
+  "@web.admin.nodes.addMac.terminalHelp": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: instructions for the command.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.terminalTab": "Terminal",
+  "@web.admin.nodes.addMac.terminalTab": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: tab with the command to paste into the Mac's Terminal app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.title": "Add a Mac",
+  "@web.admin.nodes.addMac.title": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: dialog title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.unencryptedWarning": "This connection isn't encrypted. Use it only on a network you trust.",
+  "@web.admin.nodes.addMac.unencryptedWarning": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: warning when the Mac would talk to the server over plain HTTP without the server's key pinned.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.nodes.backend.devicesInaccessible": "Encoding in software — the configured GPU devices are not accessible on this node.",
   "@web.admin.nodes.backend.devicesInaccessible": {
     "description": "Web admin, Stream Nodes page: tooltip on the software badge when the configured GPUs cannot be opened.",
@@ -94352,6 +94799,25 @@
   "web.admin.nodes.deleteDialog.title": "Delete node",
   "@web.admin.nodes.deleteDialog.title": {
     "description": "Web admin, Stream Nodes page: title of the dialog confirming a node deletion.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.deniedFolders.line": "{count, plural, one {Library folder this node may not read:} other {# library folders this node may not read:}}",
+  "@web.admin.nodes.deniedFolders.line": {
+    "description": "Web admin, Stream Nodes page: warning line on a transcode node that can see mapped library folders but is not allowed to read them (file permissions, or on a Mac a privacy setting), followed by the folder paths. {count}: how many folders.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.deniedFolders.meaning": "The node sees these folders but may not read them. Fix the folder permissions, or on a Mac allow the node in System Settings › Privacy & Security › Files & Folders. Until then, jobs for files in them run on another node or the server.",
+  "@web.admin.nodes.deniedFolders.meaning": {
+    "description": "Web admin, Stream Nodes page: hover text on the warning line for library folders a node may not read, saying how to fix it and what happens meanwhile. 'System Settings › Privacy & Security › Files & Folders' is the macOS settings path; translate it as macOS names it in the language.",
     "x-platforms": [
       "web"
     ]
@@ -94804,6 +95270,74 @@
   "web.admin.nodes.form.namePlaceholderTranscode": "Transcode Node 1",
   "@web.admin.nodes.form.namePlaceholderTranscode": {
     "description": "Web admin, Stream Nodes page: node dialog: example name in the empty name field of a transcode node.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.add": "Add folder",
+  "@web.admin.nodes.form.pathMappings.add": {
+    "description": "Web admin, Stream Nodes page: node dialog: button that adds an empty row to the Library folders on this node list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.denied": "The node may not read this folder. Fix its permissions, or on a Mac allow the node in System Settings › Privacy & Security › Files & Folders.",
+  "@web.admin.nodes.form.pathMappings.denied": {
+    "description": "Web admin, Stream Nodes page: node dialog: warning under a library folder row when the node reported at its last health check that it sees the folder but is not allowed to read it. 'System Settings › Privacy & Security › Files & Folders' is the macOS settings path; translate it as macOS names it in the language.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.heading": "Library folders on this node",
+  "@web.admin.nodes.form.pathMappings.heading": {
+    "description": "Web admin, Stream Nodes page: node dialog: label of the section where an administrator lists library folders that a transcode node mounts at other paths than the server. Shown when the node reads media through its own library mount.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.help": "Only needed when this node mounts the library at other paths than the server, such as a Mac that mounts an SMB share under /Volumes. Folders you don't list are read at the server's path.",
+  "@web.admin.nodes.form.pathMappings.help": {
+    "description": "Web admin, Stream Nodes page: node dialog: help under the Library folders on this node heading. /Volumes is the macOS folder where shares are mounted; keep it as is.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.incomplete": "Fill in both folders as full paths that start with /.",
+  "@web.admin.nodes.form.pathMappings.incomplete": {
+    "description": "Web admin, Stream Nodes page: node dialog: error under the Library folders on this node list when a row has an empty or relative path. Saving is blocked until it is fixed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.missing": "The node can't see this folder. Check that the share is mounted on it.",
+  "@web.admin.nodes.form.pathMappings.missing": {
+    "description": "Web admin, Stream Nodes page: node dialog: warning under a library folder row when the node reported at its last health check that the folder is missing, usually because a network share is not mounted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.nodeLabel": "Same folder on this node",
+  "@web.admin.nodes.form.pathMappings.nodeLabel": {
+    "description": "Web admin, Stream Nodes page: node dialog: label of the field holding where the node finds the same library folder, such as /Volumes/media on a Mac.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.removeAria": "Remove folder {index}",
+  "@web.admin.nodes.form.pathMappings.removeAria": {
+    "description": "Web admin, Stream Nodes page: node dialog: accessible name of the button that removes a row from the Library folders on this node list. {index}: the row's position, starting at 1.",
+    "placeholders": {
+      "index": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.serverLabel": "Folder on the server",
+  "@web.admin.nodes.form.pathMappings.serverLabel": {
+    "description": "Web admin, Stream Nodes page: node dialog: label of the field holding a library folder as the server's paths name it, such as /mnt/media.",
     "x-platforms": [
       "web"
     ]
@@ -95705,6 +96239,25 @@
   "web.admin.nodes.metric.network": "Net",
   "@web.admin.nodes.metric.network": {
     "description": "Web admin, Stream Nodes page and Server Resources dashboard widget: short label of the network throughput reading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.missingFolders.line": "{count, plural, one {Library folder missing on this node:} other {# library folders missing on this node:}}",
+  "@web.admin.nodes.missingFolders.line": {
+    "description": "Web admin, Stream Nodes page: warning line on a transcode node whose mapped library folders it cannot see, followed by the folder paths. {count}: how many folders are missing.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.missingFolders.meaning": "Jobs for files in a missing folder run on another node or the server until the folder is back on this node.",
+  "@web.admin.nodes.missingFolders.meaning": {
+    "description": "Web admin, Stream Nodes page: hover text on the missing library folders warning line, explaining what happens meanwhile.",
     "x-platforms": [
       "web"
     ]
@@ -107766,6 +108319,103 @@
       "web"
     ]
   },
+  "web.admin.settings.network.direct.addressList.entryLabel": "{list}, entry {index}",
+  "@web.admin.settings.network.direct.addressList.entryLabel": {
+    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: accessible name of one text box in the STUN servers or Announced endpoints list editor, read by screen readers and not shown. {list}: the label of the list, such as STUN servers. {index}: the position of the entry in the list, counted from 1.",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "index": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.addressList.remove": "Remove",
+  "@web.admin.settings.network.direct.addressList.remove": {
+    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: tooltip and accessible name of the button that removes one entry from the STUN servers or Announced endpoints list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.addresses.description": "Each address is listed under the source that found it first, so one of your entries can show in another group, and a changed address can show twice for about five minutes.",
+  "@web.admin.settings.network.direct.addresses.description": {
+    "description": "Web admin, Network Access settings page, Direct connections section: description under the heading of the list of addresses this server offers devices. It says that an address shows under the first source that found it, so an entry the administrator made can appear in another group, and that an address that changed can show twice for about five minutes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.addresses.group.announced": "Your announced endpoints",
+  "@web.admin.settings.network.direct.addresses.group.announced": {
+    "description": "Web admin, Network Access settings page, Direct connections section: heading of the group of addresses the administrator entered in the Announced endpoints setting.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.addresses.group.derived": "Derived from UDP port {port}",
+  "@web.admin.settings.network.direct.addresses.group.derived": {
+    "description": "Web admin, Network Access settings page, Direct connections section: heading of the group of addresses the server worked out from its UDP port, through a router port mapping, a STUN server, or a guess that combines the two. {port}: the UDP port number, in digits.",
+    "placeholders": {
+      "port": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.addresses.group.detected": "Detected on this server",
+  "@web.admin.settings.network.direct.addresses.group.detected": {
+    "description": "Web admin, Network Access settings page, Direct connections section: heading of the group of addresses the server found on its own network interfaces.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.addresses.source.announced": "Your entry",
+  "@web.admin.settings.network.direct.addresses.source.announced": {
+    "description": "Web admin, Network Access settings page, Direct connections section: badge beside an address that comes from the administrator's own entry in the Announced endpoints setting.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.addresses.source.local": "Host address",
+  "@web.admin.settings.network.direct.addresses.source.local": {
+    "description": "Web admin, Network Access settings page, Direct connections section: badge beside an address found on one of the server's own network interfaces. It can be a private or a public address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.addresses.source.portMapping": "Router port mapping",
+  "@web.admin.settings.network.direct.addresses.source.portMapping": {
+    "description": "Web admin, Network Access settings page, Direct connections section: badge beside an address that the router mapped to the server's UDP port, through UPnP, NAT-PMP or PCP.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.addresses.source.stun": "Public address via STUN",
+  "@web.admin.settings.network.direct.addresses.source.stun": {
+    "description": "Web admin, Network Access settings page, Direct connections section: badge beside a public address that a STUN server reported for the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.addresses.source.stunLocalPort": "Guessed from STUN and the port",
+  "@web.admin.settings.network.direct.addresses.source.stunLocalPort": {
+    "description": "Web admin, Network Access settings page, Direct connections section: badge beside a guessed address that combines the public IP address a STUN server reported with the server's own UDP port.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.addresses.title": "Addresses this server offers devices",
+  "@web.admin.settings.network.direct.addresses.title": {
+    "description": "Web admin, Network Access settings page, Direct connections section: heading of the list of addresses that devices can try to reach this server on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.network.direct.algorithm": "Algorithm: {algorithm}",
   "@web.admin.settings.network.direct.algorithm": {
     "description": "Web admin, Network Access settings page, Direct connections section: the congestion control algorithm of one listener. {algorithm}: the algorithm name, such as BBR, or the text of the requested-and-active key when the host runs another algorithm than the one requested.",
@@ -107805,9 +108455,16 @@
       "web"
     ]
   },
-  "web.admin.settings.network.direct.announcedEndpoints.description": "Extra addresses devices can try to reach this server directly: up to eight host:port entries, separated by commas, as IP addresses or DNS names. Use the outside port your router or firewall forwards; it can differ from the server's own UDP port.",
+  "web.admin.settings.network.direct.announcedEndpoints.add": "Add address",
+  "@web.admin.settings.network.direct.announcedEndpoints.add": {
+    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: button under the Announced endpoints list that adds an empty entry.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.announcedEndpoints.description": "Up to 8 extra addresses devices can try, each an IP address or DNS name with the outside port your router or firewall forwards, which can differ from the server’s UDP port.",
   "@web.admin.settings.network.direct.announcedEndpoints.description": {
-    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: description of the Announced endpoints field. host:port is the entry format and stays as written.",
+    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: description of the Announced endpoints list. Each entry is an IP address or DNS name followed by the outside port, the host:port format.",
     "x-platforms": [
       "web"
     ]
@@ -107859,9 +108516,46 @@
       "web"
     ]
   },
+  "web.admin.settings.network.direct.connected.noMatch": "No device matches “{query}”.",
+  "@web.admin.settings.network.direct.connected.noMatch": {
+    "description": "Web admin, Network Access settings page, Direct connections section: shown in place of the connected devices table when the search finds no device. {query}: the text typed in the search field, shown as typed.",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.network.direct.connected.peerEndpoint": "Remote address",
   "@web.admin.settings.network.direct.connected.peerEndpoint": {
     "description": "Web admin, Network Access settings page, Direct connections section: column heading of the connected devices table, the network address the device connects from.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.connected.searchLabel": "Search by device or account",
+  "@web.admin.settings.network.direct.connected.searchLabel": {
+    "description": "Web admin, Network Access settings page, Direct connections section: label and placeholder of the search field above the connected devices table. It finds a device by its name or ID, or by the name of its account.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.connected.showing": "{count, plural, one {Showing {shown} of {count_text} device} other {Showing {shown} of {count_text} devices}}",
+  "@web.admin.settings.network.direct.connected.showing": {
+    "description": "Web admin, Network Access settings page, Direct connections section: shown next to Load more under the connected devices table. {count}: total number of devices that match, selecting the plural form. {shown}: number of devices loaded so far. {count_text}: the total, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "shown": {
+        "type": "String"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -107979,9 +108673,30 @@
       "web"
     ]
   },
+  "web.admin.settings.network.direct.group.network": "Network",
+  "@web.admin.settings.network.direct.group.network": {
+    "description": "Web admin, Network Access settings page, Direct connections section: heading of the group of rows about the network the server sits in, such as NAT mapping, IPv4, IPv6, NAT hairpin and port mapping.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.group.thisServer": "This server",
+  "@web.admin.settings.network.direct.group.thisServer": {
+    "description": "Web admin, Network Access settings page, Direct connections section: heading of the group of rows about the server itself, such as the direct connection engine, socket buffers and offload support.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.network.direct.hostTuning": "Host tuning",
   "@web.admin.settings.network.direct.hostTuning": {
     "description": "Web admin, Network Access settings page, Direct connections section: heading above the host's tuning settings and their values.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.hostTuningAndListeners": "Host tuning and listeners",
+  "@web.admin.settings.network.direct.hostTuningAndListeners": {
+    "description": "Web admin, Network Access settings page, Direct connections section: title of the collapsed disclosure that holds the host tuning values and the listeners' congestion control rows.",
     "x-platforms": [
       "web"
     ]
@@ -108106,6 +108821,18 @@
       "web"
     ]
   },
+  "web.admin.settings.network.direct.publicIp": "Public IP: {address}",
+  "@web.admin.settings.network.direct.publicIp": {
+    "description": "Web admin, Network Access settings page, Direct connections section: detail line of the NAT mapping, IPv4 and IPv6 rows, the public IP address a probe saw, without a port. {address}: the IP address.",
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.network.direct.range": "Range: {min} to {max}",
   "@web.admin.settings.network.direct.range": {
     "description": "Web admin, Network Access settings page, Direct connections section, Host tuning: the lowest and highest value a numeric host tuning setting accepts. {min}: the lowest accepted value. {max}: the highest accepted value.",
@@ -108121,9 +108848,9 @@
       "web"
     ]
   },
-  "web.admin.settings.network.direct.readinessNote": "Turning this on opens a UDP port for direct connections and asks your router to forward it when Port mapping is on. Run check only inspects current status.",
+  "web.admin.settings.network.direct.readinessNote": "Run check asks the STUN servers for this server’s public address and, when Port mapping is on, looks for a router that can map ports, without changing anything.",
   "@web.admin.settings.network.direct.readinessNote": {
-    "description": "Web admin, Network Access settings page, Direct connections section: note beside the Run check button saying that turning the setting on starts the direct connection engine, which opens a UDP port and may ask the router for a port mapping, and that a check only reads the host's state.",
+    "description": "Web admin, Network Access settings page, Direct connections section: note beside the Run check button saying what a check does: it asks the STUN servers for the server's public address and, when Port mapping is on, looks for a router that can map ports, and it changes nothing. Run check is the name of the button next to it.",
     "x-platforms": [
       "web"
     ]
@@ -108490,9 +109217,16 @@
       "web"
     ]
   },
-  "web.admin.settings.network.direct.stunServers.description": "Up to 8 comma-separated host:port entries. Leave blank to use the defaults.",
+  "web.admin.settings.network.direct.stunServers.add": "Add server",
+  "@web.admin.settings.network.direct.stunServers.add": {
+    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: button under the STUN servers list that adds an empty entry.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.stunServers.description": "Up to 8 servers that tell Silo its public address; with none, Silo uses its defaults.",
   "@web.admin.settings.network.direct.stunServers.description": {
-    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: description of the STUN servers field. host:port is the entry format and stays as written.",
+    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: description of the STUN servers list. Each entry is a host:port address; an empty list means the built-in default servers.",
     "x-platforms": [
       "web"
     ]
@@ -108500,6 +109234,21 @@
   "web.admin.settings.network.direct.stunServers.label": "STUN servers",
   "@web.admin.settings.network.direct.stunServers.label": {
     "description": "Web admin, Network Access settings page, Direct connections section, Advanced: label of the field that lists the STUN servers the server asks for its public address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.summary.devicesConnected": "{count, plural, one {{shown} device connected directly} other {{shown} devices connected directly}}",
+  "@web.admin.settings.network.direct.summary.devicesConnected": {
+    "description": "Web admin, Network Access settings page, Direct connections section: line under the summary tiles counting the devices connected directly to this server. {count}: the number of devices, selecting the plural form. {shown}: the same number as digits, printed as is.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "shown": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -111405,6 +112154,41 @@
   "web.admin.settings.playback.transcoding.preferLowerDescription": "Transcode from the 1080p version instead of the 4K file when both exist.",
   "@web.admin.settings.playback.transcoding.preferLowerDescription": {
     "description": "Web admin, Playback settings page: help under \"Prefer 1080p versions\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.transcoding.preset": "Transcode preset",
+  "@web.admin.settings.playback.transcoding.preset": {
+    "description": "Web admin, Playback settings page: select label for the speed-versus-quality transcode preset.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.transcoding.presetBalanced": "Balanced",
+  "@web.admin.settings.playback.transcoding.presetBalanced": {
+    "description": "Web admin, Playback settings page: default option for \"Transcode preset\" balancing picture quality and encoding speed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.transcoding.presetDescription": "Trades encoding speed and stream capacity against picture quality for transcoded playback.",
+  "@web.admin.settings.playback.transcoding.presetDescription": {
+    "description": "Web admin, Playback settings page: help under \"Transcode preset\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.transcoding.presetQuality": "Quality",
+  "@web.admin.settings.playback.transcoding.presetQuality": {
+    "description": "Web admin, Playback settings page: option for \"Transcode preset\" prioritizing picture quality over speed and stream capacity.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.transcoding.presetSpeed": "Speed",
+  "@web.admin.settings.playback.transcoding.presetSpeed": {
+    "description": "Web admin, Playback settings page: option for \"Transcode preset\" prioritizing faster starts and higher concurrent stream capacity.",
     "x-platforms": [
       "web"
     ]
@@ -143103,6 +143887,34 @@
       "web"
     ]
   },
+  "web.collections.syncedList.listOrder": "MDBList order",
+  "@web.collections.syncedList.listOrder": {
+    "description": "Web synced list editor, MDBList source: label of the choice between MDBList's ranking and the list owner's hand-arranged order.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.syncedList.listOrderCustom": "Custom order",
+  "@web.collections.syncedList.listOrderCustom": {
+    "description": "Web synced list editor, List order option: follow the order the list's owner arranged by hand on MDBList (MDBList calls it Custom Order).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.syncedList.listOrderHelp": "Custom order follows the order set by hand with Custom Order on the list's MDBList page. Keep MDBList ranking for lists nobody reordered. Private lists always come in MDBList ranking. To show titles in this order, keep Order set to List order.",
+  "@web.collections.syncedList.listOrderHelp": {
+    "description": "Web synced list editor, help under MDBList order. \"Custom Order\" is MDBList's own name for its sort and stays in English. \"Order\" and \"List order\" name the collection's Order field and its List order option; translate them as those labels are translated.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.syncedList.listOrderRank": "MDBList ranking",
+  "@web.collections.syncedList.listOrderRank": {
+    "description": "Web synced list editor, List order option: MDBList's own ranking of the list, the default.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.syncedList.matchInto": "Match into",
   "@web.collections.syncedList.matchInto": {
     "description": "Web synced list editor: lead before the libraries the list's titles are matched into.",
@@ -165858,6 +166670,13 @@
       "web"
     ]
   },
+  "web.profiles.allow.serverCollectionLive": "Ticked profiles can watch every title in this collection even if it is above their limit. Titles added as the collection updates are allowed too.",
+  "@web.profiles.allow.serverCollectionLive": {
+    "description": "Web “Allow for…” dialog on a server collection: description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.profiles.allow.title": "Allow “{name}” for…",
   "@web.profiles.allow.title": {
     "description": "Web “Allow for…” dialog on a title or a personal collection: title. {name}: the title or collection name.",
@@ -166044,6 +166863,36 @@
   "web.profiles.allowedTitles.searching": "Searching…",
   "@web.profiles.allowedTitles.searching": {
     "description": "Web profile editor dialog: shown while the allowed-title search runs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.allowedTitles.serverTitleCount": "{count, plural, one {Server collection · {count_text} title} other {Server collection · {count_text} titles}}",
+  "@web.profiles.allowedTitles.serverTitleCount": {
+    "description": "Web profile editor dialog: under an allowed server collection, how many titles it holds. {count}: the number of titles. {count_text}: the same number, as written.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.allowedTitles.serverTitleCountPaused": "{count, plural, one {Server collection · {count_text} title · Paused: this server collection is hidden} other {Server collection · {count_text} titles · Paused: this server collection is hidden}}",
+  "@web.profiles.allowedTitles.serverTitleCountPaused": {
+    "description": "Web profile editor dialog: under an allowed server collection that is hidden and no longer allows titles. {count}: the number of titles. {count_text}: the same number, as written.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -172515,6 +173364,13 @@
       "web"
     ]
   },
+  "web.settings.device.changeBrightness": "Change brightness",
+  "@web.settings.device.changeBrightness": {
+    "description": "Web Device Settings: button that opens the editor for this device’s subtitle brightness (SDR, HDR and Dolby Vision), which overrides the profile’s brightness on this device.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.device.changedCount": "{count, plural, one {{count_text} thing set differently} other {{count_text} things set differently}}",
   "@web.settings.device.changedCount": {
     "description": "Web Settings → Your Devices: part of the device summary line (joined with \" · \"): how many settings this device overrides. {count}: number of overridden settings. {count_text}: the same number, as written.",
@@ -173486,6 +174342,13 @@
   "web.settings.historyImport.metric.progress": "Progress",
   "@web.settings.historyImport.metric.progress": {
     "description": "Web Settings → History Import: label of a run summary count (shown in capitals): resume points updated.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.historyImport.metric.ratings": "Ratings",
+  "@web.settings.historyImport.metric.ratings": {
+    "description": "Web Settings → History Import: label of a run summary count (shown in capitals): ratings imported.",
     "x-platforms": [
       "web"
     ]
@@ -175055,7 +175918,7 @@
       "web"
     ]
   },
-  "web.settings.nav.historyImport.description": "Copy watch history, watchlist, and favorites from Emby, Plex, or Jellyfin once.",
+  "web.settings.nav.historyImport.description": "Copy watch history once from Emby, Plex, or Jellyfin, with the watchlist, favorites, and ratings the source keeps.",
   "@web.settings.nav.historyImport.description": {
     "description": "Web settings index (the phone settings list): one-line summary under the \"History Import\" page's name.",
     "x-platforms": [
@@ -179736,6 +180599,69 @@
       "web"
     ]
   },
+  "web.settings.subtitleAppearance.brightness.description": "Set separate subtitle brightness for SDR, HDR, and Dolby Vision playback. Dims text, ASS, and PGS subtitles without transparency.",
+  "@web.settings.subtitleAppearance.brightness.description": {
+    "description": "Web Settings > Subtitle appearance: description under the Brightness card title. ASS and PGS are subtitle format names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.dolbyVisionDescription": "Brightness for Dolby Vision playback.",
+  "@web.settings.subtitleAppearance.brightness.dolbyVisionDescription": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: help under the Dolby Vision brightness slider. Dolby Vision is a brand name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.dolbyVisionLabel": "Dolby Vision brightness",
+  "@web.settings.subtitleAppearance.brightness.dolbyVisionLabel": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: label of the slider for subtitle brightness during Dolby Vision playback. Dolby Vision is a brand name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.hdrDescription": "Brightness for HDR10, HDR10+, and HLG playback.",
+  "@web.settings.subtitleAppearance.brightness.hdrDescription": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: help under the HDR brightness slider.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.hdrLabel": "HDR brightness",
+  "@web.settings.subtitleAppearance.brightness.hdrLabel": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: label of the slider for subtitle brightness during HDR playback.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.previewRange": "Preview range",
+  "@web.settings.subtitleAppearance.brightness.previewRange": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: label of the choice of dynamic range (SDR, HDR or Dolby Vision) whose brightness the subtitle preview shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.sdrDescription": "Brightness for standard dynamic range playback.",
+  "@web.settings.subtitleAppearance.brightness.sdrDescription": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: help under the SDR brightness slider.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.sdrLabel": "SDR brightness",
+  "@web.settings.subtitleAppearance.brightness.sdrLabel": {
+    "description": "Web Settings > Subtitle appearance, Brightness card: label of the slider for subtitle brightness during SDR (standard dynamic range) playback.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitleAppearance.brightness.title": "Brightness",
+  "@web.settings.subtitleAppearance.brightness.title": {
+    "description": "Web Settings > Subtitle appearance: title of the card that sets subtitle brightness separately for SDR, HDR and Dolby Vision video.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.subtitleAppearance.language.spokenDescription": "Prefer a spoken language for this profile when multiple tracks are available.",
   "@web.settings.subtitleAppearance.language.spokenDescription": {
     "description": "Web Settings → Language & Subtitles: Spoken language row description.",
@@ -180286,6 +181212,53 @@
   "web.settings.subtitlePanel.backgroundOpacity": "Background opacity",
   "@web.settings.subtitlePanel.backgroundOpacity": {
     "description": "Web subtitle appearance panel: screen-reader name of the background box opacity percentage field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightness": "Brightness",
+  "@web.settings.subtitlePanel.brightness": {
+    "description": "Web subtitle appearance panel: label of the subtitle brightness section, which dims subtitles separately for SDR, HDR and Dolby Vision video.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightnessActiveRange": "Playing in {range}",
+  "@web.settings.subtitlePanel.brightnessActiveRange": {
+    "description": "Web subtitle appearance panel, Brightness section: note naming the dynamic range of the video now playing. {range}: one of web.settings.subtitlePanel.brightnessSdr, web.settings.subtitlePanel.brightnessHdr or web.settings.subtitlePanel.brightnessDolbyVision (for example “Dolby Vision”).",
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightnessDescription": "Dims text, ASS, and PGS subtitles without making them transparent.",
+  "@web.settings.subtitlePanel.brightnessDescription": {
+    "description": "Web subtitle appearance panel, Brightness section: help under the brightness sliders. ASS and PGS are subtitle format names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightnessDolbyVision": "Dolby Vision",
+  "@web.settings.subtitlePanel.brightnessDolbyVision": {
+    "description": "Web subtitle appearance panel, Brightness section: label of the slider for Dolby Vision video. Dolby Vision is a brand name. Also passed as {range} to web.settings.subtitlePanel.brightnessActiveRange.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightnessHdr": "HDR",
+  "@web.settings.subtitlePanel.brightnessHdr": {
+    "description": "Web subtitle appearance panel, Brightness section: label of the slider for HDR video (HDR10, HDR10+, HLG). Also passed as {range} to web.settings.subtitlePanel.brightnessActiveRange.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.subtitlePanel.brightnessSdr": "SDR",
+  "@web.settings.subtitlePanel.brightnessSdr": {
+    "description": "Web subtitle appearance panel, Brightness section: label of the slider for standard dynamic range video. Also passed as {range} to web.settings.subtitlePanel.brightnessActiveRange.",
     "x-platforms": [
       "web"
     ]
