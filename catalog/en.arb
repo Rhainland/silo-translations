@@ -8178,6 +8178,14 @@
       "roku"
     ]
   },
+  "detail.missing.holdToNotify": "Hold to get notified",
+  "@detail.missing.holdToNotify": {
+    "description": "TV: chip on a focused card standing for several missing episodes whose season someone else already requested; pressing unfolds the run and a long press asks to be notified (Apple tvOS; Android TV).",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "detail.missing.holdToRequest": "Hold to request Season {season}",
   "@detail.missing.holdToRequest": {
     "description": "TV: chip on a focused card standing for several missing episodes, where pressing unfolds the run and a long press requests the season (Apple tvOS; Android TV; Roku). {season}: the season number.",
@@ -8192,6 +8200,53 @@
       }
     }
   },
+  "detail.missing.holdToStopNotifying": "Hold to stop notifying",
+  "@detail.missing.holdToStopNotifying": {
+    "description": "TV: chip on a focused card standing for several missing episodes after the viewer asked to be notified about its season; a long press stops the notification (Apple tvOS; Android TV).",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "detail.missing.notifyHint": "Season {season} is already requested. Notifies you when it’s available",
+  "@detail.missing.notifyHint": {
+    "description": "Screen reader hint of the Notify me button on a missing episode's card (Apple; Android; Roku). {season}: the season number.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.notifyMe": "Notify me",
+  "@detail.missing.notifyMe": {
+    "description": "Button on a missing episode's card when someone else has already requested its season; it asks to be notified when the series' request becomes available (Apple; Android; Roku). On TV it is also the detail page's main button while that card has focus.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.notifying": "Notifying",
+  "@detail.missing.notifying": {
+    "description": "Button on a missing episode's card once the viewer asked to be notified about someone else's request for its season; selecting it again stops the notification (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.optionsToNotify": "Options: notify me",
+  "@detail.missing.optionsToNotify": {
+    "description": "Roku: chip on a focused card standing for several missing episodes whose season someone else already requested; the remote's Options (✱) button asks to be notified. Roku's counterpart of detail.missing.holdToNotify.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
   "detail.missing.optionsToRequest": "Options: request Season {season}",
   "@detail.missing.optionsToRequest": {
     "description": "Roku: chip on a focused card standing for several missing episodes, where OK unfolds the run and the remote's Options (✱) button requests the season. Roku's counterpart of detail.missing.holdToRequest, which has no long press. {season}: the season number.",
@@ -8203,6 +8258,13 @@
         "type": "int"
       }
     }
+  },
+  "detail.missing.optionsToStopNotifying": "Options: stop notifying",
+  "@detail.missing.optionsToStopNotifying": {
+    "description": "Roku: chip on a focused card standing for several missing episodes after the viewer asked to be notified; the remote's Options (✱) button stops it. Roku's counterpart of detail.missing.holdToStopNotifying.",
+    "x-platforms": [
+      "roku"
+    ]
   },
   "detail.missing.request": "Request",
   "@detail.missing.request": {
@@ -8295,6 +8357,20 @@
     ],
     "placeholders": {
       "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.stopNotifyHint": "Stops notifying you when Season {season} is available",
+  "@detail.missing.stopNotifyHint": {
+    "description": "Screen reader hint of the Notifying button on a missing episode's card (Apple; Android; Roku). {season}: the season number.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
         "type": "int"
       }
     }
@@ -149994,6 +150070,32 @@
       "web"
     ]
   },
+  "web.detail.missing.notifyHint": "{season} is already requested. Get notified when it’s available",
+  "@web.detail.missing.notifyHint": {
+    "description": "Web: tooltip of the Notify me button on a missing episode's card. {season}: the season's name, such as “Season 4”.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.notifyMe": "Notify me",
+  "@web.detail.missing.notifyMe": {
+    "description": "Web: button on a missing episode's card when someone else has already requested its season; it asks to be notified when the series' request becomes available.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.notifying": "Notifying",
+  "@web.detail.missing.notifying": {
+    "description": "Web: button on a missing episode's card once the viewer asked to be notified about someone else's request for its season; pressing it again stops the notification.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.missing.request": "Request",
   "@web.detail.missing.request": {
     "description": "Web: button on a missing episode's card. It requests the episode's whole season, since requests name seasons.",
@@ -150075,6 +150177,18 @@
         "type": "String"
       },
       "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.stopNotifyHint": "Stop notifying me when {season} is available",
+  "@web.detail.missing.stopNotifyHint": {
+    "description": "Web: tooltip of the Notifying button on a missing episode's card. {season}: the season's name, such as “Season 4”.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
         "type": "String"
       }
     }
