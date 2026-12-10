@@ -143901,7 +143901,7 @@
       "web"
     ]
   },
-  "web.collections.syncedList.listOrderHelp": "Custom order follows the order set by hand with Custom Order on the list's MDBList page. Keep MDBList ranking for lists nobody reordered. Private lists always come in MDBList ranking. To show titles in this order, keep Order set to List order.",
+  "web.collections.syncedList.listOrderHelp": "Custom order follows the order set by hand with Custom Order on the list's MDBList page. Keep MDBList ranking for lists nobody reordered. Private lists and lists of episodes or seasons always come in MDBList ranking. To show titles in this order, keep Order set to List order.",
   "@web.collections.syncedList.listOrderHelp": {
     "description": "Web synced list editor, help under MDBList order. \"Custom Order\" is MDBList's own name for its sort and stays in English. \"Order\" and \"List order\" name the collection's Order field and its List order option; translate them as those labels are translated.",
     "x-platforms": [
