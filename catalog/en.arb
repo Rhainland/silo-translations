@@ -8201,7 +8201,7 @@
   },
   "detail.missing.holdToStopNotifying": "Hold to stop notifying",
   "@detail.missing.holdToStopNotifying": {
-    "description": "TV: chip on a focused card standing for several missing episodes after the viewer asked to be notified about its season; a long press stops the notification (Apple tvOS; Android TV).",
+    "description": "TV: chip on a focused card standing for several missing episodes after the viewer asked to be notified about someone else's request; a long press turns off the notification for the whole request, which can cover several seasons (Apple tvOS; Android TV).",
     "x-platforms": [
       "apple",
       "android"
@@ -8209,7 +8209,7 @@
   },
   "detail.missing.notifyHint": "Season {season} is already requested. Notifies you when the request is complete",
   "@detail.missing.notifyHint": {
-    "description": "Screen reader hint of the Notify me button on a missing episode's card (Apple; Android; Roku). {season}: the season number.",
+    "description": "Screen reader hint of the Notify me button on a missing episode's card; the viewer is notified when someone else's whole request is complete, which can cover several seasons (Apple; Android; Roku). {season}: the season number, which only names the card's season.",
     "x-platforms": [
       "apple",
       "android",
@@ -150071,7 +150071,7 @@
   },
   "web.detail.missing.notifyHint": "{season} is already requested. Get notified when the request is complete",
   "@web.detail.missing.notifyHint": {
-    "description": "Web: tooltip of the Notify me button on a missing episode's card. {season}: the season's name, such as “Season 4”.",
+    "description": "Web: tooltip of the Notify me button on a missing episode's card; the viewer is notified when someone else's whole request is complete, which can cover several seasons. {season}: the season's name, such as “Season 4”, naming only the card's season.",
     "x-platforms": [
       "web"
     ],
