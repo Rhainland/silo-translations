@@ -8360,9 +8360,9 @@
       }
     }
   },
-  "detail.missing.stopNotifyHint": "Stops notifying you when the request for Season {season} is complete",
+  "detail.missing.stopNotifyHint": "Season {season} is already requested. Turns off notifications for the whole request",
   "@detail.missing.stopNotifyHint": {
-    "description": "Screen reader hint of the Notifying button on a missing episode's card: selecting it stops the notification the viewer gets when someone else's request for this season is complete; it does not cancel that request (Apple; Android; Roku). {season}: the season number.",
+    "description": "Screen reader hint of the Notifying button on a missing episode's card: selecting it turns off the notification the viewer gets when someone else's request is complete; the request can cover several seasons and is not cancelled (Apple; Android; Roku). {season}: the season number, which only names the card's season.",
     "x-platforms": [
       "apple",
       "android",
@@ -150180,9 +150180,9 @@
       }
     }
   },
-  "web.detail.missing.stopNotifyHint": "Stop notifying me when the request for {season} is complete",
+  "web.detail.missing.stopNotifyHint": "{season} is already requested. Turn off notifications for the whole request",
   "@web.detail.missing.stopNotifyHint": {
-    "description": "Web: tooltip of the Notifying button on a missing episode's card. {season}: the season's name, such as “Season 4”.",
+    "description": "Web: tooltip of the Notifying button on a missing episode's card; clicking turns off the notification for the whole request, which can cover several seasons, and does not cancel it. {season}: the season's name, such as “Season 4”, naming only the card's season.",
     "x-platforms": [
       "web"
     ],
