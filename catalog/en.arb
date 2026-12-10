@@ -150677,6 +150677,107 @@
       }
     }
   },
+  "web.detail.seasons.missingLabel": "{season}, missing. {count, plural, one {# episode aired} other {# episodes aired}}.",
+  "@web.detail.seasons.missingLabel": {
+    "description": "Web: screen reader label of a missing season's card in a series' season row. {season}: the season's name, such as “Season 2”; {count}: how many of its episodes have aired.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingMeta": "{count, plural, one {# episode aired} other {# episodes aired}}",
+  "@web.detail.seasons.missingMeta": {
+    "description": "Web: line under a missing season's name in a series' season row, in place of its episode count. {count}: how many of the season's episodes have aired, none of them in the library.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingRun": "Seasons {first}–{last} missing",
+  "@web.detail.seasons.missingRun": {
+    "description": "Web: line under the Fold title (web.detail.seasons.missingRunFold) on the cards at both ends of an unfolded run of consecutive seasons the library has none of. {first}, {last}: season numbers.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.seasons.missingRunCount": "{count, plural, one {# season} other {# seasons}}",
+  "@web.detail.seasons.missingRunCount": {
+    "description": "Web: line under web.detail.seasons.missingRunTitle on a card standing for several consecutive missing seasons in a series' season row. {count}: how many seasons, at least 2. The card is narrow on phones: keep it short.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingRunFold": "Fold",
+  "@web.detail.seasons.missingRunFold": {
+    "description": "Web: title of the card at each end of an unfolded run of missing seasons in a series' season row; it folds them back into one card. web.detail.seasons.missingRun (“Seasons 2–16 missing”) sits underneath. Verb.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.seasons.missingRunLabel": "Seasons {first} to {last} missing, {count, plural, one {# season} other {# seasons}}. Show all.",
+  "@web.detail.seasons.missingRunLabel": {
+    "description": "Web: screen reader label of the card standing for several consecutive missing seasons; activating it shows each season. {first}, {last}: season numbers; {count}: how many seasons, at least 2.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingRunTitle": "Seasons {first}–{last}",
+  "@web.detail.seasons.missingRunTitle": {
+    "description": "Web: title under a card standing for several consecutive seasons the library has none of, in a series' season row; the card's poster carries the MISSING tag, and selecting it shows the seasons one by one. {first}, {last}: season numbers. The card is narrow on phones: keep it short.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.seasons.missingTag": "Missing",
+  "@web.detail.seasons.missingTag": {
+    "description": "Web: small amber tag on a season's poster in a series' season row when the library has none of the season's episodes and at least one has aired. Shown in capitals. The season is female or neutral in some languages; this tag describes the season, not an episode.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.seasons.navigationRegion": "Seasons and episodes",
   "@web.detail.seasons.navigationRegion": {
     "description": "Web: accessible name (aria-label) of the region under a series' hero that holds its season row or episode list.",
@@ -150742,6 +150843,28 @@
         "type": "String"
       }
     }
+  },
+  "web.detail.seasons.upcomingLabel": "{season}, upcoming. Premieres {date}.",
+  "@web.detail.seasons.upcomingLabel": {
+    "description": "Web: screen reader label of an upcoming season's card in a series' season row. {season}: the season's name, such as “Season 3”; {date}: the first episode's air date, already formatted.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.seasons.upcomingTag": "Upcoming",
+  "@web.detail.seasons.upcomingTag": {
+    "description": "Web: small tag under the poster of a season in a series' season row that hasn't started airing yet and that the library has none of; the poster shows its first air date. Shown in capitals. Describes the season.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.detail.seasons.watchedCount": "{count, plural, one {{count_text} watched} other {{count_text} watched}}",
   "@web.detail.seasons.watchedCount": {
