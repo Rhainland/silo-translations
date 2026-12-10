@@ -8188,11 +8188,10 @@
   },
   "detail.missing.holdToRequest": "Hold to request Season {season}",
   "@detail.missing.holdToRequest": {
-    "description": "TV: chip on a focused card standing for several missing episodes, where pressing unfolds the run and a long press requests the season (Apple tvOS; Android TV; Roku). {season}: the season number.",
+    "description": "TV: chip on a focused card standing for several missing episodes, where pressing unfolds the run and a long press requests the season (Apple tvOS; Android TV). {season}: the season number.",
     "x-platforms": [
       "apple",
-      "android",
-      "roku"
+      "android"
     ],
     "placeholders": {
       "season": {
@@ -8208,7 +8207,7 @@
       "android"
     ]
   },
-  "detail.missing.notifyHint": "Season {season} is already requested. Notifies you when it’s available",
+  "detail.missing.notifyHint": "Season {season} is already requested. Notifies you when the request is complete",
   "@detail.missing.notifyHint": {
     "description": "Screen reader hint of the Notify me button on a missing episode's card (Apple; Android; Roku). {season}: the season number.",
     "x-platforms": [
@@ -8361,7 +8360,7 @@
       }
     }
   },
-  "detail.missing.stopNotifyHint": "Stops notifying you when Season {season} is available",
+  "detail.missing.stopNotifyHint": "Stops notifying you when the request for Season {season} is complete",
   "@detail.missing.stopNotifyHint": {
     "description": "Screen reader hint of the Notifying button on a missing episode's card (Apple; Android; Roku). {season}: the season number.",
     "x-platforms": [
@@ -150070,7 +150069,7 @@
       "web"
     ]
   },
-  "web.detail.missing.notifyHint": "{season} is already requested. Get notified when it’s available",
+  "web.detail.missing.notifyHint": "{season} is already requested. Get notified when the request is complete",
   "@web.detail.missing.notifyHint": {
     "description": "Web: tooltip of the Notify me button on a missing episode's card. {season}: the season's name, such as “Season 4”.",
     "x-platforms": [
@@ -150181,7 +150180,7 @@
       }
     }
   },
-  "web.detail.missing.stopNotifyHint": "Stop notifying me when {season} is available",
+  "web.detail.missing.stopNotifyHint": "Stop notifying me when the request for {season} is complete",
   "@web.detail.missing.stopNotifyHint": {
     "description": "Web: tooltip of the Notifying button on a missing episode's card. {season}: the season's name, such as “Season 4”.",
     "x-platforms": [
