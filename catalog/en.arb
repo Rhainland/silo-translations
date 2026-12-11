@@ -22528,9 +22528,9 @@
       "android"
     ]
   },
-  "person.missing.empty": "Everything this person worked on is already in the library.",
+  "person.missing.empty": "No titles to show outside the library.",
   "@person.missing.empty": {
-    "description": "Empty state of the Not in library view on a person page.",
+    "description": "Empty state of the Not in library view on a person page. Also shown when the type filter or the profile's rating limit leaves nothing to list.",
     "x-platforms": [
       "apple",
       "android",
@@ -163959,9 +163959,9 @@
       "web"
     ]
   },
-  "web.person.missingEmpty": "Everything this person worked on is already in the library.",
+  "web.person.missingEmpty": "No titles to show outside the library.",
   "@web.person.missingEmpty": {
-    "description": "Web: empty state of the Not in library view on a person page.",
+    "description": "Web: empty state of the Not in library view on a person page. Also shown when the type filter or the profile's rating limit leaves nothing to list.",
     "x-platforms": [
       "web"
     ]
