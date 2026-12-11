@@ -150800,10 +150800,10 @@
     ],
     "placeholders": {
       "first": {
-        "type": "String"
+        "type": "int"
       },
       "last": {
-        "type": "String"
+        "type": "int"
       }
     }
   },
@@ -150834,10 +150834,10 @@
     ],
     "placeholders": {
       "first": {
-        "type": "String"
+        "type": "int"
       },
       "last": {
-        "type": "String"
+        "type": "int"
       },
       "count": {
         "type": "int"
@@ -150852,10 +150852,10 @@
     ],
     "placeholders": {
       "first": {
-        "type": "String"
+        "type": "int"
       },
       "last": {
-        "type": "String"
+        "type": "int"
       }
     }
   },
