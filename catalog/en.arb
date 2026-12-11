@@ -150051,7 +150051,7 @@
   },
   "web.detail.missing.aired": "Aired {date}",
   "@web.detail.missing.aired": {
-    "description": "Web: pill on a missing episode's card (aired, no file in the library). {date}: the formatted air date.",
+    "description": "Web: pill on a missing episode's card (aired, no file in the library), and the line under the count on a folded run of missing episodes that all aired on one day. {date}: the formatted air date.",
     "x-platforms": [
       "web"
     ],
@@ -150063,7 +150063,7 @@
   },
   "web.detail.missing.cardLabel": "{title}, missing, aired {date}",
   "@web.detail.missing.cardLabel": {
-    "description": "Web: screen reader label of a missing episode's card. {title}: the episode code and title. {date}: the formatted air date.",
+    "description": "Web: screen reader label of a missing episode's card. {title}: the episode's label: its code and title, such as “S04E10 · Kill Switch”; on a series labelled by air date, the title alone, or the formatted air date when untitled. {date}: the formatted air date.",
     "x-platforms": [
       "web"
     ],
@@ -150151,7 +150151,7 @@
   },
   "web.detail.missing.stackAired": "Aired {first} – {last}",
   "@web.detail.missing.stackAired": {
-    "description": "Web: line under the count on a folded run of missing episodes. {first}, {last}: the formatted air dates of the first and last episode in the run.",
+    "description": "Web: line under the count on a folded run of missing episodes whose episodes aired on different days. {first}, {last}: the formatted air dates of the first and last episode in the run; on a series labelled by air date, the earliest and latest air dates in the run, which can differ when a game was postponed.",
     "x-platforms": [
       "web"
     ],
@@ -150173,6 +150173,21 @@
     "placeholders": {
       "count": {
         "type": "int"
+      }
+    }
+  },
+  "web.detail.missing.stackDateRange": "{first}–{last}",
+  "@web.detail.missing.stackDateRange": {
+    "description": "Web: caption under a folded run of missing episodes on a series labelled by air date, for example “Apr 4, 2005–Apr 7, 2005”. {first}, {last}: the earliest and latest formatted air dates in the run.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
       }
     }
   },
@@ -151098,7 +151113,7 @@
   },
   "web.detail.upcoming.cardLabel": "{title}, airs {date}",
   "@web.detail.upcoming.cardLabel": {
-    "description": "Web: screen reader label of an upcoming episode's card. {title}: the episode code and title, such as “S04E10 · Kill Switch”. {date}: the formatted air date.",
+    "description": "Web: screen reader label of an upcoming episode's card. {title}: the episode's label: its code and title, such as “S04E10 · Kill Switch”; on a series labelled by air date, the title alone, or the formatted air date when untitled. {date}: the formatted air date.",
     "x-platforms": [
       "web"
     ],
