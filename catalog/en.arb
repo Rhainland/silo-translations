@@ -150178,7 +150178,7 @@
   },
   "web.detail.missing.stackLabel": "{count, plural, one {# missing episode} other {# missing episodes}}, {first} to {last}. Show all.",
   "@web.detail.missing.stackLabel": {
-    "description": "Web: screen reader label of a folded run of missing episodes; activating it unfolds them. {count}: how many, at least 4. {first}, {last}: episode codes such as “S60E101”.",
+    "description": "Web: screen reader label of a folded run of missing episodes; activating it unfolds them. {count}: how many, at least 4. {first}, {last}: episode codes such as “S60E101”, or air dates such as “Apr 4, 2005” on a series labelled by air date.",
     "x-platforms": [
       "web"
     ],
@@ -150190,6 +150190,21 @@
         "type": "String"
       },
       "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.stackLabelOneDay": "{count, plural, one {# missing episode} other {# missing episodes}}, {date}. Show all.",
+  "@web.detail.missing.stackLabelOneDay": {
+    "description": "Web: screen reader label of a folded run of missing episodes that all aired on one day, on a series labelled by air date; activating it unfolds them. {count}: how many, at least 4. {date}: the formatted air date, such as “Apr 4, 2005”.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "date": {
         "type": "String"
       }
     }
