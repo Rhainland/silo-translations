@@ -9399,10 +9399,10 @@
     ],
     "placeholders": {
       "first": {
-        "type": "int"
+        "type": "String"
       },
       "last": {
-        "type": "int"
+        "type": "String"
       }
     }
   },
@@ -9433,10 +9433,10 @@
     ],
     "placeholders": {
       "first": {
-        "type": "int"
+        "type": "String"
       },
       "last": {
-        "type": "int"
+        "type": "String"
       }
     }
   },
@@ -9450,10 +9450,10 @@
     ],
     "placeholders": {
       "first": {
-        "type": "int"
+        "type": "String"
       },
       "last": {
-        "type": "int"
+        "type": "String"
       },
       "count": {
         "type": "int"
