@@ -10315,8 +10315,8 @@
     "model": "claude-opus-5-5"
   },
   "error.node_pairing_closed": {
-    "source": "26d7c3cd9522e609",
-    "value": "981b211b016eaafa",
+    "source": "6f7dfc9a59840a16",
+    "value": "1658c645a6bc147f",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -66864,12 +66864,6 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.admin.nodes.addMac.button": {
-    "source": "c1412e7780c41ceb",
-    "value": "476c9a98062e7bca",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
   "web.admin.nodes.addMac.cancelPairing": {
     "source": "917226881df6acff",
     "value": "a3ed03ecc80983b4",
@@ -66939,12 +66933,6 @@
   "web.admin.nodes.addMac.create": {
     "source": "eedd695801876984",
     "value": "eca32203cd1896d0",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
-  "web.admin.nodes.addMac.description": {
-    "source": "bed5dd39f90c93d8",
-    "value": "6635fde16de00765",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -67068,15 +67056,39 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.admin.nodes.addMac.title": {
-    "source": "ac3da25e2c62be2b",
-    "value": "476c9a98062e7bca",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
   "web.admin.nodes.addMac.unencryptedWarning": {
     "source": "8f683c7328a2a906",
     "value": "10fa930b8baeadc1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addTranscode.container": {
+    "source": "668290f28ae67441",
+    "value": "97a0fc8b887e18c8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addTranscode.containerHint": {
+    "source": "2835bbac0aba4aab",
+    "value": "a656776b19d7de17",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addTranscode.kindLabel": {
+    "source": "9ad01561c638fe10",
+    "value": "5cbf95c1539a5cee",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addTranscode.mac": {
+    "source": "1eb4136f5e1b6fa3",
+    "value": "8160c46cac23e8ce",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addTranscode.macHint": {
+    "source": "4efe6a0eb5951ae9",
+    "value": "427e62fd65cf839d",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
