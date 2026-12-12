@@ -10326,8 +10326,8 @@
     "model": "claude-opus-5-5"
   },
   "error.node_pairing_closed": {
-    "source": "26d7c3cd9522e609",
-    "value": "584fa29991a44c01",
+    "source": "464449ff89c50b55",
+    "value": "6c40acf5da73536a",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -12986,6 +12986,30 @@
   "home.recipe.recentlyReleasedDefault.name": {
     "source": "4c14db51e3ff2155",
     "value": "3ad4084e7184c804",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "home.recipe.recentlyRequestedDefault.description": {
+    "source": "ff34f72f5bd71631",
+    "value": "7b52daadf0bf9547",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "home.recipe.recentlyRequestedDefault.name": {
+    "source": "5a6a7d6c66767699",
+    "value": "754dfb0d1623f813",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "home.recipe.requestedByYouDefault.description": {
+    "source": "49b9c1f60d2906de",
+    "value": "8010b14a4c4479ed",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "home.recipe.requestedByYouDefault.name": {
+    "source": "083a7af6a9baf662",
+    "value": "045bc794e0eff6d7",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -21926,6 +21950,276 @@
   "profiles.error.verificationRequired": {
     "source": "337125b991d60895",
     "value": "6ed539fe44ba1f5e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.alpaca": {
+    "source": "1100cdbfd9ecc605",
+    "value": "9fd5312996c61d38",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.amina": {
+    "source": "68dd5d6a37897e17",
+    "value": "e4c932a3d2c805c1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.animals": {
+    "source": "5613378435885650",
+    "value": "41532b4ebcf29b4f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.apple": {
+    "source": "9af2c37f2f91abec",
+    "value": "63eebbf5c130ed3f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.arun": {
+    "source": "c50d11b9d08d05a4",
+    "value": "f9fb8973dac3654a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.barn": {
+    "source": "6a57b9c2fdebc6ab",
+    "value": "52a91b36906f575e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.bea": {
+    "source": "5b426b08c7543395",
+    "value": "19abd4002cd382de",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.buildings": {
+    "source": "a2032eddb240f76d",
+    "value": "697d0eccd451d22c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.carrot": {
+    "source": "0d15e9d7e7237253",
+    "value": "642ac183cd578d17",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.cat": {
+    "source": "15283c43daf2f2fe",
+    "value": "3fbf79b44631953f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.corn": {
+    "source": "49977a0f9659765a",
+    "value": "6c3b974b5e164627",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.cow": {
+    "source": "a32b8f7c0599ccd8",
+    "value": "1d0dc2460af2db00",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.dev": {
+    "source": "876f9ed7bd9ffdfb",
+    "value": "ea598c580a2b05eb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.donkey": {
+    "source": "b70c6ee271c9034a",
+    "value": "7bae93d1b136ada3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.duck": {
+    "source": "9092f8747d294b70",
+    "value": "1fb9ba45d3c7ca83",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.farmers": {
+    "source": "2c8fc3fe3d5d641a",
+    "value": "1785c568d618ad84",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.farmhouse": {
+    "source": "5015dd1c76338995",
+    "value": "984d4f45dd2ebded",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.goat": {
+    "source": "a42ca757f6ab65ef",
+    "value": "7667868052a7a3c9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.hana": {
+    "source": "b096cb82fd6657d8",
+    "value": "e74f5ed552fbf57e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.harvest": {
+    "source": "ae2ef0528536ab5d",
+    "value": "74210c465c74e24a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.harvester": {
+    "source": "165012fc9b274358",
+    "value": "945b9a9580e17340",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.hen": {
+    "source": "4e08e26c1700b661",
+    "value": "e59034145fa4a4ee",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.horse": {
+    "source": "a51237fd57723ae8",
+    "value": "a34083eb1177b506",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.june": {
+    "source": "2f05582db0fe55bc",
+    "value": "bd9f0342ef89a4f5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.kit": {
+    "source": "a964ee0828fa850f",
+    "value": "6b82287b8fc943e0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.loader": {
+    "source": "5a4ba24aee3aff87",
+    "value": "f946beb7eef671a0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.lou": {
+    "source": "e80d757059398705",
+    "value": "b3fc9ace2fab1b59",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.luis": {
+    "source": "29a73a73bc30808a",
+    "value": "abcd8bde3ff69a5d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.machines": {
+    "source": "2c881d580deabed7",
+    "value": "57f81ea9f13ca39e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.malik": {
+    "source": "bd607f7e86716d25",
+    "value": "cb7522764cf1a376",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.max": {
+    "source": "cbbd080a7f605d88",
+    "value": "6e7ad86e40c74194",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.mei": {
+    "source": "3beec1f8c5b82431",
+    "value": "0e6b778308b398a9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.otis": {
+    "source": "bf7fa3215c4d92dc",
+    "value": "bb1f238064d3055f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.pickup": {
+    "source": "a0cc113c5b9cfaa0",
+    "value": "53265960fdedc9de",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.pig": {
+    "source": "ff0a86c943936f88",
+    "value": "713f2f2463a9ade3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.pumpkin": {
+    "source": "9a7670800eb5b9db",
+    "value": "6239f3fad8cb3c99",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.rabbit": {
+    "source": "33fc18daf95f1eea",
+    "value": "607f6330ac7160c2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.rosa": {
+    "source": "9593b600444fb00a",
+    "value": "39c818a60af3da75",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.samir": {
+    "source": "cc800f9741a44056",
+    "value": "9d22c91f76607389",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.sheep": {
+    "source": "cdd544ceb25c2f23",
+    "value": "74924e59d3b5c589",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.sheepdog": {
+    "source": "a58b463a78abd22a",
+    "value": "d0eafeed4498d606",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.silo": {
+    "source": "deda7194aa67cdb6",
+    "value": "b02889f221193539",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.tala": {
+    "source": "df0522c828093c8a",
+    "value": "996d033805b7d108",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.tractor": {
+    "source": "0327a53a92c0fb7b",
+    "value": "7f8a2ae644b85a1d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "profiles.farm.windmill": {
+    "source": "12517fa4d4eca612",
+    "value": "05dfbda19394b693",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -47454,8 +47748,8 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.adminUserSignIn.breakGlass.noPassword": {
-    "source": "fd2790bcbf301448",
-    "value": "94f6689399a14f99",
+    "source": "d730bf692e0d163e",
+    "value": "bd77511ee0c1a502",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -47684,6 +47978,12 @@
   "web.admin.common.adminUserSignIn.password.on": {
     "source": "ec5105546036a5a1",
     "value": "c3afb5600e3ab4bb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.common.adminUserSignIn.password.ownerOnly": {
+    "source": "a929aef7df4d4b7c",
+    "value": "0920882b63f99c5a",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -49340,6 +49640,12 @@
   "web.admin.common.libraryEditor.matcher.retryNow": {
     "source": "ec6d48f9191f0cda",
     "value": "fdef0da75cd978d0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.common.libraryEditor.matcher.runtimeMismatch": {
+    "source": "413834cde8872c97",
+    "value": "0a379936899494e8",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -66851,12 +67157,6 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.admin.nodes.addMac.button": {
-    "source": "c1412e7780c41ceb",
-    "value": "bf43861e605813f0",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
   "web.admin.nodes.addMac.cancelPairing": {
     "source": "917226881df6acff",
     "value": "a1e9879d109c4da1",
@@ -66929,9 +67229,9 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.admin.nodes.addMac.description": {
-    "source": "bed5dd39f90c93d8",
-    "value": "106352d632c50756",
+  "web.admin.nodes.addMac.downloadApp": {
+    "source": "fd081b2df52f8c6e",
+    "value": "6d01b84d748f2339",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -67049,15 +67349,39 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.admin.nodes.addMac.title": {
-    "source": "ac3da25e2c62be2b",
-    "value": "bf43861e605813f0",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
   "web.admin.nodes.addMac.unencryptedWarning": {
     "source": "8f683c7328a2a906",
     "value": "c71a3c9bf438a4c3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addTranscode.container": {
+    "source": "668290f28ae67441",
+    "value": "6797e927cb742cd9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addTranscode.containerHint": {
+    "source": "2835bbac0aba4aab",
+    "value": "a7ea41a6ad4d33ed",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addTranscode.kindLabel": {
+    "source": "9ad01561c638fe10",
+    "value": "9f1bf615c06edb55",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addTranscode.mac": {
+    "source": "1eb4136f5e1b6fa3",
+    "value": "dee5e0bb3e65b729",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.nodes.addTranscode.macHint": {
+    "source": "4efe6a0eb5951ae9",
+    "value": "5370123a3bec8460",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -98771,6 +99095,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.collections.builder.fieldKeyword": {
+    "source": "598c67d76aa711ab",
+    "value": "a452b49913b18f9d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.collections.builder.fieldLastAirDate": {
     "source": "c84ea5a00ea5c9af",
     "value": "c17fd49a5d9a4b4d",
@@ -110189,6 +110519,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.home.rows.describe.ownRequestedByYou": {
+    "source": "faf2899a3b5b4309",
+    "value": "e8b40a0a29c7db76",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.home.rows.describe.ownReturningShows": {
     "source": "b20d5a00466b6228",
     "value": "0766086c0122a675",
@@ -110243,6 +110579,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.home.rows.describe.recentlyRequested": {
+    "source": "9eb3714ac286b602",
+    "value": "db5bad1477b35418",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.home.rows.describe.recommended": {
     "source": "0ec4659c8c15ff29",
     "value": "364dfab9b15fd60d",
@@ -110252,6 +110594,12 @@
   "web.home.rows.describe.renamedFrom": {
     "source": "3c12e25a6fc856e5",
     "value": "7b8f95cbf5895a05",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.home.rows.describe.requestedByYou": {
+    "source": "95bf111b95e9eaed",
+    "value": "c733c729f79a0756",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -110729,9 +111077,21 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.home.rows.kindSentences.recentlyRequested": {
+    "source": "08b7d822dfeedf68",
+    "value": "7b52daadf0bf9547",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.home.rows.kindSentences.recommendedForYou": {
     "source": "9ecbad38dcb46567",
     "value": "5cac53e61eed074b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.home.rows.kindSentences.requestedByYou": {
+    "source": "4fe22c6f6cc50ef7",
+    "value": "1e9aa4dc5b01ccf6",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -110939,9 +111299,21 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.home.rows.kinds.recentlyRequested": {
+    "source": "f68fb310d3671ca0",
+    "value": "754dfb0d1623f813",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.home.rows.kinds.recommendedForYou": {
     "source": "94ed05f27488fc60",
     "value": "c1173b5950703c81",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.home.rows.kinds.requestedByYou": {
+    "source": "85d7ce9e6b6d0139",
+    "value": "045bc794e0eff6d7",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -119712,8 +120084,8 @@
     "model": "claude-opus-5-5"
   },
   "web.profiles.editor.presetsHint": {
-    "source": "d3300a7ff26478af",
-    "value": "044aedc5b49c41f2",
+    "source": "60583db47f0c5470",
+    "value": "337c9ef714807d49",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
