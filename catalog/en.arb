@@ -163973,6 +163973,13 @@
       "web"
     ]
   },
+  "web.person.missingRequestStatusFailed": "Can't check whether requests are on, so these titles can't be requested right now.",
+  "@web.person.missingRequestStatusFailed": {
+    "description": "Web: notice above the Not in library titles on a person page when the server's request status couldn't be read; the titles stay visible but can't be requested.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.person.missingRequestsOff": "Requests are turned off on this server, so these titles can't be requested.",
   "@web.person.missingRequestsOff": {
     "description": "Web: note above the Not in library view on a person page when requests are off.",
