@@ -33323,6 +33323,15 @@
       "roku"
     ]
   },
+  "requests.plan.destinationNumber": "Destination {index}",
+  "@requests.plan.destinationNumber": {
+    "description": "Anonymous destination label distinguishing servers in request options. {index} is the positive destination number supplied as text.",
+    "placeholders": {
+      "index": {
+        "type": "String"
+      }
+    }
+  },
   "requests.plan.expired": "Review the latest options before confirming your request.",
   "@requests.plan.expired": {
     "description": "Request options dialog after the previous offer expired or became invalid. The viewer must check the refreshed choices before submitting.",
@@ -33330,6 +33339,19 @@
       "android",
       "roku"
     ]
+  },
+  "requests.plan.folderNumber": "Folder {index}",
+  "@requests.plan.folderNumber": {
+    "description": "Anonymous folder label in request options. {index} is the positive folder number supplied as text. Never include a path.",
+    "placeholders": {
+      "index": {
+        "type": "String"
+      }
+    }
+  },
+  "requests.plan.libraryFolder": "Library folder",
+  "@requests.plan.libraryFolder": {
+    "description": "Built-in field name for the library folder in current and saved request options. The administrator chooses which folders are available."
   },
   "requests.plan.missingSeasons": "Missing aired seasons (automatic)",
   "@requests.plan.missingSeasons": {
@@ -33352,6 +33374,15 @@
   "@requests.plan.quality": {
     "description": "Quality profile label beside a read-only version in the request options picker.",
     "x-platforms": [
+      "roku"
+    ]
+  },
+  "requests.plan.qualityProfile": "Quality profile",
+  "@requests.plan.qualityProfile": {
+    "description": "Built-in field name for the quality profile for this copy in current and saved request options. A profile controls which video qualities the media server may obtain.",
+    "x-platforms": [
+      "apple",
+      "android",
       "roku"
     ]
   },
