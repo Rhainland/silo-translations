@@ -24264,8 +24264,8 @@
     "model": "claude-opus-5-5"
   },
   "requests.plan.defaultProfile": {
-    "source": "1a262da6c4eeaadc",
-    "value": "9488f4f084326320",
+    "source": "b4d6b14ba848f4e0",
+    "value": "6f4a49d2efff8cb8",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -75108,8 +75108,8 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.requests.close.description": {
-    "source": "c08293dc2da3f822",
-    "value": "5c5aca52e7de0823",
+    "source": "9e3c2888306a8a10",
+    "value": "2d87b7825d4cb7df",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -76302,8 +76302,8 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.requests.order.unconfirmedHint": {
-    "source": "f8eb0514998337a8",
-    "value": "8b348b502a72672b",
+    "source": "6f8d574737ed43da",
+    "value": "d2c56b7ab9a2c929",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
