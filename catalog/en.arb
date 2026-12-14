@@ -33314,9 +33314,9 @@
       "roku"
     ]
   },
-  "requests.plan.defaultProfile": "Default",
+  "requests.plan.defaultProfile": "Server default",
   "@requests.plan.defaultProfile": {
-    "description": "Label beside the lock icon in request options when the server fixes the quality profile and supplies no name for it.",
+    "description": "The server decides which quality profile to use. This label follows the copy name, e.g. 4K. Distinguish the server’s default setting from the Standard video version.",
     "x-platforms": [
       "apple",
       "android",
@@ -105724,7 +105724,7 @@
       "web"
     ]
   },
-  "web.admin.requests.close.description": "Silo will stop tracking all outstanding copies of “{title}”. They can be requested again. Available copies and orders in Radarr, Sonarr or Seerr will stay unchanged.",
+  "web.admin.requests.close.description": "Silo will stop tracking all outstanding copies of “{title}”. They can be requested again. Available copies and orders on the server will stay unchanged.",
   "@web.admin.requests.close.description": {
     "description": "Admin confirmation for all outstanding copies. {title} is the movie or series name.",
     "x-platforms": [
@@ -107256,7 +107256,7 @@
       "web"
     ]
   },
-  "web.admin.requests.order.unconfirmedHint": "We couldn't confirm whether the server accepted this request. Check the order before retrying.",
+  "web.admin.requests.order.unconfirmedHint": "Silo couldn’t confirm whether the server accepted this request. Check the order before retrying.",
   "@web.admin.requests.order.unconfirmedHint": {
     "description": "Admin queue warning when the provider’s acceptance is unknown.",
     "x-platforms": [
