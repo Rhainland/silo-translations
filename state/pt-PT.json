@@ -24269,9 +24269,27 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "requests.plan.destinationNumber": {
+    "source": "c2763b9a93f0579f",
+    "value": "1697f6837da049d3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "requests.plan.expired": {
     "source": "1d8a2a55e1a159e7",
     "value": "21481b88bba72bc2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "requests.plan.folderNumber": {
+    "source": "66368b5ac52c36f2",
+    "value": "e9582a708231d76a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "requests.plan.libraryFolder": {
+    "source": "1b1d6beb54fbf587",
+    "value": "7e5737ac78dc693e",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -24290,6 +24308,12 @@
   "requests.plan.quality": {
     "source": "89bce81459f7c727",
     "value": "c51403a4fdb9cd06",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "requests.plan.qualityProfile": {
+    "source": "599ef4bfbec5068f",
+    "value": "c0893686cc78160b",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
