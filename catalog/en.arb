@@ -6523,6 +6523,1182 @@
       "roku"
     ]
   },
+  "curation.addProviderIdButton": "Add Provider ID",
+  "@curation.addProviderIdButton": {
+    "description": "iPhone and iPad. Fix Match search form. Add provider id button.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.addTagPlaceholder": "Add value…",
+  "@curation.addTagPlaceholder": {
+    "description": "iPhone and iPad. Metadata editor tag input. Add tag placeholder.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.addedValue": "Add",
+  "@curation.addedValue": {
+    "description": "iPhone and iPad. Button that adds the typed values to genres, studios, networks or countries.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.allImages": "All artwork, including season and episode images",
+  "@curation.allImages": {
+    "description": "iPhone and iPad. Metadata editor field lock list. All images.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.allProvidersLabel": "All Providers",
+  "@curation.allProvidersLabel": {
+    "description": "iPhone and iPad. Artwork picker filters. All providers label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.anyLanguage": "All Languages",
+  "@curation.anyLanguage": {
+    "description": "iPhone and iPad. Artwork picker filters. Any language.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.apply": "Apply",
+  "@curation.apply": {
+    "description": "iPhone and iPad. Button that saves the selected provider image.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.applyMatchDefault": "Apply Match",
+  "@curation.applyMatchDefault": {
+    "description": "iPhone and iPad. Fix Match results and confirmation. Apply match default.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.artworkLegacy": "Choosing artwork locks the images field on this title or its parent series.",
+  "@curation.artworkLegacy": {
+    "description": "iPhone and iPad. Artwork picker preview and provider results. Artwork legacy.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.artworkNotice": "Choosing or uploading an image locks that image on this item.",
+  "@curation.artworkNotice": {
+    "description": "iPhone and iPad. Artwork picker preview and provider results. Artwork notice.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.artworkUpdatedToast": "Artwork updated and locked",
+  "@curation.artworkUpdatedToast": {
+    "description": "iPhone and iPad. Progress or result message after a metadata operation. Artwork updated toast.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.backdrop": "Backdrop",
+  "@curation.backdrop": {
+    "description": "iPhone and iPad. Wide background image slot in Choose Artwork and Field Locks.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.chooseArtworkTitle": "Choose Artwork",
+  "@curation.chooseArtworkTitle": {
+    "description": "iPhone and iPad. Item or card menu for a catalog entry. Choose artwork title.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.completeRefresh": "Complete Refresh",
+  "@curation.completeRefresh": {
+    "description": "iPhone and iPad. Refresh confirmation dialog for the chosen item. Complete refresh.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.copyPathLabel": "Copy",
+  "@curation.copyPathLabel": {
+    "description": "iPhone and iPad. Fix Match current item and file disclosure. Copy path label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.countries": "Countries and tags",
+  "@curation.countries": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Countries.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.currentBadge": "Current",
+  "@curation.currentBadge": {
+    "description": "iPhone and iPad. Artwork picker preview and provider results. Current badge.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.currentlyMatchedHeader": "Currently Matched",
+  "@curation.currentlyMatchedHeader": {
+    "description": "iPhone and iPad. Fix Match current item and file disclosure. Currently matched header.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.dates": "Year and dates",
+  "@curation.dates": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Dates.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.discardChangesButton": "Discard Changes",
+  "@curation.discardChangesButton": {
+    "description": "iPhone and iPad. Metadata editor discard confirmation. Discard changes button.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.discardChangesMessage": "Your unsaved metadata edits will be lost.",
+  "@curation.discardChangesMessage": {
+    "description": "iPhone and iPad. Metadata editor discard confirmation. Discard changes message.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.discardChangesTitle": "Discard Changes?",
+  "@curation.discardChangesTitle": {
+    "description": "iPhone and iPad. Metadata editor discard confirmation. Discard changes title.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.dropArtworkHint": "Drop JPEG, PNG, or WebP here to upload",
+  "@curation.dropArtworkHint": {
+    "description": "iPhone and iPad. Artwork upload menu and drag destination. Drop artwork hint.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "curation.editMetadataTitle": "Edit Metadata",
+  "@curation.editMetadataTitle": {
+    "description": "iPhone and iPad. Item or card menu for a catalog entry. Edit metadata title.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.emptyFilter": "No images match these filters.",
+  "@curation.emptyFilter": {
+    "description": "iPhone and iPad. Artwork picker filters. Empty filter.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.emptyImage": "The selected image file is empty.",
+  "@curation.emptyImage": {
+    "description": "iPhone and iPad. Artwork upload validation message. Empty image.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.endTranslation": "Silo could not find the translation job. Check the item for changes.",
+  "@curation.endTranslation": {
+    "description": "iPhone and iPad. Progress or result message after a metadata operation. End translation.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.externalIdsDisclosure": "Search by External ID",
+  "@curation.externalIdsDisclosure": {
+    "description": "iPhone and iPad. Fix Match search form. External ids disclosure.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldAirDate": "Air Date",
+  "@curation.fieldAirDate": {
+    "description": "iPhone and iPad metadata management. Label for the editable AirDate field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldAirTime": "Air Time (HH:MM)",
+  "@curation.fieldAirTime": {
+    "description": "iPhone and iPad metadata management. Label for the editable AirTime field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldAirTimezone": "Air Timezone",
+  "@curation.fieldAirTimezone": {
+    "description": "iPhone and iPad metadata management. Label for the editable AirTimezone field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldContentRating": "Content Rating",
+  "@curation.fieldContentRating": {
+    "description": "iPhone and iPad metadata management. Label for the editable ContentRating field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldCountries": "Countries",
+  "@curation.fieldCountries": {
+    "description": "iPhone and iPad metadata management. Label for the editable Countries field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldEpisodeNumber": "Episode Number",
+  "@curation.fieldEpisodeNumber": {
+    "description": "iPhone and iPad metadata management. Label for the editable EpisodeNumber field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldFirstAirDate": "First Air Date",
+  "@curation.fieldFirstAirDate": {
+    "description": "iPhone and iPad metadata management. Label for the editable FirstAirDate field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldGenres": "Genres",
+  "@curation.fieldGenres": {
+    "description": "iPhone and iPad metadata management. Label for the editable Genres field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldImdbId": "IMDb ID",
+  "@curation.fieldImdbId": {
+    "description": "iPhone and iPad metadata management. Label for the editable ImdbId field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldLastAirDate": "Last Air Date",
+  "@curation.fieldLastAirDate": {
+    "description": "iPhone and iPad metadata management. Label for the editable LastAirDate field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldNetworks": "Networks",
+  "@curation.fieldNetworks": {
+    "description": "iPhone and iPad metadata management. Label for the editable Networks field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldOriginalTitle": "Original Title",
+  "@curation.fieldOriginalTitle": {
+    "description": "iPhone and iPad metadata management. Label for the editable OriginalTitle field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldOverview": "Overview",
+  "@curation.fieldOverview": {
+    "description": "iPhone and iPad metadata management. Label for the editable Overview field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldRatingImdb": "IMDb (0–10)",
+  "@curation.fieldRatingImdb": {
+    "description": "iPhone and iPad metadata management. Label for the editable RatingImdb field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldRatingRtAudience": "RT Audience (0–100)",
+  "@curation.fieldRatingRtAudience": {
+    "description": "iPhone and iPad metadata management. Label for the editable RatingRtAudience field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldRatingRtCritic": "RT Critic (0–100)",
+  "@curation.fieldRatingRtCritic": {
+    "description": "iPhone and iPad metadata management. Label for the editable RatingRtCritic field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldRatingTmdb": "TMDB (0–10)",
+  "@curation.fieldRatingTmdb": {
+    "description": "iPhone and iPad metadata management. Label for the editable RatingTmdb field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldReleaseDate": "Release Date",
+  "@curation.fieldReleaseDate": {
+    "description": "iPhone and iPad metadata management. Label for the editable ReleaseDate field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldRuntime": "Runtime (min)",
+  "@curation.fieldRuntime": {
+    "description": "iPhone and iPad metadata management. Label for the editable Runtime field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldSeasonNumber": "Season Number",
+  "@curation.fieldSeasonNumber": {
+    "description": "iPhone and iPad metadata management. Label for the editable SeasonNumber field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldSortTitle": "Sort Title",
+  "@curation.fieldSortTitle": {
+    "description": "iPhone and iPad metadata management. Label for the editable SortTitle field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldStudios": "Studios",
+  "@curation.fieldStudios": {
+    "description": "iPhone and iPad metadata management. Label for the editable Studios field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldTagline": "Tagline",
+  "@curation.fieldTagline": {
+    "description": "iPhone and iPad metadata management. Label for the editable Tagline field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldTitle": "Title",
+  "@curation.fieldTitle": {
+    "description": "iPhone and iPad metadata management. Label for the editable Title field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldTmdbId": "TMDB ID",
+  "@curation.fieldTmdbId": {
+    "description": "iPhone and iPad metadata management. Label for the editable TmdbId field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldTvdbId": "TVDB ID",
+  "@curation.fieldTvdbId": {
+    "description": "iPhone and iPad metadata management. Label for the editable TvdbId field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fieldYear": "Year",
+  "@curation.fieldYear": {
+    "description": "iPhone and iPad metadata management. Label for the editable Year field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fileReadFailedError": "Could not read the selected image file.",
+  "@curation.fileReadFailedError": {
+    "description": "iPhone and iPad. Artwork upload validation message. File read failed error.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.filterMenuLabel": "Filter",
+  "@curation.filterMenuLabel": {
+    "description": "iPhone and iPad. Artwork picker filters. Filter menu label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.fixMatchTitle": "Fix Match",
+  "@curation.fixMatchTitle": {
+    "description": "iPhone and iPad. Item or card menu for a catalog entry. Fix match title.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.invalidImage": "Choose a valid JPEG, PNG or WebP image.",
+  "@curation.invalidImage": {
+    "description": "iPhone and iPad. Artwork upload validation message. Invalid image.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.invalidNumber": "Enter a valid number for {field}.",
+  "@curation.invalidNumber": {
+    "description": "iPhone and iPad. Metadata editor validation error. Invalid number. {field} is the field label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.keepEditingButton": "Keep Editing",
+  "@curation.keepEditingButton": {
+    "description": "iPhone and iPad. Metadata editor discard confirmation. Keep editing button.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.language": "Language",
+  "@curation.language": {
+    "description": "iPhone and iPad. Artwork picker filters. Language.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.library": "Library {id}",
+  "@curation.library": {
+    "description": "iPhone and iPad. Fix Match search form. Library. {id} is the library number.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.libraryRequired": "Open this title from the library you want to match.",
+  "@curation.libraryRequired": {
+    "description": "iPhone and iPad. Fix Match search form. Library required.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.libraryScopeLabel": "Library",
+  "@curation.libraryScopeLabel": {
+    "description": "iPhone and iPad. Fix Match search form. Library scope label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.loadingArtwork": "Loading artwork from providers…",
+  "@curation.loadingArtwork": {
+    "description": "iPhone and iPad. Artwork picker preview and provider results. Loading artwork.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.loadingHints": "Loading match hints…",
+  "@curation.loadingHints": {
+    "description": "iPhone and iPad. Fix Match search form. Loading hints.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.localFilesHeader": "Local Files",
+  "@curation.localFilesHeader": {
+    "description": "iPhone and iPad. Fix Match current item and file disclosure. Local files header.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.localFoldersHeader": "Local Folders",
+  "@curation.localFoldersHeader": {
+    "description": "iPhone and iPad. Fix Match current item and file disclosure. Local folders header.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.lockAllAction": "Lock All",
+  "@curation.lockAllAction": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Lock all action.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.lockField": "Lock {field}",
+  "@curation.lockField": {
+    "description": "iPhone and iPad. Metadata editor field accessibility action. Lock field. {field} is the field label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.lockFooter": "Editing a field locks it against provider refreshes. You can unlock it in Field Locks.",
+  "@curation.lockFooter": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Lock footer.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.lockedCount": "{count, plural, one {# field locked} other {# fields locked}}",
+  "@curation.lockedCount": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Locked count. {count} is the number of locked field groups.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "curation.locksManagerFooter": "Locked fields are preserved when Silo refreshes metadata from providers.",
+  "@curation.locksManagerFooter": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Locks manager footer.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.logo": "Logo",
+  "@curation.logo": {
+    "description": "iPhone and iPad. Title logo image slot in Choose Artwork and Field Locks.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.manageMenuTitle": "Manage",
+  "@curation.manageMenuTitle": {
+    "description": "iPhone and iPad. Submenu for editing a title, season or episode.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.matchAppliedToast": "Match updated",
+  "@curation.matchAppliedToast": {
+    "description": "iPhone and iPad. Progress or result message after a metadata operation. Match applied toast.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.metadataSavedToast": "Metadata saved",
+  "@curation.metadataSavedToast": {
+    "description": "iPhone and iPad. Progress or result message after a metadata operation. Metadata saved toast.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.noArtworkMessage": "No provider artwork was returned for this slot. Upload a JPEG, PNG, or WebP file instead.",
+  "@curation.noArtworkMessage": {
+    "description": "iPhone and iPad. Artwork picker preview and provider results. No artwork message.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.noArtworkTitle": "No Artwork Available",
+  "@curation.noArtworkTitle": {
+    "description": "iPhone and iPad. Artwork picker preview and provider results. No artwork title.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.noMatchesMessage": "Try a shorter title, clear the year, or paste an IMDb, TMDB, or TVDB ID.",
+  "@curation.noMatchesMessage": {
+    "description": "iPhone and iPad. Fix Match results and confirmation. No matches message.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.noMatchesTitle": "No Matches Found",
+  "@curation.noMatchesTitle": {
+    "description": "iPhone and iPad. Fix Match results and confirmation. No matches title.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.notice": "Metadata",
+  "@curation.notice": {
+    "description": "iPhone and iPad. Heading for the metadata editor error alert.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.overview": "Overview and tagline",
+  "@curation.overview": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Overview.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.poster": "Poster",
+  "@curation.poster": {
+    "description": "iPhone and iPad. Portrait image slot in Choose Artwork and Field Locks.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.providerKeyPlaceholder": "Provider (e.g. anilist)",
+  "@curation.providerKeyPlaceholder": {
+    "description": "iPhone and iPad. Fix Match search form. Provider key placeholder.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.providerValuePlaceholder": "ID",
+  "@curation.providerValuePlaceholder": {
+    "description": "iPhone and iPad. Fix Match search form. Provider value placeholder.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.providersFailed": "Some providers could not be reached. {providers}",
+  "@curation.providersFailed": {
+    "description": "iPhone and iPad. Artwork picker preview and provider results. Providers failed. {providers} is the list of provider names.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "providers": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.quickRefresh": "Quick Refresh",
+  "@curation.quickRefresh": {
+    "description": "iPhone and iPad. Refresh confirmation dialog for the chosen item. Quick refresh.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.ratings": "Ratings",
+  "@curation.ratings": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Ratings.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.refresh": "Refresh “{title}”",
+  "@curation.refresh": {
+    "description": "iPhone and iPad. Refresh confirmation dialog for the chosen item. Refresh. {title} is the item name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.refreshFailed": "Metadata refresh failed.",
+  "@curation.refreshFailed": {
+    "description": "iPhone and iPad. Progress or result message after a metadata operation. Refresh failed.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.refreshMetadataTitle": "Refresh Metadata",
+  "@curation.refreshMetadataTitle": {
+    "description": "iPhone and iPad. Item or card menu for a catalog entry. Refresh metadata title.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.refreshed": "Metadata refreshed for “{title}”",
+  "@curation.refreshed": {
+    "description": "iPhone and iPad. Progress or result message after a metadata operation. Refreshed. {title} is the item name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.refreshing": "Refreshing “{title}”…",
+  "@curation.refreshing": {
+    "description": "iPhone and iPad. Progress or result message after a metadata operation. Refreshing. {title} is the item name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.removeValue": "Remove {value}",
+  "@curation.removeValue": {
+    "description": "iPhone and iPad. Metadata editor field accessibility action. Remove value. {value} is the tag to remove.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.replaceMatchAlertTitle": "Replace Current Match?",
+  "@curation.replaceMatchAlertTitle": {
+    "description": "iPhone and iPad. Fix Match results and confirmation. Replace match alert title.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.replaceMatchConfirm": "Replace Match",
+  "@curation.replaceMatchConfirm": {
+    "description": "iPhone and iPad. Fix Match results and confirmation. Replace match confirm.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.replaceMessage": "Replace “{current}” with “{candidate}”? Silo will update the match and refresh its metadata.",
+  "@curation.replaceMessage": {
+    "description": "iPhone and iPad. Fix Match results and confirmation. Replace message. {current} is the existing title. {candidate} is the new match title.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "candidate": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.resetAlertConfirm": "Reset & Refresh",
+  "@curation.resetAlertConfirm": {
+    "description": "iPhone and iPad. Metadata editor reset to provider action and confirmation. Reset alert confirm.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.resetAlertMessage": "Silo will remove field locks, restore provider metadata and clear fields the providers have no value for.",
+  "@curation.resetAlertMessage": {
+    "description": "iPhone and iPad. Metadata editor reset to provider action and confirmation. Reset alert message.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.resetAlertTitle": "Reset Metadata to Provider?",
+  "@curation.resetAlertTitle": {
+    "description": "iPhone and iPad. Metadata editor reset to provider action and confirmation. Reset alert title.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.resetSeries": "This series has a custom episode order. Reset the whole series instead.",
+  "@curation.resetSeries": {
+    "description": "iPhone and iPad. Metadata editor reset to provider action and confirmation. Reset series.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.resetToProviderButton": "Reset to Provider…",
+  "@curation.resetToProviderButton": {
+    "description": "iPhone and iPad. Metadata editor reset to provider action and confirmation. Reset to provider button.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.resetUnsupported": "This server does not support resetting metadata. Update the server to use this action.",
+  "@curation.resetUnsupported": {
+    "description": "iPhone and iPad. Metadata editor reset to provider action and confirmation. Reset unsupported.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.schedule": "Air schedule",
+  "@curation.schedule": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Schedule.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.searchButton": "Search",
+  "@curation.searchButton": {
+    "description": "iPhone and iPad. Fix Match search form. Search button.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.searchTitlePlaceholder": "Title, IMDb ID (tt…), or URL",
+  "@curation.searchTitlePlaceholder": {
+    "description": "iPhone and iPad. Fix Match search form. Search title placeholder.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.searchingMatches": "Searching providers…",
+  "@curation.searchingMatches": {
+    "description": "iPhone and iPad. Fix Match search form. Searching matches.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.sectionDatesRatings": "Dates & Ratings",
+  "@curation.sectionDatesRatings": {
+    "description": "iPhone and iPad. Metadata editor section heading. Section dates ratings.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.sectionExternalIds": "External IDs",
+  "@curation.sectionExternalIds": {
+    "description": "iPhone and iPad. Metadata editor section heading. Section external ids.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.sectionFieldLocks": "Field Locks",
+  "@curation.sectionFieldLocks": {
+    "description": "iPhone and iPad. Metadata editor section heading. Section field locks.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.sectionGeneral": "General",
+  "@curation.sectionGeneral": {
+    "description": "iPhone and iPad. Metadata editor section heading. Section general.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.sectionTags": "Tags",
+  "@curation.sectionTags": {
+    "description": "iPhone and iPad. Metadata editor section heading. Section tags.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.sectionTranslate": "AI Translation",
+  "@curation.sectionTranslate": {
+    "description": "iPhone and iPad. Metadata editor section heading. Section translate.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.still": "Episode Still",
+  "@curation.still": {
+    "description": "iPhone and iPad. An episode thumbnail image, shown as an artwork slot and as a lockable field.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.stillRunning": "Silo is still working on “{title}”.",
+  "@curation.stillRunning": {
+    "description": "iPhone and iPad. Progress notice for a server job that is taking longer than expected. {title} is the item name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.studios": "Studios and networks",
+  "@curation.studios": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Studios.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.textless": "Textless",
+  "@curation.textless": {
+    "description": "iPhone and iPad. Artwork picker filters. Textless.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.textlessOnlyLabel": "Textless Only",
+  "@curation.textlessOnlyLabel": {
+    "description": "iPhone and iPad. Artwork picker filters. Textless only label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.titles": "Titles",
+  "@curation.titles": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Titles.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.tooLarge": "Image exceeds the 10 MB upload limit.",
+  "@curation.tooLarge": {
+    "description": "iPhone and iPad. Artwork upload validation message. Too large.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.translateBodyMovie": "Translate this movie's overview and tagline into the selected language.",
+  "@curation.translateBodyMovie": {
+    "description": "iPhone and iPad. Metadata editor AI translation controls. Translate body movie.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.translateBodyOther": "Translate this item's overview into the selected language.",
+  "@curation.translateBodyOther": {
+    "description": "iPhone and iPad. Metadata editor AI translation controls. Translate body other.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.translateBodySeries": "Translate this series' overview, tagline, and all season and episode overviews.",
+  "@curation.translateBodySeries": {
+    "description": "iPhone and iPad. Metadata editor AI translation controls. Translate body series.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.translateForceLabel": "Overwrite Existing Translations",
+  "@curation.translateForceLabel": {
+    "description": "iPhone and iPad. Metadata editor AI translation controls. Translate force label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.translateLanguageLabel": "Target Language",
+  "@curation.translateLanguageLabel": {
+    "description": "iPhone and iPad. Metadata editor AI translation controls. Translate language label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.translateStartButton": "Translate",
+  "@curation.translateStartButton": {
+    "description": "iPhone and iPad. Metadata editor AI translation controls. Translate start button.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.translated": "Translation completed for “{title}”",
+  "@curation.translated": {
+    "description": "iPhone and iPad. Progress or result message after a metadata operation. Translated. {title} is the item name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.translating": "Translating “{title}”…",
+  "@curation.translating": {
+    "description": "iPhone and iPad. Progress or result message after a metadata operation. Translating. {title} is the item name.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.translationFailed": "Translation did not finish.",
+  "@curation.translationFailed": {
+    "description": "iPhone and iPad. Progress or result message after a metadata operation. Translation failed.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.truncatedResultsNotice": "Showing top results — narrow your title or enter an ID for exact matches.",
+  "@curation.truncatedResultsNotice": {
+    "description": "iPhone and iPad. Fix Match results and confirmation. Truncated results notice.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.unlockAllAction": "Unlock All",
+  "@curation.unlockAllAction": {
+    "description": "iPhone and iPad. Metadata editor field lock list. Unlock all action.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.unlockField": "Unlock {field}",
+  "@curation.unlockField": {
+    "description": "iPhone and iPad. Metadata editor field accessibility action. Unlock field. {field} is the field label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "curation.unmatchedLabel": "Unmatched",
+  "@curation.unmatchedLabel": {
+    "description": "iPhone and iPad. Fix Match current item and file disclosure. Unmatched label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.uploadFromFiles": "Choose File…",
+  "@curation.uploadFromFiles": {
+    "description": "iPhone and iPad. Artwork upload menu and drag destination. Upload from files.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.uploadFromPhotos": "Choose from Photos",
+  "@curation.uploadFromPhotos": {
+    "description": "iPhone and iPad. Artwork upload menu and drag destination. Upload from photos.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "curation.uploadMenuLabel": "Upload",
+  "@curation.uploadMenuLabel": {
+    "description": "iPhone and iPad. Artwork upload menu and drag destination. Upload menu label.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "detail.a11yNowViewing": "Now viewing",
   "@detail.a11yNowViewing": {
     "description": "Apple iOS, tvOS and macOS: part of the spoken (VoiceOver) label of the episode card, in a series page's episode rail, for the episode whose page is open. Read after the season, episode, title and air date, and before Watched.",
@@ -24638,6 +25814,10 @@
       "apple"
     ]
   },
+  "player.error.damagedVideo": "This video file appears to be damaged. Try another version or report the problem to your server administrator.",
+  "@player.error.damagedVideo": {
+    "description": "Android phone and TV player error when the video data is malformed and changing playback formats cannot repair it."
+  },
   "player.error.details": "Details: {message}",
   "@player.error.details": {
     "description": "Apple iOS: player error screen; small line under the guidance. {message}: the server’s error text.",
@@ -25462,7 +26642,8 @@
     "description": "TV player (Android TV, Apple TV), Info tab: column heading over the Video, Audio, Subtitles and Chapter rows (shown in capitals).",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "player.hud.onlyOnThisAppleTv": "Only on this Apple TV",
@@ -25548,7 +26729,8 @@
   "@player.hud.picture": {
     "description": "Apple tvOS: Settings tab; column heading over Quality and Aspect (shown in capitals).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "player.hud.playback": "Playback",
@@ -25949,7 +27131,8 @@
     "description": "Android TV: player Info panel, Stream column; row label for the video codec in use, such as HEVC. Apple iOS/tvOS/macOS: Video row of the playback stats panel (codec, size, bitrate).",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "player.hud.working": "Working…",
@@ -26387,6 +27570,10 @@
     "x-platforms": [
       "apple"
     ]
+  },
+  "player.notice.skippedDamage": "Skipped a damaged section of the video.",
+  "@player.notice.skippedDamage": {
+    "description": "Brief notice on Android phone and TV when playback resumes after automatically skipping damaged video data."
   },
   "player.notice.sourceRateLimited": "The media source is rate limiting requests. Try again in a moment.",
   "@player.notice.sourceRateLimited": {
@@ -27806,21 +28993,24 @@
   "@player.stats.playMethodDirectPlay": {
     "description": "Apple iOS/tvOS: stats summary; line under the status naming how the file plays, followed by its container.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "player.stats.playMethodRemuxed": "Remuxed by the server",
   "@player.stats.playMethodRemuxed": {
     "description": "Apple iOS/tvOS: stats summary; the same line when the server repackages the file.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "player.stats.playMethodTranscoded": "Transcoded by the server",
   "@player.stats.playMethodTranscoded": {
     "description": "Apple iOS/tvOS: stats summary; the same line when the server transcodes the file.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "player.stats.playbackRate": "Playback rate",
@@ -36905,7 +38095,9 @@
   "@settings.general.notPaired": {
     "description": "Apple TV Settings > General: value of the Paired Silo Profile row when no profile is paired.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.general.pairedProfile": "Paired Silo Profile",
@@ -44834,6 +46026,625 @@
       "android"
     ]
   },
+  "shell.mediaActions.access": "Library access for Siri and Shortcuts",
+  "@shell.mediaActions.access": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.add": "Add to Silo Watchlist",
+  "@shell.mediaActions.add": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.addDescription": "Add a movie or show from this profile’s library to its watchlist.",
+  "@shell.mediaActions.addDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.ambiguous": "Choose the title in Silo, then try again.",
+  "@shell.mediaActions.ambiguous": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioAuthorSeparator": "by",
+  "@shell.mediaActions.audioAuthorSeparator": {
+    "description": "Apple media actions. The word linking an audiobook title to its author, as in Dune by Frank Herbert. Use the natural short separator in this language.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioConfirm": "Play this audiobook?",
+  "@shell.mediaActions.audioConfirm": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioLast": "Play Last",
+  "@shell.mediaActions.audioLast": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioNext": "Play Next",
+  "@shell.mediaActions.audioNext": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioQueue": "Playback Queue",
+  "@shell.mediaActions.audioQueue": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioRepeat": "Repeat",
+  "@shell.mediaActions.audioRepeat": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioShuffle": "Shuffle",
+  "@shell.mediaActions.audioShuffle": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.cancelled": "Action canceled.",
+  "@shell.mediaActions.cancelled": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.captions": "Change Subtitles in Silo",
+  "@shell.mediaActions.captions": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.captionsDescription": "Choose a subtitle language for the current video or turn subtitles off.",
+  "@shell.mediaActions.captionsDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.captionsEnabled": "Show Subtitles",
+  "@shell.mediaActions.captionsEnabled": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.changed": "Your profile or playback session changed. Try again.",
+  "@shell.mediaActions.changed": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.chooseSubtitle": "Choose a subtitle track",
+  "@shell.mediaActions.chooseSubtitle": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.count": "Number of Episodes",
+  "@shell.mediaActions.count": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.countDescription": "Choose between one and ten episodes.",
+  "@shell.mediaActions.countDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.disclosure": "Allow Siri and Shortcuts to find and play titles and run actions for this profile on this device. Titles and artwork may stay in system history after you switch profiles or turn this off.",
+  "@shell.mediaActions.disclosure": {
+    "description": "Apple media actions. Explanation under the per-profile opt-in switch. The system can retain media metadata in its history.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.download": "Download Next Episodes in Silo",
+  "@shell.mediaActions.download": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadDescription": "Save the next unwatched episodes from a show for offline playback.",
+  "@shell.mediaActions.downloadDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadEmpty": "No more unwatched episodes are available to download.",
+  "@shell.mediaActions.downloadEmpty": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadEstimate": "Estimated storage",
+  "@shell.mediaActions.downloadEstimate": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadExisting": "Already added",
+  "@shell.mediaActions.downloadExisting": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadFailed": "Failed",
+  "@shell.mediaActions.downloadFailed": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadGap": "Silo stopped at a gap in the episode list.",
+  "@shell.mediaActions.downloadGap": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadMobile": "Transfers may use cellular data.",
+  "@shell.mediaActions.downloadMobile": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadPreview": "Queue these downloads?",
+  "@shell.mediaActions.downloadPreview": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadQueued": "Queued",
+  "@shell.mediaActions.downloadQueued": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadShort": "Only the episodes shown will be queued.",
+  "@shell.mediaActions.downloadShort": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadSpace": "There isn’t enough space for these downloads.",
+  "@shell.mediaActions.downloadSpace": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadUnattempted": "Not attempted",
+  "@shell.mediaActions.downloadUnattempted": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadUncertain": "Check in Downloads",
+  "@shell.mediaActions.downloadUncertain": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadWiFi": "Transfers wait for Wi-Fi or a wired connection.",
+  "@shell.mediaActions.downloadWiFi": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.emptyRoom": "Create a lobby without selecting a title?",
+  "@shell.mediaActions.emptyRoom": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.episode": "Episode Number",
+  "@shell.mediaActions.episode": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.episodeDescription": "The number of the episode within its season.",
+  "@shell.mediaActions.episodeDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.existingRoom": "You already have a Watch Party open.",
+  "@shell.mediaActions.existingRoom": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.forcedSubtitle": "Only forced subtitles are available. Show them for signs and some dialogue?",
+  "@shell.mediaActions.forcedSubtitle": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.language": "Subtitle Language",
+  "@shell.mediaActions.language": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.languageDescription": "Choose an available language, such as English or Spanish.",
+  "@shell.mediaActions.languageDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.locked": "Open Silo and check that media access is enabled in General settings for your current profile.",
+  "@shell.mediaActions.locked": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.mark": "Mark Episode as Watched",
+  "@shell.mediaActions.mark": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.markDescription": "Mark the selected episode as watched for the current profile.",
+  "@shell.mediaActions.markDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.noMatch": "No matching title is available in this profile.",
+  "@shell.mediaActions.noMatch": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.openTrailer": "Open the trailer in YouTube?",
+  "@shell.mediaActions.openTrailer": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.openYouTube": "Open YouTube",
+  "@shell.mediaActions.openYouTube": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.party": "Start a Watch Party in Silo",
+  "@shell.mediaActions.party": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.partyDescription": "Create a lobby in Silo. You decide who to invite and when to start playback.",
+  "@shell.mediaActions.partyDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.partyReady": "Your Watch Party lobby is ready.",
+  "@shell.mediaActions.partyReady": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.play": "Play a Title in Silo",
+  "@shell.mediaActions.play": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.playAudiobook": "Play Audiobook",
+  "@shell.mediaActions.playAudiobook": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.playVideo": "Play Library Video",
+  "@shell.mediaActions.playVideo": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.playVideoTrailer": "Play Library Trailer",
+  "@shell.mediaActions.playVideoTrailer": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.remove": "Remove from Silo Watchlist",
+  "@shell.mediaActions.remove": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.removeDescription": "Remove a movie or show from this profile’s watchlist.",
+  "@shell.mediaActions.removeDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.replacePlayback": "Replace current playback?",
+  "@shell.mediaActions.replacePlayback": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.season": "Season Number",
+  "@shell.mediaActions.season": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.seasonDescription": "For a specific episode, enter the season and episode numbers.",
+  "@shell.mediaActions.seasonDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.selectionFailed": "The lobby is open. Choose your title in Silo.",
+  "@shell.mediaActions.selectionFailed": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.skip": "Skip Intro in Silo",
+  "@shell.mediaActions.skip": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.skipDescription": "Skip the intro of the video playing on this device.",
+  "@shell.mediaActions.skipDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.title": "Movie or Show",
+  "@shell.mediaActions.title": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.titleDescription": "Enter a title or use the one open in Silo.",
+  "@shell.mediaActions.titleDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.trailerConfirm": "Play the trailer for {title}?",
+  "@shell.mediaActions.trailerConfirm": {
+    "description": "Apple media actions. Confirmation before starting playback. The title is the selected movie, show or episode.",
+    "x-platforms": [
+      "apple"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "shell.mediaActions.unavailable": "Open Silo to continue.",
+  "@shell.mediaActions.unavailable": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.unconfirmed": "Silo couldn’t confirm the change. Check in the app before trying again.",
+  "@shell.mediaActions.unconfirmed": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.unsupported": "This action isn’t available right now.",
+  "@shell.mediaActions.unsupported": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoActor": "Actor",
+  "@shell.mediaActions.videoActor": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoConfirm": "Play {title}?",
+  "@shell.mediaActions.videoConfirm": {
+    "description": "Apple media actions. Confirmation before starting playback. The title is the selected movie, show or episode.",
+    "x-platforms": [
+      "apple"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "shell.mediaActions.videoCreator": "Creator",
+  "@shell.mediaActions.videoCreator": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoDirector": "Director",
+  "@shell.mediaActions.videoDirector": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoEpisode": "Episode",
+  "@shell.mediaActions.videoEpisode": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoExecutiveProducer": "Executive Producer",
+  "@shell.mediaActions.videoExecutiveProducer": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoHeadshot": "Headshot",
+  "@shell.mediaActions.videoHeadshot": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoHero": "Hero Image",
+  "@shell.mediaActions.videoHero": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoImage": "Image",
+  "@shell.mediaActions.videoImage": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoLogo": "Logo",
+  "@shell.mediaActions.videoLogo": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoMovie": "Movie",
+  "@shell.mediaActions.videoMovie": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoOther": "Other",
+  "@shell.mediaActions.videoOther": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoPerson": "Person",
+  "@shell.mediaActions.videoPerson": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoPoster": "Poster",
+  "@shell.mediaActions.videoPoster": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoProducer": "Producer",
+  "@shell.mediaActions.videoProducer": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoShow": "TV Show",
+  "@shell.mediaActions.videoShow": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoWidePoster": "Wide Poster",
+  "@shell.mediaActions.videoWidePoster": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoWriter": "Writer",
+  "@shell.mediaActions.videoWriter": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "shell.membership.checkStatus": "Check Status",
   "@shell.membership.checkStatus": {
     "description": "Phone and Android TV: button in the Change Not Saved / Change Not Confirmed dialogs that asks the server again whether a Favorites or Watchlist change landed.",
@@ -47083,7 +48894,8 @@
   "@siloSync.accountAdded": {
     "description": "Silo Sync on Apple devices. Account added in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.accountReused": "This server reused an account ID. Replacing the saved account removes it from Sync and adds the new account without its old profile links.",
@@ -47111,27 +48923,31 @@
   "@siloSync.addDevice": {
     "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. addDevice.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.addLoginAction": "Add to Silo Sync",
   "@siloSync.addLoginAction": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Button that adds only the new login to the existing list after device authentication."
   },
   "siloSync.addLoginDetail": "Use this account on your other devices. You can choose which profiles to share later.",
   "@siloSync.addLoginDetail": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Explains the optional sign-in offer."
   },
   "siloSync.addLoginQuestion": "Add this account to Silo Sync?",
   "@siloSync.addLoginQuestion": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Title after a new personal sign-in. The username and server appear below."
   },
@@ -47219,6 +49035,14 @@
       "apple"
     ]
   },
+  "siloSync.attention": "Needs Attention",
+  "@siloSync.attention": {
+    "description": "Silo Sync settings on iPhone, iPad and Mac. Header of the list of work Sync still has to finish, and the value shown on the Silo Sync row in Settings while that list is not empty.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "siloSync.chooseAccount": "Choose an Account",
   "@siloSync.chooseAccount": {
     "description": "Silo Sync on Apple devices. Choose account in account setup or settings.",
@@ -47240,14 +49064,14 @@
       "apple"
     ]
   },
-  "siloSync.connectServer": "Connect to a server",
+  "siloSync.connectServer": "Connect to a Server",
   "@siloSync.connectServer": {
     "description": "Open discovery, invitation and manual server setup.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.connectedApps": "Connected Apps",
+  "siloSync.connectedApps": "Connected apps",
   "@siloSync.connectedApps": {
     "description": "Connected app management in Silo Sync settings on iPhone, iPad and Mac. connectedApps.",
     "x-platforms": [
@@ -47268,7 +49092,7 @@
       "apple"
     ]
   },
-  "siloSync.copyRecovery": "Copy recovery code",
+  "siloSync.copyRecovery": "Copy Recovery Kit",
   "@siloSync.copyRecovery": {
     "x-platforms": [
       "apple"
@@ -47370,6 +49194,14 @@
   "@siloSync.error": {
     "description": "Silo Sync on Apple devices. Error in account setup or settings.",
     "x-platforms": [
+      "apple",
+      "roku"
+    ]
+  },
+  "siloSync.existing": "I Already Use Silo Sync",
+  "@siloSync.existing": {
+    "description": "Silo Sync settings on iPhone, iPad and Mac while Sync is off. Row that opens the ways to bring an existing list to this device: another device, a passkey or a recovery kit.",
+    "x-platforms": [
       "apple"
     ]
   },
@@ -47384,7 +49216,8 @@
   "@siloSync.identityError": {
     "description": "Silo Sync on Apple devices. Identity error in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.importLocal": "Include my local servers and profiles",
@@ -47471,7 +49304,7 @@
       "apple"
     ]
   },
-  "siloSync.makeCode": "Create Recovery Code",
+  "siloSync.makeCode": "Create Recovery Kit",
   "@siloSync.makeCode": {
     "description": "Silo Sync on Apple devices. Make code in account setup or settings.",
     "x-platforms": [
@@ -47485,7 +49318,7 @@
     ],
     "description": "A removed account needs manual server cleanup."
   },
-  "siloSync.manualCode": "Enter an app code",
+  "siloSync.manualCode": "Enter an App Code",
   "@siloSync.manualCode": {
     "x-platforms": [
       "apple"
@@ -47495,95 +49328,107 @@
   "siloSync.matchAdd": "Add to this device",
   "@siloSync.matchAdd": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Section listing accounts that need to sign in on this device."
   },
   "siloSync.matchBlocked": "Finish signing in and resolve pending account changes before removing anything. Then check again.",
   "@siloSync.matchBlocked": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Safety message if a match cannot verify all required accounts."
   },
   "siloSync.matchComplete": "The accounts on this device match Silo Sync.",
   "@siloSync.matchComplete": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Success after checking both sets of personal accounts."
   },
   "siloSync.matchConfirm": "Sign Out Listed Accounts",
   "@siloSync.matchConfirm": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Destructive confirmation button. Applies only to accounts listed for sign-out on this device."
   },
   "siloSync.matchDevice": "Match This Device’s Accounts to Sync",
   "@siloSync.matchDevice": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Button to make the accounts on this device match the accounts already in Silo Sync. This action restores missing accounts and can sign out extra local accounts. It does not pair a device."
   },
   "siloSync.matchEmpty": "Add an account to Silo Sync before matching the accounts on this device.",
   "@siloSync.matchEmpty": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. An empty list cannot be used to make the accounts on this device match the saved accounts. This action does not pair a device."
   },
   "siloSync.matchIntro": "Restore accounts from Silo Sync first. You’ll review any extra accounts before signing out.",
   "@siloSync.matchIntro": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. One-time local account matching, explained before confirming changes."
   },
   "siloSync.matchKeep": "Keep on this device",
   "@siloSync.matchKeep": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Section of the review listing accounts already on this device and in Sync."
   },
   "siloSync.matchRemove": "Sign out on this device",
   "@siloSync.matchRemove": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Section listing local accounts outside the Sync list."
   },
   "siloSync.matchRestore": "Restore Missing Accounts",
   "@siloSync.matchRestore": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Button to sign in to missing accounts before reviewing removals."
   },
   "siloSync.matchShared": "Accounts paired for shared use stay on this device.",
   "@siloSync.matchShared": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Explains why shared tablet logins are excluded from personal account matching."
   },
   "siloSync.matchWarning": "Signing out removes downloads and local data for the listed accounts on this device. Your servers and other devices keep their accounts.",
   "@siloSync.matchWarning": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Warning in the local sign-out review."
   },
-  "siloSync.moreOptions": "More sign-in options",
+  "siloSync.moreOptions": "More Sign-In Options",
   "@siloSync.moreOptions": {
     "description": "Open passkey, recovery and service settings.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.newRecovery": "Replace Recovery Code",
+  "siloSync.newRecovery": "Replace Recovery Kit",
   "@siloSync.newRecovery": {
     "description": "Replace an existing recovery code with a new one on the Silo Sync settings screen.",
     "x-platforms": [
@@ -47597,7 +49442,7 @@
       "apple"
     ]
   },
-  "siloSync.openTransferred": "Open transferred list",
+  "siloSync.openTransferred": "Open Transferred List",
   "@siloSync.openTransferred": {
     "x-platforms": [
       "apple"
@@ -47609,6 +49454,28 @@
     "description": "HTTPS origin of the Sync page in advanced Sync services.",
     "x-platforms": [
       "android",
+      "apple"
+    ]
+  },
+  "siloSync.pageConnected": "Your list is open in the browser",
+  "@siloSync.pageConnected": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Status shown on the phone while the Sync page in a browser is showing the person's list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.pageConnectedHelp": "Keep this screen open to make changes from the page. After you leave, the page keeps showing your list for 15 minutes but can’t change it.",
+  "@siloSync.pageConnectedHelp": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Explanation under the status shown while the Sync page in a browser is showing the person's list.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "siloSync.pagePasskeyHint": "To open the page without your phone, add a passkey under Security in Silo Sync.",
+  "@siloSync.pagePasskeyHint": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Shown while the Sync page in a browser is showing the person's list, when their list has no passkey yet. Security is the name of the Silo Sync settings row for passkeys and the recovery kit.",
+    "x-platforms": [
       "apple"
     ]
   },
@@ -47651,13 +49518,15 @@
   "@siloSync.pairing": {
     "description": "Silo Sync on Apple devices. Pairing in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
-  "siloSync.passkeyAlternative": "This passkey can’t open Sync here. Use another device or your recovery code.",
+  "siloSync.passkeyAlternative": "This passkey can’t open Sync here. Use another device or your recovery kit.",
   "@siloSync.passkeyAlternative": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Alternative routes for unsupported credentials or custom hosts."
   },
@@ -47675,7 +49544,7 @@
     ],
     "description": "Pending local changes warning."
   },
-  "siloSync.pendingSignIns": "Device sign-in requests",
+  "siloSync.pendingSignIns": "Device Sign-In Requests",
   "@siloSync.pendingSignIns": {
     "description": "Silo Sync. Heading for devices waiting for approval.",
     "x-platforms": [
@@ -47686,7 +49555,8 @@
   "@siloSync.pendingTV": {
     "description": "Silo Sync status for pending changes to a shared TV.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.personalAccess": "A personal device can access all the accounts in your encrypted list.",
@@ -47696,14 +49566,14 @@
       "apple"
     ]
   },
-  "siloSync.personalDevice": "Add a personal device",
+  "siloSync.personalDevice": "Add a Personal Device",
   "@siloSync.personalDevice": {
     "description": "Approve another personal device for access to the saved list.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.printRecovery": "Save printable PDF",
+  "siloSync.printRecovery": "Save Printable PDF",
   "@siloSync.printRecovery": {
     "x-platforms": [
       "apple"
@@ -47724,7 +49594,7 @@
       "apple"
     ]
   },
-  "siloSync.profileApply": "Accept changes from this server",
+  "siloSync.profileApply": "Accept Changes from This Server",
   "@siloSync.profileApply": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileApply in profile matching, settings or permanent profile deletion review for participating accounts.",
     "x-platforms": [
@@ -47787,14 +49657,14 @@
       "apple"
     ]
   },
-  "siloSync.profileEarlier": "Move earlier",
+  "siloSync.profileEarlier": "Move Earlier",
   "@siloSync.profileEarlier": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileEarlier in profile matching, settings or permanent profile deletion review for participating accounts.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.profileLater": "Move later",
+  "siloSync.profileLater": "Move Later",
   "@siloSync.profileLater": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileLater in profile matching, settings or permanent profile deletion review for participating accounts.",
     "x-platforms": [
@@ -47878,7 +49748,7 @@
     ],
     "description": "Shown beside recovered profiles whose digits are unknown."
   },
-  "siloSync.profileRemove": "Permanently delete profile",
+  "siloSync.profileRemove": "Permanently Delete Profile",
   "@siloSync.profileRemove": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileRemove in profile matching, settings or permanent profile deletion review for participating accounts.",
     "x-platforms": [
@@ -47892,7 +49762,7 @@
       "apple"
     ]
   },
-  "siloSync.profileRestore": "Restore shared values",
+  "siloSync.profileRestore": "Restore Shared Values",
   "@siloSync.profileRestore": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileRestore in profile matching, settings or permanent profile deletion review for participating accounts.",
     "x-platforms": [
@@ -47931,7 +49801,8 @@
   "@siloSync.profileUse": {
     "description": "Silo Sync on Apple devices. Profile use in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.profileWaitingLibraries": "These child profiles have no library access yet. Choose libraries for each account.",
@@ -47948,6 +49819,30 @@
       "apple"
     ]
   },
+  "siloSync.profilesSeparate": "Separate",
+  "@siloSync.profilesSeparate": {
+    "description": "Account screen in Silo Sync settings on iPhone, iPad and Mac. Value of the Profiles row when this account keeps its own profiles.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "siloSync.profilesShared": "Shared",
+  "@siloSync.profilesShared": {
+    "description": "Account screen in Silo Sync settings on iPhone, iPad and Mac. Value of the Profiles row when this account uses synced profiles.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "siloSync.profilesUndecided": "Not chosen",
+  "@siloSync.profilesUndecided": {
+    "description": "Account screen in Silo Sync settings on iPhone, iPad and Mac. Value of the Profiles row before the person has chosen whether this account uses synced profiles.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "siloSync.providerRenewal": "Sign in through your provider, then try again on this device.",
   "@siloSync.providerRenewal": {
     "description": "Silo Sync on Apple. Prompt when a linked account needs fresh provider authentication.",
@@ -47959,7 +49854,8 @@
   "@siloSync.ready": {
     "description": "Silo Sync on Apple devices. Ready in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.receiveDevice": "Show QR Code on This Device",
@@ -47969,18 +49865,19 @@
       "apple"
     ]
   },
-  "siloSync.receivePrompt": "On your other phone, open Devices in Silo and choose Add a personal device. Scan this code with that phone.",
+  "siloSync.receivePrompt": "On your other device, open Silo Sync, then Devices, and choose Add a Device. Scan this code with that device.",
   "@siloSync.receivePrompt": {
     "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. receivePrompt.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.recoverInfo": "Enter your saved recovery code. If you created a password, enter that too.",
+  "siloSync.recoverInfo": "Enter your saved recovery kit. If you created a password, enter that too.",
   "@siloSync.recoverInfo": {
     "description": "Silo Sync on Apple devices. Recover info in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.recoveryActive": "Your new recovery kit is active.",
@@ -47990,21 +49887,21 @@
     ],
     "description": "Recovery activation success."
   },
-  "siloSync.recoveryCode": "Recovery code",
+  "siloSync.recoveryCode": "Recovery kit",
   "@siloSync.recoveryCode": {
     "description": "Silo Sync on Apple devices. Recovery code in account setup or settings.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.recoveryKit": "Recovery kit",
+  "siloSync.recoveryKit": "Recovery Kit",
   "@siloSync.recoveryKit": {
     "x-platforms": [
       "apple"
     ],
     "description": "Recovery kit section title and PDF label."
   },
-  "siloSync.recoveryOld": "The previous code is still active. Keep it until you confirm a replacement.",
+  "siloSync.recoveryOld": "The previous kit is still active. Keep it until you confirm a replacement.",
   "@siloSync.recoveryOld": {
     "x-platforms": [
       "apple"
@@ -48032,7 +49929,7 @@
     ],
     "description": "Interrupted recovery update."
   },
-  "siloSync.recoveryWarning": "Save this code somewhere private. If you choose a password, you’ll need both to recover Sync.",
+  "siloSync.recoveryWarning": "Save this kit somewhere private. If you choose a password, you’ll need both to recover Sync.",
   "@siloSync.recoveryWarning": {
     "description": "Silo Sync on Apple devices. Recovery warning in account setup or settings.",
     "x-platforms": [
@@ -48057,7 +49954,8 @@
   "@siloSync.removalPending": {
     "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. removalPending.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.removeAccount": "Remove from Sync",
@@ -48074,7 +49972,7 @@
       "apple"
     ]
   },
-  "siloSync.removeDevicePrompt": "This device will lose access to Sync. Server access may continue until each server confirms removal. A shared passkey or recovery code may still let this device sign in again.",
+  "siloSync.removeDevicePrompt": "This device will lose access to Sync. Server access may continue until each server confirms removal. A shared passkey or recovery kit may still let this device sign in again.",
   "@siloSync.removeDevicePrompt": {
     "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. removeDevicePrompt.",
     "x-platforms": [
@@ -48112,14 +50010,16 @@
   "siloSync.replacePersonKeyPrompt": "Another list already has a key for this account. Open that list to keep using it, or replace its key. The old key will stop working for new devices. Devices already signed in keep their own keys.",
   "@siloSync.replacePersonKeyPrompt": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Explains the effect on existing devices and the alternative before replacing an unfamiliar key on the selected account."
   },
   "siloSync.replacePersonKeyTitle": "Replace this account’s Sync key?",
   "@siloSync.replacePersonKeyTitle": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Confirmation title when a server already holds a different person key."
   },
@@ -48130,7 +50030,7 @@
     ],
     "description": "TV pairing consent for a duplicate paired login."
   },
-  "siloSync.replaceWarning": "Your previous recovery code will stop working immediately. Save the new code before closing this screen.",
+  "siloSync.replaceWarning": "Your previous recovery kit will stop working immediately. Save the new kit before closing this screen.",
   "@siloSync.replaceWarning": {
     "description": "Warns before changing recovery access in the Apple Sync settings screen.",
     "x-platforms": [
@@ -48151,10 +50051,11 @@
       "apple"
     ]
   },
-  "siloSync.restoreAccounts": "Sign in to your servers",
+  "siloSync.restoreAccounts": "Sign In to Your Servers",
   "@siloSync.restoreAccounts": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Guided sign-in progress and retry."
   },
@@ -48186,21 +50087,37 @@
     ],
     "description": "Stale record action."
   },
-  "siloSync.reviewPage": "Show your saved servers and profiles in the browser that displayed this code? You’ll review changes here.",
+  "siloSync.reviewDeviceTitle": "Add This Device to Silo Sync?",
+  "@siloSync.reviewDeviceTitle": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Title of the confirmation shown right after scanning the code displayed by another personal device. The device name follows on its own line.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "siloSync.reviewPage": "Your saved servers and profiles will appear in the browser that displayed this code. You approve each change here.",
   "@siloSync.reviewPage": {
     "description": "Ask before sending the redacted Sync list to a connected browser.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.revokeRecovery": "Revoke recovery code",
+  "siloSync.reviewPageTitle": "Show Your Sync List in This Browser?",
+  "@siloSync.reviewPageTitle": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Title of the confirmation shown right after scanning the code displayed by the Sync page in a browser.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "siloSync.revokeRecovery": "Revoke Recovery Kit",
   "@siloSync.revokeRecovery": {
     "x-platforms": [
       "apple"
     ],
     "description": "Revoke the active recovery kit."
   },
-  "siloSync.revokeWarning": "This code and every copy of it will stop working. Keep another way to open your list.",
+  "siloSync.revokeWarning": "This kit and every copy of it will stop working. Keep another way to open your list.",
   "@siloSync.revokeWarning": {
     "x-platforms": [
       "apple"
@@ -48214,17 +50131,18 @@
       "apple"
     ]
   },
-  "siloSync.savedCode": "I saved this recovery code",
+  "siloSync.savedCode": "I Saved This Recovery Kit",
   "@siloSync.savedCode": {
     "description": "Confirmation before the app registers a persistent recovery key.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.savingLater": "Choose a recovery code now or return here later.",
+  "siloSync.savingLater": "Save a recovery kit now or return here later.",
   "@siloSync.savingLater": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Recovery setup prompt."
   },
@@ -48235,12 +50153,28 @@
       "apple"
     ]
   },
-  "siloSync.scanRecovery": "Scan recovery code",
+  "siloSync.scanOther": "Scan a Browser or App Code",
+  "@siloSync.scanOther": {
+    "description": "Add a Device menu in Silo Sync settings on iPhone, iPad and Mac. Scans the code shown by the Sync page in a browser or by a third-party app.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "siloSync.scanRecovery": "Scan Recovery Kit",
   "@siloSync.scanRecovery": {
     "x-platforms": [
       "apple"
     ],
     "description": "Camera action to import a recovery kit."
+  },
+  "siloSync.security": "Security",
+  "@siloSync.security": {
+    "description": "Silo Sync settings on iPhone, iPad and Mac. Row and screen title for the passkey and recovery kit that can open the encrypted list.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
   },
   "siloSync.serverAddress": "Server address",
   "@siloSync.serverAddress": {
@@ -48273,7 +50207,8 @@
   "siloSync.setupDetails": "Only the accounts you choose will be added. Each server may ask you to verify your main profile. You can add more accounts later.",
   "@siloSync.setupDetails": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Setup review instructions."
   },
@@ -48287,14 +50222,16 @@
   "siloSync.setupIncluded": "Accounts to save",
   "@siloSync.setupIncluded": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Count label on the setup review."
   },
-  "siloSync.setupLater": "Not now",
+  "siloSync.setupLater": "Not Now",
   "@siloSync.setupLater": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Postpones optional setup or recovery."
   },
@@ -48308,18 +50245,19 @@
   "siloSync.setupOffer": "Use your servers on other devices?",
   "@siloSync.setupOffer": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Optional prompt after first playback."
   },
-  "siloSync.setupReview": "Choose accounts to sync",
+  "siloSync.setupReview": "Choose Accounts to Sync",
   "@siloSync.setupReview": {
     "x-platforms": [
       "apple"
     ],
     "description": "Setup selection title."
   },
-  "siloSync.setupSaveEmpty": "Save an empty list",
+  "siloSync.setupSaveEmpty": "Save an Empty List",
   "@siloSync.setupSaveEmpty": {
     "x-platforms": [
       "apple"
@@ -48333,14 +50271,14 @@
       "apple"
     ]
   },
-  "siloSync.shareRecovery": "Save to a password manager",
+  "siloSync.shareRecovery": "Save to a Password Manager",
   "@siloSync.shareRecovery": {
     "x-platforms": [
       "apple"
     ],
     "description": "Presents the system share sheet for the recovery key."
   },
-  "siloSync.sharedTablet": "Set up a shared iPad",
+  "siloSync.sharedTablet": "Set Up a Shared iPad",
   "@siloSync.sharedTablet": {
     "x-platforms": [
       "apple"
@@ -48358,20 +50296,24 @@
   "@siloSync.showQR": {
     "description": "Silo Sync on Apple devices. Show q r in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "siloSync.signIn": "Sign in to Sync",
   "@siloSync.signIn": {
     "description": "Silo Sync on Apple devices. Sign in in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.signOutPending": "Sign-out pending",
   "@siloSync.signOutPending": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Account-specific server cleanup status."
   },
@@ -48385,7 +50327,8 @@
   "siloSync.skipWarning": "If you lose every device and other way to open Sync, you can’t recover this list. You can still sign in to each server separately.",
   "@siloSync.skipWarning": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Warn before skipping recovery setup."
   },
@@ -48460,6 +50403,13 @@
       "apple"
     ]
   },
+  "siloSync.turnOffTitle": "Turn Off Sync",
+  "@siloSync.turnOffTitle": {
+    "description": "Silo Sync settings on iPhone, iPad and Mac. Row and screen title for the choices to stop syncing on this device or everywhere.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.turnOffWarning": "Keep local servers and accounts on this device. Changes will stop syncing here. Your other devices can still use Sync.",
   "@siloSync.turnOffWarning": {
     "description": "Explains turning Sync off just on this installation.",
@@ -48498,7 +50448,8 @@
   "siloSync.tvInviteRetry": "This invitation has ended. Ask for another invitation.",
   "@siloSync.tvInviteRetry": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Shown when the TV can no longer use an offer."
   },
@@ -48537,7 +50488,7 @@
       "apple"
     ]
   },
-  "siloSync.useAnotherDevice": "Use another device",
+  "siloSync.useAnotherDevice": "Use Another Device",
   "@siloSync.useAnotherDevice": {
     "description": "Show a personal setup code for an existing trusted device.",
     "x-platforms": [
@@ -49170,9 +51121,9 @@
       "android"
     ]
   },
-  "sync.confirmRevokeRecovery": "This code will no longer restore your list. Keep another device or a passkey available before revoking it.",
+  "sync.confirmRevokeRecovery": "This kit and every copy of it will stop working. Keep another way to open your list.",
   "@sync.confirmRevokeRecovery": {
-    "description": "Silo Sync on Android. Confirmation before withdrawing a recovery code.",
+    "description": "Silo Sync on Android. Confirmation before withdrawing a recovery kit.",
     "x-platforms": [
       "android"
     ]
@@ -49205,7 +51156,7 @@
       "android"
     ]
   },
-  "sync.customPageHelp": "Android may open custom links in your browser. Share the link with Silo, or scan or paste it in Silo Sync. If passkeys aren’t available for this site, use a recovery code or another device. Use the same pairing relay on both devices.",
+  "sync.customPageHelp": "Android may open custom links in your browser. Share the link with Silo, or scan or paste it in Silo Sync. If passkeys aren’t available for this site, use a recovery kit or another device. Use the same pairing relay on both devices.",
   "@sync.customPageHelp": {
     "x-platforms": [
       "android"
@@ -49240,7 +51191,7 @@
     ],
     "description": "The DELETE response was lost."
   },
-  "sync.deleteWarning": "This permanently deletes your encrypted list from Sync. No recovery code will restore it. Your accounts on the servers will still exist.",
+  "sync.deleteWarning": "This permanently deletes your encrypted list from Sync. No recovery kit will restore it. Your accounts on the servers will still exist.",
   "@sync.deleteWarning": {
     "x-platforms": [
       "android"
@@ -49380,12 +51331,12 @@
       "android"
     ]
   },
-  "sync.newRecoveryCode": "Create recovery code",
+  "sync.newRecoveryCode": "Create recovery kit",
   "@sync.newRecoveryCode": {
     "x-platforms": [
       "android"
     ],
-    "description": "Silo Sync on Android phones, tablets and TV. New recovery code in account setup or settings."
+    "description": "Silo Sync on Android phones, tablets and TV. New recovery kit in account setup or settings."
   },
   "sync.offer": "Add this account to the TV?",
   "@sync.offer": {
@@ -49401,7 +51352,7 @@
     ],
     "description": "One time invitation when leaving video playback."
   },
-  "sync.offlineWarning": "Without a recovery code or another device, you could lose access to your saved list.",
+  "sync.offlineWarning": "Without a recovery kit or another device, you could lose access to your saved list.",
   "@sync.offlineWarning": {
     "x-platforms": [
       "android"
@@ -49597,7 +51548,7 @@
       "android"
     ]
   },
-  "sync.passkeyUnavailable": "This passkey can’t open your list. Try another device or a recovery code.",
+  "sync.passkeyUnavailable": "This passkey can’t open your list. Try another device or a recovery kit.",
   "@sync.passkeyUnavailable": {
     "description": "Android Silo Sync. Recovery options if passkey access fails.",
     "x-platforms": [
@@ -49887,21 +51838,21 @@
     ],
     "description": "Confirmed a previously interrupted recovery update."
   },
-  "sync.recoveryCode": "Recovery code",
+  "sync.recoveryCode": "Recovery kit",
   "@sync.recoveryCode": {
     "x-platforms": [
       "android"
     ],
-    "description": "Silo Sync on Android phones, tablets and TV. Recovery code in account setup or settings."
+    "description": "Silo Sync on Android phones, tablets and TV. Recovery kit in account setup or settings."
   },
-  "sync.recoveryExportFailed": "Couldn’t save the code. Choose another way to save it.",
+  "sync.recoveryExportFailed": "Couldn’t save the kit. Choose another way to save it.",
   "@sync.recoveryExportFailed": {
     "x-platforms": [
       "android"
     ],
     "description": "A document write failed or a credential provider was unavailable."
   },
-  "sync.recoveryExported": "Recovery code saved",
+  "sync.recoveryExported": "Recovery kit saved",
   "@sync.recoveryExported": {
     "x-platforms": [
       "android"
@@ -49950,12 +51901,12 @@
       "android"
     ]
   },
-  "sync.replaceRecovery": "Replace recovery code",
+  "sync.replaceRecovery": "Replace recovery kit",
   "@sync.replaceRecovery": {
     "x-platforms": [
       "android"
     ],
-    "description": "Silo Sync on Android phones, tablets and TV. Action to rotate the recovery code."
+    "description": "Silo Sync on Android phones, tablets and TV. Action to rotate the recovery kit."
   },
   "sync.retry": "Sync could not finish. Check the connection and code, then try again.",
   "@sync.retry": {
@@ -49985,19 +51936,19 @@
     ],
     "description": "Confirmation was based on an older record or recovery kit."
   },
-  "sync.revokeRecovery": "Revoke recovery code",
+  "sync.revokeRecovery": "Revoke recovery kit",
   "@sync.revokeRecovery": {
-    "description": "Silo Sync on Android. Action to remove the current recovery code.",
+    "description": "Silo Sync on Android. Action to remove the current recovery kit.",
     "x-platforms": [
       "android"
     ]
   },
-  "sync.saveCode": "Save this recovery code in a password manager. Anyone with the code can open your server list unless you set a recovery password. If you set one, you’ll need both. Keep the password separate.",
+  "sync.saveCode": "Save this recovery kit in a password manager. Anyone with the kit can open your server list unless you set a recovery password. If you set one, you’ll need both. Keep the password separate.",
   "@sync.saveCode": {
     "x-platforms": [
       "android"
     ],
-    "description": "Silo Sync on Android phones, tablets and TV. Save code in account setup or settings."
+    "description": "Silo Sync on Android phones, tablets and TV. Save recovery kit in account setup or settings."
   },
   "sync.saveRecoveryManager": "Save to password manager",
   "@sync.saveRecoveryManager": {
@@ -50013,12 +51964,12 @@
     ],
     "description": "Save a recovery kit with a QR code into a document chosen by the user."
   },
-  "sync.saved": "I saved my recovery code",
+  "sync.saved": "I saved my recovery kit",
   "@sync.saved": {
     "x-platforms": [
       "android"
     ],
-    "description": "Silo Sync on Android phones, tablets and TV. Required confirmation after storing a recovery code."
+    "description": "Silo Sync on Android phones, tablets and TV. Required confirmation after storing a recovery kit."
   },
   "sync.savedLogins": "Saved accounts available to add",
   "@sync.savedLogins": {
@@ -50034,12 +51985,23 @@
     ],
     "description": "Silo Sync on Android phones, tablets and TV. Scan action in the pairing screen."
   },
-  "sync.scanDevice": "On your other phone, open Devices in Silo and choose Add a personal device. Scan this code with that phone.",
+  "sync.scanDevice": "On your other device, open Silo Sync. Choose {devices}, then {add_device}, then {personal_device}. Scan this code.",
   "@sync.scanDevice": {
-    "description": "Android Silo Sync. Instructions beside the receiving device code.",
+    "description": "Android Silo Sync. Instructions next to the pairing code on a new personal device. {devices} is the Devices screen. {add_device} is the Add a Device menu. {personal_device} is the Add a personal device action in that menu. The app supplies all three translated labels.",
     "x-platforms": [
       "android"
-    ]
+    ],
+    "placeholders": {
+      "devices": {
+        "type": "String"
+      },
+      "add_device": {
+        "type": "String"
+      },
+      "personal_device": {
+        "type": "String"
+      }
+    }
   },
   "sync.screenLock": "Set up a screen lock to protect your server list.",
   "@sync.screenLock": {
@@ -50146,12 +52108,23 @@
     ],
     "description": "Confirm a new session for a previously paired account."
   },
-  "sync.tabletScan": "On your phone, choose Set Up a TV and scan this code. Only accounts you approve will sign in here. Your personal Sync list stays on your phone.",
+  "sync.tabletScan": "On your phone, open Silo Sync. Choose {devices}, then {add_device}, then {set_up_tv}. Scan this code. Only accounts you approve will sign in here. Your personal Sync list stays on your phone.",
   "@sync.tabletScan": {
     "x-platforms": [
       "android"
     ],
-    "description": "Instructions for shared tablet pairing."
+    "description": "Android Silo Sync. Instructions next to the pairing code on a shared tablet. {devices} is the Devices screen. {add_device} is the Add a Device menu. {set_up_tv} is the Set up a TV action in that menu. The app supplies all three translated labels.",
+    "placeholders": {
+      "devices": {
+        "type": "String"
+      },
+      "add_device": {
+        "type": "String"
+      },
+      "set_up_tv": {
+        "type": "String"
+      }
+    }
   },
   "sync.tabletUnavailable": "Pairing could not start. Check your connection and pairing service, then try again.",
   "@sync.tabletUnavailable": {
@@ -50163,7 +52136,8 @@
   "sync.title": "Silo Sync",
   "@sync.title": {
     "x-platforms": [
-      "android"
+      "android",
+      "roku"
     ],
     "description": "Silo Sync on Android phones, tablets and TV. Title in account setup or settings."
   },
@@ -50305,7 +52279,8 @@
   "@sync.tvCodeUnavailable": {
     "description": "TV setup when the relay cannot provide a code.",
     "x-platforms": [
-      "android"
+      "android",
+      "roku"
     ]
   },
   "sync.tvDecline": "Decline permanently",
@@ -50408,7 +52383,7 @@
     ],
     "description": "Silo Sync on Android phones, tablets and TV. Use profiles in account setup or settings."
   },
-  "sync.useRecovery": "Use a recovery code",
+  "sync.useRecovery": "Use a recovery kit",
   "@sync.useRecovery": {
     "x-platforms": [
       "android"
