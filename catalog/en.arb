@@ -165607,20 +165607,6 @@
       "web"
     ]
   },
-  "web.profiles.excludedTags.loadFailed": "Couldn't load the custom tags.",
-  "@web.profiles.excludedTags.loadFailed": {
-    "description": "Web profile editor dialog: note shown in place of Hide titles with tags when the list of custom tags failed to load.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.profiles.excludedTags.noTags": "No titles have custom tags yet. Tags are added in a title's Edit Metadata, under Tags & Genres.",
-  "@web.profiles.excludedTags.noTags": {
-    "description": "Web profile editor dialog: note shown in place of Hide titles with tags when no title has a custom tag.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.profiles.excludedTags.required": "Choose at least one tag.",
   "@web.profiles.excludedTags.required": {
     "description": "Web profile editor dialog: error when Hide titles with tags is on and no tag is picked.",
@@ -165628,31 +165614,9 @@
       "web"
     ]
   },
-  "web.profiles.excludedTags.search": "Search tags",
-  "@web.profiles.excludedTags.search": {
-    "description": "Web profile editor dialog, Hide titles with tags: placeholder and accessible name of the box that searches the custom tags.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.profiles.excludedTags.title": "Hide titles with tags",
   "@web.profiles.excludedTags.title": {
     "description": "Web profile editor dialog, Access section: label of the switch that hides every title carrying one of the chosen custom tags from the profile. Also names the list of tags.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.profiles.excludedTags.titleCount": "{count, plural, one {{number} title} other {{number} titles}}",
-  "@web.profiles.excludedTags.titleCount": {
-    "description": "Web profile editor dialog, Hide titles with tags: how many titles carry a listed tag. count is the number of titles, choosing the plural; number is the same count formatted for display.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "number": {
-        "type": "String"
-      }
-    },
     "x-platforms": [
       "web"
     ]
