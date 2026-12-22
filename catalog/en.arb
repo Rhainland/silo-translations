@@ -163513,9 +163513,9 @@
       "web"
     ]
   },
-  "web.home.addRow.libraryChoice.unavailable": "This row won’t show for now, because none of its libraries are available.",
+  "web.home.addRow.libraryChoice.unavailable": "This row won’t show for now, because none of its libraries have titles for it.",
   "@web.home.addRow.libraryChoice.unavailable": {
-    "description": "Web: Add/Edit row dialog on Home, Libraries choice, note when the row's libraries were deleted or the profile can't open them.",
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, note when no library is left that can fill the row: its libraries were deleted, the profile can't open them, or they hold another kind of title (a movies row that uses only a TV library).",
     "x-platforms": [
       "web"
     ]
@@ -165697,15 +165697,18 @@
       }
     }
   },
-  "web.home.preferences.librariesSaved": "{libraries} left out of Home.",
+  "web.home.preferences.librariesSaved": "{count, plural, one {{libraries} left out of Home.} other {{libraries} left out of Home.}}",
   "@web.home.preferences.librariesSaved": {
-    "description": "Web: Settings > Home Screen: message after saving 'Libraries on Home'. {libraries}: the left-out libraries' names as a list ('Movies and Kids').",
+    "description": "Web: Settings > Home Screen: message after saving 'Libraries on Home'. {libraries}: the left-out libraries' names as a list ('Movies and Kids'). {count}: how many.",
     "x-platforms": [
       "web"
     ],
     "placeholders": {
       "libraries": {
         "type": "String"
+      },
+      "count": {
+        "type": "int"
       }
     }
   },
@@ -166314,21 +166317,24 @@
       "web"
     ]
   },
-  "web.home.rows.describe.notShowingLeftOut": "Not showing · {libraries} left out of Home",
+  "web.home.rows.describe.notShowingLeftOut": "{count, plural, one {Not showing · {libraries} left out of Home} other {Not showing · {libraries} left out of Home}}",
   "@web.home.rows.describe.notShowingLeftOut": {
-    "description": "Web: in the Home rows list, in place of a row's description: every library it uses is left out by the profile's 'Libraries on Home' setting. {libraries}: their names as a list ('Movies and Kids').",
+    "description": "Web: in the Home rows list, in place of a row's description: every library it uses is left out by the profile's 'Libraries on Home' setting. {libraries}: their names as a list ('Movies and Kids'). {count}: how many.",
     "x-platforms": [
       "web"
     ],
     "placeholders": {
       "libraries": {
         "type": "String"
+      },
+      "count": {
+        "type": "int"
       }
     }
   },
-  "web.home.rows.describe.notShowingUnavailable": "Not showing · None of its libraries are available",
+  "web.home.rows.describe.notShowingUnavailable": "Not showing · None of its libraries have titles for it",
   "@web.home.rows.describe.notShowingUnavailable": {
-    "description": "Web: in the Home rows list, in place of a row's description: its libraries were deleted or the viewer can't open them.",
+    "description": "Web: in the Home rows list, in place of a row's description: no library is left that can fill the row. Its libraries were deleted, the viewer can't open them, or they hold another kind of title (a movies row that uses only a TV library).",
     "x-platforms": [
       "web"
     ]
@@ -166438,7 +166444,7 @@
   },
   "web.home.rows.describe.recentlyAdded": "Newest additions",
   "@web.home.rows.describe.recentlyAdded": {
-    "description": "Web: description of a Recently added Home row in the list, when the libraries it uses are named right after it ('Newest additions · Only Movies').",
+    "description": "Web: description of a Recently added Home row in the list. The libraries it uses may follow ('Newest additions · Only Movies'), or it stands alone.",
     "x-platforms": [
       "web"
     ]
