@@ -163302,7 +163302,7 @@
       "web"
     ]
   },
-  "web.home.addRow.editDescription": "Changes apply to everyone on {page}. A profile that changed this row keeps its own changes.",
+  "web.home.addRow.editDescription": "Changes apply to everyone on {page}, except profiles that changed this row or turned off server updates.",
   "@web.home.addRow.editDescription": {
     "description": "Web: text under 'Edit row' when an admin edits a server row. {page}: the page the row is on, e.g. Home or Movies.",
     "x-platforms": [
@@ -165775,6 +165775,263 @@
       "web"
     ]
   },
+  "web.home.rowLock.becomes": "{before} becomes {after}",
+  "@web.home.rowLock.becomes": {
+    "description": "Web: Settings > Home Screen: read by screen readers for one line of the unlock dialog, after the setting's name. {before}: the profile's own value. {after}: the server's value.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.rowLock.confirm": "Unlock row",
+  "@web.home.rowLock.confirm": {
+    "description": "Web: Settings > Home Screen: button that confirms unlocking a row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.description": "The row goes back to the server’s settings and gets its updates again. It stays where you put it.",
+  "@web.home.rowLock.description": {
+    "description": "Web: Settings > Home Screen: text of the dialog that confirms unlocking a row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.descriptionOff": "The row goes back to the server’s settings from when you turned updates off. It stays where you put it.",
+  "@web.home.rowLock.descriptionOff": {
+    "description": "Web: Settings > Home Screen: text of the dialog that confirms unlocking a row while \"Get updates from the server\" is off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.custom": "Custom",
+  "@web.home.rowLock.diff.custom": {
+    "description": "Web: Settings > Home Screen: value in the unlock dialog: a setting with a value outside the usual choices.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.hero": "Hero banner",
+  "@web.home.rowLock.diff.hero": {
+    "description": "Web: Settings > Home Screen: label in the unlock dialog: whether the row is the large banner at the top of the page, followed by \"Yes\" and \"No\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.hidden": "Hidden",
+  "@web.home.rowLock.diff.hidden": {
+    "description": "Web: Settings > Home Screen: value in the unlock dialog: the profile hid the row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.libraries": "Libraries",
+  "@web.home.rowLock.diff.libraries": {
+    "description": "Web: Settings > Home Screen: label in the unlock dialog: the libraries the row takes titles from.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.name": "Name",
+  "@web.home.rowLock.diff.name": {
+    "description": "Web: Settings > Home Screen: label in the unlock dialog: the row's name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.no": "No",
+  "@web.home.rowLock.diff.no": {
+    "description": "Web: Settings > Home Screen: value in the unlock dialog: the row is not the hero banner.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.notSet": "Not set",
+  "@web.home.rowLock.diff.notSet": {
+    "description": "Web: Settings > Home Screen: value in the unlock dialog: an optional setting left empty.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.otherOptions": "Other options",
+  "@web.home.rowLock.diff.otherOptions": {
+    "description": "Web: Settings > Home Screen: label in the unlock dialog: settings of the row that have no line of their own.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.otherOptionsChange": "Go back to the server’s",
+  "@web.home.rowLock.diff.otherOptionsChange": {
+    "description": "Web: Settings > Home Screen: value in the unlock dialog: the row's other options become the server's.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.rules": "Rules",
+  "@web.home.rowLock.diff.rules": {
+    "description": "Web: Settings > Home Screen: label in the unlock dialog: the filter rules that choose the row's titles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.rulesChange": "Go back to the server’s rules",
+  "@web.home.rowLock.diff.rulesChange": {
+    "description": "Web: Settings > Home Screen: value in the unlock dialog: the rules differ in a way the other lines don't show.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.shown": "Shown",
+  "@web.home.rowLock.diff.shown": {
+    "description": "Web: Settings > Home Screen: value in the unlock dialog: the row shows on the page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.shows": "Shows",
+  "@web.home.rowLock.diff.shows": {
+    "description": "Web: Settings > Home Screen: label in the unlock dialog: what the row shows, followed by two descriptions such as \"Movies matching 2 rules\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.titles": "Titles",
+  "@web.home.rowLock.diff.titles": {
+    "description": "Web: Settings > Home Screen: label in the unlock dialog: how many titles the row shows, followed by two numbers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.visibility": "On this page",
+  "@web.home.rowLock.diff.visibility": {
+    "description": "Web: Settings > Home Screen: label in the unlock dialog: whether the row is shown, followed by \"Hidden\" and \"Shown\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.diff.yes": "Yes",
+  "@web.home.rowLock.diff.yes": {
+    "description": "Web: Settings > Home Screen: value in the unlock dialog: the row is the hero banner.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.editNote": "Saving a change locks this row. New titles still appear, but changes your server’s admin makes to it won’t.",
+  "@web.home.rowLock.editNote": {
+    "description": "Web: Settings > Home Screen: note in the Edit row dialog of a server row this profile has not changed yet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.editNoteLocked": "This row is locked, so server updates don’t reach it. New titles still appear.",
+  "@web.home.rowLock.editNoteLocked": {
+    "description": "Web: Settings > Home Screen: note in the Edit row dialog of a locked row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.lockedToast": "“{row}” is locked. Server updates won’t change it.",
+  "@web.home.rowLock.lockedToast": {
+    "description": "Web: Settings > Home Screen: message after the profile's first change to a server row. An \"Undo\" button follows. {row}: the row's name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "row": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.rowLock.menu": "Unlock and use server settings…",
+  "@web.home.rowLock.menu": {
+    "description": "Web: Settings > Home Screen: menu item of a locked row; opens a confirmation dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.menuHelp": "Drops your changes. The row stays where you put it.",
+  "@web.home.rowLock.menuHelp": {
+    "description": "Web: Settings > Home Screen: second line of the menu item \"Unlock and use server settings…\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.nothingChanges": "Your settings for this row are the same as the server’s now, so it won’t look different.",
+  "@web.home.rowLock.nothingChanges": {
+    "description": "Web: Settings > Home Screen: text of the unlock dialog when no setting of the row differs from the server's.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.serverToast": "“{row}” is unlocked and uses the server’s settings.",
+  "@web.home.rowLock.serverToast": {
+    "description": "Web: Settings > Home Screen: message after unlocking a row from its menu. {row}: the row's name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "row": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.rowLock.title": "Unlock “{row}”?",
+  "@web.home.rowLock.title": {
+    "description": "Web: Settings > Home Screen: title of the dialog that confirms unlocking a row. {row}: the row's name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "row": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.rowLock.undo": "Undo",
+  "@web.home.rowLock.undo": {
+    "description": "Web: Settings > Home Screen: button on the message that a row is locked; puts the change back.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.unknown": "The server’s settings for this row can’t be shown to this profile.",
+  "@web.home.rowLock.unknown": {
+    "description": "Web: Settings > Home Screen: text of the unlock dialog when the server does not say what the row's current settings are.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rowLock.unlockedToast": "“{row}” is unlocked and gets server updates again.",
+  "@web.home.rowLock.unlockedToast": {
+    "description": "Web: Settings > Home Screen: message after every change to a row was undone, so it follows the server again. {row}: the row's name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "row": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.rowLock.unlockedToastOff": "“{row}” is unlocked.",
+  "@web.home.rowLock.unlockedToastOff": {
+    "description": "Web: Settings > Home Screen: message after every change to a row was undone while \"Get updates from the server\" is off. {row}: the row's name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "row": {
+        "type": "String"
+      }
+    }
+  },
   "web.home.rows.addToOtherLibraries.added": "Added to {pages}.",
   "@web.home.rows.addToOtherLibraries.added": {
     "description": "Web admin: confirmation after a row was copied to other library pages. {pages}: the page names joined as a list in the interface language, such as “Movies and TV”.",
@@ -167598,6 +167855,20 @@
       "web"
     ]
   },
+  "web.home.rows.line.locked": "Locked",
+  "@web.home.rows.line.locked": {
+    "description": "Web: Settings > Home Screen: tag with a lock icon on a server row this profile changed, so changes made by the server's admin no longer reach it. Takes the place of the \"Server\" tag.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rows.line.lockedHint": "You changed this row, so server updates don’t reach it.",
+  "@web.home.rows.line.lockedHint": {
+    "description": "Web: Settings > Home Screen: tooltip of the \"Locked\" tag on a Home row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.line.server": "Server",
   "@web.home.rows.line.server": {
     "description": "Web: tag on a server-managed Home row in Settings > Home Screen and its Edit row dialog, paired with Yours on rows the current profile added itself.",
@@ -169352,6 +169623,192 @@
   "web.home.tasteSeed.title": "Pick what you love",
   "@web.home.tasteSeed.title": {
     "description": "Web: heading and browser tab title of the screen where a new profile picks favorite titles to shape its recommendations.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.changed": "Changed",
+  "@web.home.updates.changed": {
+    "description": "Web: Settings > Home Screen: label before the names of rows that change, in the dialog that turns server updates back on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.changedCount": "{count, plural, one {# changed row} other {# changed rows}}",
+  "@web.home.updates.changedCount": {
+    "description": "Web: Settings > Home Screen: how many changed rows arrived after turning server updates on; part of the list in onToastChanges. {count}: the number of rows.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.home.updates.checkFailed": "Couldn’t check what changed on the server, so updates stay off. Try again.",
+  "@web.home.updates.checkFailed": {
+    "description": "Web: Settings > Home Screen: error message when the list of waiting changes could not be loaded after the user turned \"Get updates from the server\" on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.dialogIntro": "These changes were made while updates were off:",
+  "@web.home.updates.dialogIntro": {
+    "description": "Web: Settings > Home Screen: text above the list of changes in the dialog that turns server updates back on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.dialogNote": "Locked rows and rows you added stay as they are.",
+  "@web.home.updates.dialogNote": {
+    "description": "Web: Settings > Home Screen: text under the list of changes in the dialog that turns server updates back on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.dialogNoteRemoved": "Your other locked rows and the rows you added stay as they are.",
+  "@web.home.updates.dialogNoteRemoved": {
+    "description": "Web: Settings > Home Screen: text under the list of changes in the dialog that turns server updates back on, when the list says a locked row is removed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.dialogTitle": "Get server updates again?",
+  "@web.home.updates.dialogTitle": {
+    "description": "Web: Settings > Home Screen: title of the dialog that lists what arrives when \"Get updates from the server\" is turned back on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.hiddenRow": "{row} (hidden)",
+  "@web.home.updates.hiddenRow": {
+    "description": "Web: Settings > Home Screen: a row in the list of changes that this profile has hidden, so its change is not visible. {row}: the row's name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "row": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.updates.keepOff": "Keep updates off",
+  "@web.home.updates.keepOff": {
+    "description": "Web: Settings > Home Screen: button that closes the dialog without turning server updates back on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.label": "Get updates from the server",
+  "@web.home.updates.label": {
+    "description": "Web: Settings > Home Screen: name of the switch at the top of the page. On: rows the server's admin adds, changes or removes reach this profile. Off: the profile's rows stay as they are.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.loadFailed": "This setting didn’t load.",
+  "@web.home.updates.loadFailed": {
+    "description": "Web: Settings > Home Screen: text under the \"Get updates from the server\" label when its state could not be read. A \"Try again\" button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.new": "New",
+  "@web.home.updates.new": {
+    "description": "Web: Settings > Home Screen: label before the names of rows that arrive, in the dialog that turns server updates back on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.newCount": "{count, plural, one {# new row} other {# new rows}}",
+  "@web.home.updates.newCount": {
+    "description": "Web: Settings > Home Screen: how many new rows arrived after turning server updates on; part of the list in onToastChanges. {count}: the number of rows.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.home.updates.offHelp": "Your rows on Home and every library page stay as they are. New titles still appear inside them.",
+  "@web.home.updates.offHelp": {
+    "description": "Web: Settings > Home Screen: text under the \"Get updates from the server\" switch while it is off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.offToast": "Server updates are off. Your rows stay as they are.",
+  "@web.home.updates.offToast": {
+    "description": "Web: Settings > Home Screen: message after turning off \"Get updates from the server\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.onHelp": "New rows and changes from your server’s admin show up on Home and every library page. Rows you’ve changed stay locked.",
+  "@web.home.updates.onHelp": {
+    "description": "Web: Settings > Home Screen: text under the \"Get updates from the server\" switch while it is on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.onToast": "Server updates are on.",
+  "@web.home.updates.onToast": {
+    "description": "Web: Settings > Home Screen: message after turning on \"Get updates from the server\" when nothing was waiting.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.onToastChanges": "Server updates are on. {changes}.",
+  "@web.home.updates.onToastChanges": {
+    "description": "Web: Settings > Home Screen: message after turning on \"Get updates from the server\". {changes}: what arrived, as a list of the newCount, changedCount and removedCount messages (\"1 new row and 2 changed rows\").",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "changes": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.updates.removed": "Removed",
+  "@web.home.updates.removed": {
+    "description": "Web: Settings > Home Screen: label before the names of rows that go away, in the dialog that turns server updates back on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.removedCount": "{count, plural, one {# removed row} other {# removed rows}}",
+  "@web.home.updates.removedCount": {
+    "description": "Web: Settings > Home Screen: how many removed rows arrived after turning server updates on; part of the list in onToastChanges. {count}: the number of rows.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.home.updates.saveFailed": "Couldn’t change server updates. Try again.",
+  "@web.home.updates.saveFailed": {
+    "description": "Web: Settings > Home Screen: error message when the \"Get updates from the server\" switch could not be saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.tooLarge": "Your server has too many rows to keep a copy of, so updates stay on.",
+  "@web.home.updates.tooLarge": {
+    "description": "Web: Settings > Home Screen: error message when server updates can't be turned off because the copy of the server's rows would be too large.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.turnOn": "Turn on updates",
+  "@web.home.updates.turnOn": {
+    "description": "Web: Settings > Home Screen: button that turns server updates back on.",
     "x-platforms": [
       "web"
     ]
