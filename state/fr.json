@@ -51970,6 +51970,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.backups.restore.run.clearedKeys": {
+    "source": "8c2ca56ac3db8b4d",
+    "value": "ccdf0a3190d97a84",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.backups.restore.run.dataLine": {
     "source": "c5267928fe2fcc07",
     "value": "35a563763748b80f",
@@ -52057,6 +52063,12 @@
   "web.admin.backups.restore.run.restartKeys": {
     "source": "5c2c83949dd4acfb",
     "value": "3dcccbb6758f87e4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.backups.restore.run.restoredKeys": {
+    "source": "dec9774bb170f446",
+    "value": "a79797d6077cbf51",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
