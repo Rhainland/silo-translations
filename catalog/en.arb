@@ -82504,6 +82504,18 @@
       "web"
     ]
   },
+  "web.admin.common.taskStatus.maxRuntimeReached": "Stopped after reaching the max runtime of {limit}",
+  "@web.admin.common.taskStatus.maxRuntimeReached": {
+    "description": "Web admin, a scheduled task run the server stopped because it ran as long as its trigger's Max runtime setting allows: tooltip of its status badge (Tasks page, task detail, marker tasks) and the Error column of the task's execution history. limit: that maximum, already formatted with short unit names, such as 2 hr or 1 min, 30 sec.",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.taskStatus.queued": "queued",
   "@web.admin.common.taskStatus.queued": {
     "description": "Status badge for an admin job or task that is queued, in the admin job history and task lists. Lowercase like the other status badges.",
