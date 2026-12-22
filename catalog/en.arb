@@ -141199,7 +141199,7 @@
       "web"
     ]
   },
-  "web.admin.users.detail.preferences.home.updatesOff": "{profile} turned off updates from the server. Home stays as it was then, so your later changes to the server's rows don't show here.",
+  "web.admin.users.detail.preferences.home.updatesOff": "{profile} turned off updates from the server. Home keeps the server's rows from then, so your later changes to them don't show here.",
   "@web.admin.users.detail.preferences.home.updatesOff": {
     "description": "Web: admin user detail, Preferences tab, Home sections card: note above the rows while the profile has \"Get updates from the server\" turned off. {profile}: the profile's name.",
     "placeholders": {
@@ -163326,7 +163326,7 @@
       "web"
     ]
   },
-  "web.home.addRow.editDescription": "Changes apply to everyone on {page}, except profiles that changed this row or turned off server updates.",
+  "web.home.addRow.editDescription": "Changes apply to everyone on {page}, except profiles that changed this row or kept the page as it was by turning off server updates.",
   "@web.home.addRow.editDescription": {
     "description": "Web: text under 'Edit row' when an admin edits a server row. {page}: the page the row is on, e.g. Home or Movies.",
     "x-platforms": [
@@ -165828,9 +165828,9 @@
       "web"
     ]
   },
-  "web.home.rowLock.descriptionOff": "The row goes back to the server’s settings from when you turned updates off. It stays where you put it.",
+  "web.home.rowLock.descriptionOff": "The row goes back to the server’s settings for this page. It stays where you put it.",
   "@web.home.rowLock.descriptionOff": {
-    "description": "Web: Settings > Home Screen: text of the dialog that confirms unlocking a row while \"Get updates from the server\" is off.",
+    "description": "Web: Settings > Home Screen: text of the dialog that confirms unlocking a row while \"Get updates from the server\" is off. The page usually keeps the server's rows from when updates were turned off, so this doesn't promise new updates.",
     "x-platforms": [
       "web"
     ]
@@ -165879,7 +165879,7 @@
   },
   "web.home.rowLock.diff.notSet": "Not set",
   "@web.home.rowLock.diff.notSet": {
-    "description": "Web: Settings > Home Screen: value in the unlock dialog: an optional setting left empty.",
+    "description": "Web: Settings > Home Screen: value in the unlock dialog: an optional setting left empty, or one that doesn't apply to the row, such as how often it changes.",
     "x-platforms": [
       "web"
     ]
@@ -165987,7 +165987,7 @@
       "web"
     ]
   },
-  "web.home.rowLock.nothingChanges": "Your settings for this row are the same as the server’s now, so it won’t look different.",
+  "web.home.rowLock.nothingChanges": "Unlocking won’t change how this row looks.",
   "@web.home.rowLock.nothingChanges": {
     "description": "Web: Settings > Home Screen: text of the unlock dialog when no setting of the row differs from the server's.",
     "x-platforms": [
@@ -166025,9 +166025,9 @@
       "web"
     ]
   },
-  "web.home.rowLock.unknown": "The server’s settings for this row can’t be shown to this profile.",
+  "web.home.rowLock.unknown": "This profile can’t open what the server’s version of this row shows, so the row may disappear from the page.",
   "@web.home.rowLock.unknown": {
-    "description": "Web: Settings > Home Screen: text of the unlock dialog when the server does not say what the row's current settings are.",
+    "description": "Web: Settings > Home Screen: text of the dialog that confirms unlocking a row, in place of rowLock.description, when the server's current version of the row only draws on libraries the profile has no access to.",
     "x-platforms": [
       "web"
     ]
@@ -168233,7 +168233,7 @@
       }
     }
   },
-  "web.home.rows.profilePage.resetDescriptionOff": "Your {page_kind, select, home {Home} other {{page} page}} goes back to the server’s rows from when you turned updates off.",
+  "web.home.rows.profilePage.resetDescriptionOff": "{page_kind, select, home {Your Home goes back to the server’s rows from when you turned updates off.} other {Your {page} page goes back to the server’s rows for that page, without your changes.}}",
   "@web.home.rows.profilePage.resetDescriptionOff": {
     "description": "Web: Settings > Home Screen: text of the dialog that drops everything this profile changed on one page, while \"Get updates from the server\" is off. {page_kind}: home (Home), or other (a library page). {page}: the library's name.",
     "x-platforms": [
@@ -169751,14 +169751,14 @@
       "web"
     ]
   },
-  "web.home.updates.dialogNote": "Locked rows and rows you added stay as they are.",
+  "web.home.updates.dialogNote": "Your changes to locked rows and the rows you added are kept.",
   "@web.home.updates.dialogNote": {
     "description": "Web: Settings > Home Screen: text under the list of changes in the dialog that turns server updates back on.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.home.updates.dialogNoteRemoved": "Your other locked rows and the rows you added stay as they are.",
+  "web.home.updates.dialogNoteRemoved": "A locked row the server removed goes away with your changes. Your changes to other locked rows and the rows you added are kept.",
   "@web.home.updates.dialogNoteRemoved": {
     "description": "Web: Settings > Home Screen: text under the list of changes in the dialog that turns server updates back on, when the list says a locked row is removed.",
     "x-platforms": [
@@ -169854,7 +169854,7 @@
   },
   "web.home.updates.onToastChanges": "Server updates are on. {changes}.",
   "@web.home.updates.onToastChanges": {
-    "description": "Web: Settings > Home Screen: message after turning on \"Get updates from the server\". {changes}: what arrived, as a list of the newCount, changedCount and removedCount messages (\"1 new row and 2 changed rows\").",
+    "description": "Web: Settings > Home Screen: message after turning on \"Get updates from the server\". {changes}: what arrived, a comma-separated list of the newCount, changedCount and removedCount messages, at the start of the sentence (\"1 new row, 2 changed rows, 1 removed row\").",
     "x-platforms": [
       "web"
     ],
@@ -169873,7 +169873,7 @@
   },
   "web.home.updates.removedCount": "{count, plural, one {# removed row} other {# removed rows}}",
   "@web.home.updates.removedCount": {
-    "description": "Web: Settings > Home Screen: how many removed rows arrived after turning server updates on; part of the list in onToastChanges. {count}: the number of rows.",
+    "description": "Web: Settings > Home Screen: how many rows went away after turning server updates on; part of the list in onToastChanges. {count}: the number of rows.",
     "x-platforms": [
       "web"
     ],
