@@ -8664,7 +8664,7 @@
   "web.admin.backups.restore.run.backsUpFirst": "Silo varmuuskopioi ensin tämän palvelimen.",
   "web.admin.backups.restore.run.canceled": "Palautus pysäytettiin ennen kuin se valmistui. Yllä olevat kohteet tallennettiin; saman palautuksen suorittaminen uudelleen on turvallista.",
   "web.admin.backups.restore.run.chooseAgain": "Valitse uudelleen",
-  "web.admin.backups.restore.run.clearedKeys": "Palvelun osoite muuttui, eikä varmuuskopiossa ole tunnistetietoja, joita tämä palvelin voisi käyttää sen kanssa. Palautus tyhjensi tai poisti käytöstä seuraavat: {keys}. Määritä palvelu uudelleen, jotta voit käyttää sitä.",
+  "web.admin.backups.restore.run.clearedKeys": "Palvelun osoite muuttui, eikä varmuuskopiossa ole tunnistetietoja, joita tämä palvelin voisi käyttää sen kanssa. Palautus tyhjensi tai poisti käytöstä: {keys}. Määritä palvelu uudelleen, jotta voit käyttää sitä.",
   "web.admin.backups.restore.run.dataLine": "{label}: <muted>{counts}</muted>",
   "web.admin.backups.restore.run.doneSoFar": "Tähän mennessä valmiina",
   "web.admin.backups.restore.run.downloadReport": "Lataa raportti",

@@ -8664,7 +8664,7 @@
   "web.admin.backups.restore.run.backsUpFirst": "Silo önce bu sunucuyu yedekler.",
   "web.admin.backups.restore.run.canceled": "Geri yükleme bitmeden durduruldu. Yukarıdaki öğeler kaydedildi; aynı geri yüklemeyi yeniden çalıştırmak güvenlidir.",
   "web.admin.backups.restore.run.chooseAgain": "Yeniden seç",
-  "web.admin.backups.restore.run.clearedKeys": "Bir hizmetin adresi değişti ve yedekte bu sunucunun o hizmet için kullanabileceği kimlik bilgileri yok. Geri yükleme şu ayarları temizledi veya kapattı: {keys}. Hizmeti kullanmak için yeniden kurun.",
+  "web.admin.backups.restore.run.clearedKeys": "Bir hizmetin adresi değişti ve yedekte bu sunucunun o hizmet için kullanabileceği kimlik bilgileri yok. Geri yükleme sırasında temizlenen veya kapatılan: {keys}. Hizmeti kullanmak için yeniden kurun.",
   "web.admin.backups.restore.run.dataLine": "{label}: <muted>{counts}</muted>",
   "web.admin.backups.restore.run.doneSoFar": "Şu ana kadar tamamlananlar",
   "web.admin.backups.restore.run.downloadReport": "Raporu indir",
