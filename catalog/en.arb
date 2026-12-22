@@ -169627,6 +169627,58 @@
       "web"
     ]
   },
+  "web.home.updates.changeHero": "now the hero banner",
+  "@web.home.updates.changeHero": {
+    "description": "Web: Settings > Home Screen, dialog that turns server updates back on, list of changed rows: the row becomes the large banner at the top of the page. Follows the row's name and a colon, alone or in a list with other changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.changeItemLimit": "{count, plural, one {# title} other {# titles}}",
+  "@web.home.updates.changeItemLimit": {
+    "description": "Web: Settings > Home Screen, dialog that turns server updates back on, list of changed rows: how many titles the row will show. Follows the row's name and a colon, alone or in a list with other changes. {count}: the new number of titles.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.home.updates.changeNotHero": "no longer the hero banner",
+  "@web.home.updates.changeNotHero": {
+    "description": "Web: Settings > Home Screen, dialog that turns server updates back on, list of changed rows: the row stops being the large banner at the top of the page. Follows the row's name and a colon, alone or in a list with other changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.changeOptions": "new options",
+  "@web.home.updates.changeOptions": {
+    "description": "Web: Settings > Home Screen, dialog that turns server updates back on, list of changed rows: the row's options, such as its rules, sorting or libraries, were changed. Follows the row's name and a colon, alone or in a list with other changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.changePosition": "moved",
+  "@web.home.updates.changePosition": {
+    "description": "Web: Settings > Home Screen, dialog that turns server updates back on, list of changed rows: the row, not the person, has a new place on the page. Follows the row's name and a colon, alone or in a list with other changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.updates.changeTitle": "renamed from “{name}”",
+  "@web.home.updates.changeTitle": {
+    "description": "Web: Settings > Home Screen, dialog that turns server updates back on, list of changed rows: the row was renamed. Follows the row's new name and a colon, alone or in a list with other changes. {name}: the row's old name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "web.home.updates.changed": "Changed",
   "@web.home.updates.changed": {
     "description": "Web: Settings > Home Screen: label before the names of rows that change, in the dialog that turns server updates back on.",
@@ -169789,6 +169841,21 @@
     "placeholders": {
       "count": {
         "type": "int"
+      }
+    }
+  },
+  "web.home.updates.rowChanges": "{row}: {changes}",
+  "@web.home.updates.rowChanges": {
+    "description": "Web: Settings > Home Screen, dialog that turns server updates back on, list of changed rows: a row and what changes about it, such as “Top Rated: 40 titles, moved”. {row}: the row's new name, or the hiddenRow text. {changes}: a list of the change* texts, already joined.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "row": {
+        "type": "String"
+      },
+      "changes": {
+        "type": "String"
       }
     }
   },
