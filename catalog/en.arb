@@ -163434,9 +163434,9 @@
       "web"
     ]
   },
-  "web.home.addRow.libraryChoice.homeNote": "{count, plural, one {{libraries} is already left out of Home in your Home Screen settings.} other {{libraries} are already left out of Home in your Home Screen settings.}}",
+  "web.home.addRow.libraryChoice.homeNote": "{amount, select, exactlyOne {{libraries} is already left out of Home in your Home Screen settings.} exactlyTwo {{libraries} are already left out of Home in your Home Screen settings.} other {{libraries} are already left out of Home in your Home Screen settings.}}",
   "@web.home.addRow.libraryChoice.homeNote": {
-    "description": "Web: Add/Edit row dialog on Home, Libraries choice, help naming the libraries the profile's 'Libraries on Home' setting leaves out. {libraries}: their names as a list ('Movies and Kids'). {count}: how many.",
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, help naming the libraries the profile's 'Libraries on Home' setting leaves out. {libraries}: their names as a list ('Movies and Kids'). {amount}: \"exactlyOne\" when there is exactly one library, \"exactlyTwo\" when exactly two, otherwise \"other\".",
     "x-platforms": [
       "web"
     ],
@@ -163444,8 +163444,8 @@
       "libraries": {
         "type": "String"
       },
-      "count": {
-        "type": "int"
+      "amount": {
+        "type": "String"
       }
     }
   },
@@ -163470,9 +163470,9 @@
       "web"
     ]
   },
-  "web.home.addRow.libraryChoice.notForNow": "{count, plural, one {This row won’t show for now, because {libraries} is left out of Home.} other {This row won’t show for now, because {libraries} are left out of Home.}}",
+  "web.home.addRow.libraryChoice.notForNow": "{amount, select, exactlyOne {This row won’t show for now, because {libraries} is left out of Home.} exactlyTwo {This row won’t show for now, because {libraries} are left out of Home.} other {This row won’t show for now, because {libraries} are left out of Home.}}",
   "@web.home.addRow.libraryChoice.notForNow": {
-    "description": "Web: Add/Edit row dialog on Home, Libraries choice, note when every library the row uses is left out by the profile's 'Libraries on Home' setting. {libraries}: their names as a list ('Movies and Kids'). {count}: how many.",
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, note when every library the row uses is left out by the profile's 'Libraries on Home' setting. {libraries}: their names as a list ('Movies and Kids'). {amount}: \"exactlyOne\" when there is exactly one library, \"exactlyTwo\" when exactly two, otherwise \"other\".",
     "x-platforms": [
       "web"
     ],
@@ -163480,8 +163480,8 @@
       "libraries": {
         "type": "String"
       },
-      "count": {
-        "type": "int"
+      "amount": {
+        "type": "String"
       }
     }
   },
@@ -165682,9 +165682,9 @@
       }
     }
   },
-  "web.home.preferences.librariesRowsGoneHelp": "{count, plural, one {{rows}. It has nothing else to show.} other {{rows}. They have nothing else to show.}}",
+  "web.home.preferences.librariesRowsGoneHelp": "{amount, select, exactlyOne {{rows}. It has nothing else to show.} exactlyTwo {{rows}. They have nothing else to show.} other {{rows}. They have nothing else to show.}}",
   "@web.home.preferences.librariesRowsGoneHelp": {
-    "description": "Web: Settings > Home Screen: text under 'N rows won’t show' in the 'Libraries on Home' dialog. {rows}: the rows' names as a list. {count}: how many rows.",
+    "description": "Web: Settings > Home Screen: text under 'N rows won’t show' in the 'Libraries on Home' dialog. {rows}: the rows' names as a list. {amount}: \"exactlyOne\" when there is exactly one row, \"exactlyTwo\" when exactly two, otherwise \"other\".",
     "x-platforms": [
       "web"
     ],
@@ -165692,14 +165692,14 @@
       "rows": {
         "type": "String"
       },
-      "count": {
-        "type": "int"
+      "amount": {
+        "type": "String"
       }
     }
   },
-  "web.home.preferences.librariesSaved": "{count, plural, one {{libraries} left out of Home.} other {{libraries} left out of Home.}}",
+  "web.home.preferences.librariesSaved": "{amount, select, exactlyOne {{libraries} left out of Home.} exactlyTwo {{libraries} left out of Home.} other {{libraries} left out of Home.}}",
   "@web.home.preferences.librariesSaved": {
-    "description": "Web: Settings > Home Screen: message after saving 'Libraries on Home'. {libraries}: the left-out libraries' names as a list ('Movies and Kids'). {count}: how many.",
+    "description": "Web: Settings > Home Screen: message after saving 'Libraries on Home'. {libraries}: the left-out libraries' names as a list ('Movies and Kids'). {amount}: \"exactlyOne\" when there is exactly one library, \"exactlyTwo\" when exactly two, otherwise \"other\".",
     "x-platforms": [
       "web"
     ],
@@ -165707,8 +165707,8 @@
       "libraries": {
         "type": "String"
       },
-      "count": {
-        "type": "int"
+      "amount": {
+        "type": "String"
       }
     }
   },
@@ -166317,9 +166317,9 @@
       "web"
     ]
   },
-  "web.home.rows.describe.notShowingLeftOut": "{count, plural, one {Not showing · {libraries} left out of Home} other {Not showing · {libraries} left out of Home}}",
+  "web.home.rows.describe.notShowingLeftOut": "{amount, select, exactlyOne {Not showing · {libraries} left out of Home} exactlyTwo {Not showing · {libraries} left out of Home} other {Not showing · {libraries} left out of Home}}",
   "@web.home.rows.describe.notShowingLeftOut": {
-    "description": "Web: in the Home rows list, in place of a row's description: every library it uses is left out by the profile's 'Libraries on Home' setting. {libraries}: their names as a list ('Movies and Kids'). {count}: how many.",
+    "description": "Web: in the Home rows list, in place of a row's description: every library it uses is left out by the profile's 'Libraries on Home' setting. {libraries}: their names as a list ('Movies and Kids'). {amount}: \"exactlyOne\" when there is exactly one library, \"exactlyTwo\" when exactly two, otherwise \"other\".",
     "x-platforms": [
       "web"
     ],
@@ -166327,8 +166327,8 @@
       "libraries": {
         "type": "String"
       },
-      "count": {
-        "type": "int"
+      "amount": {
+        "type": "String"
       }
     }
   },
