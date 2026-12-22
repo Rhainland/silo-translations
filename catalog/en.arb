@@ -168209,6 +168209,21 @@
       }
     }
   },
+  "web.home.rows.profilePage.resetDescriptionOff": "Your {page_kind, select, home {Home} other {{page} page}} goes back to the server’s rows from when you turned updates off.",
+  "@web.home.rows.profilePage.resetDescriptionOff": {
+    "description": "Web: Settings > Home Screen: text of the dialog that drops everything this profile changed on one page, while \"Get updates from the server\" is off. {page_kind}: home (Home), or other (a library page). {page}: the library's name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "page_kind": {
+        "type": "String"
+      },
+      "page": {
+        "type": "String"
+      }
+    }
+  },
   "web.home.rows.profilePage.resetTitle": "Reset your {page_kind, select, home {Home} other {{page} page}} to the server's rows?",
   "@web.home.rows.profilePage.resetTitle": {
     "description": "Web: Settings > Home Screen: title of the dialog that drops everything this profile changed on one page. {page_kind}: home (Home), or other (a library page). {page}: the library's name.",
