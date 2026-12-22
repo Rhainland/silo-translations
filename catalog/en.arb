@@ -165483,6 +165483,13 @@
       "web"
     ]
   },
+  "web.home.layout.transfer.skip.libraryChoice": "Its library choice needs a newer version of Silo on this server",
+  "@web.home.layout.transfer.skip.libraryChoice": {
+    "description": "Web: Settings > Home Screen, import home layout dialog: reason a section in the file is skipped, after the section's name in the list of skipped sections. The section says which libraries it uses in a way an older server can't read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.layout.transfer.skip.profile": "Follows a profile outside this account",
   "@web.home.layout.transfer.skip.profile": {
     "description": "Web: Settings > Home Screen, import home layout dialog: reason a section in the file is skipped, after the section's name in the list of skipped sections.",
