@@ -149075,6 +149075,25 @@
       "web"
     ]
   },
+  "web.catalog.sort.default": "Default",
+  "@web.catalog.sort.default": {
+    "description": "Web: sort menu choice on a collection's page that drops the viewer's saved sort, so the collection follows the default its creator set. Shown while the page doesn't know which sort that is; see web.catalog.sort.defaultNamed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.catalog.sort.defaultNamed": "Default ({sort})",
+  "@web.catalog.sort.defaultNamed": {
+    "description": "Web: sort menu choice on a collection's page that drops the viewer's saved sort, so the collection follows the default its creator set. {sort}: that default as the same menu names it, e.g. \"Release Date\" or \"Collection Order\".",
+    "placeholders": {
+      "sort": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.catalog.sort.descShort": "Desc",
   "@web.catalog.sort.descShort": {
     "description": "Web: short sort-direction menu choice in a compact filter bar: descending (highest or newest first).",
@@ -156480,6 +156499,13 @@
   "web.collections.toast.reorderItemsFailed": "Failed to reorder items",
   "@web.collections.toast.reorderItemsFailed": {
     "description": "Web collections: error toast when moving a title inside a collection failed and the server gave no message.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.toast.resetSortFailed": "Couldn't return to the default sort",
+  "@web.collections.toast.resetSortFailed": {
+    "description": "Web collections: error toast when choosing Default in a collection page's sort menu failed. The current sort stays.",
     "x-platforms": [
       "web"
     ]
