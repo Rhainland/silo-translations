@@ -119265,7 +119265,7 @@
   },
   "web.admin.settings.inviteCodes.group.changeDescription": "People who sign up with {code} from now on join this group. Existing accounts stay in their current group.",
   "@web.admin.settings.inviteCodes.group.changeDescription": {
-    "description": "Web admin, Users page, Invite codes tab: text of the dialog that changes a code's access group. {code}: the code.",
+    "description": "Web admin, Users page, Invite codes tab: text of the dialog that changes a code's access group. \"This group\" is the one selected in the list below it. {code}: the code.",
     "placeholders": {
       "code": {
         "type": "String"
@@ -119310,14 +119310,14 @@
   },
   "web.admin.settings.inviteCodes.group.hint": "People who sign up with this code join this group.",
   "@web.admin.settings.inviteCodes.group.hint": {
-    "description": "Web admin, Users page, Invite codes tab, create dialog: line under the access group list.",
+    "description": "Web admin, Users page, Invite codes tab, create dialog: line under the access group list. \"This group\" is the one selected in the list.",
     "x-platforms": [
       "web"
     ]
   },
   "web.admin.settings.inviteCodes.group.nameUnavailable": "Group name unavailable",
   "@web.admin.settings.inviteCodes.group.nameUnavailable": {
-    "description": "Web admin, Users page, Invite codes tab: shown in place of the access group of a code when the group's name could not be loaded.",
+    "description": "Web admin, Users page, Invite codes tab: shown in place of a code's access group, and as an option in the access group list, when the group's name is unknown: the list did not load, or the group is not in it.",
     "x-platforms": [
       "web"
     ]
