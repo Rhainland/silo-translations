@@ -94868,7 +94868,7 @@
       "web"
     ]
   },
-  "web.admin.history.endCause.adminCommandUnconfirmed": "Ended after an unanswered admin command",
+  "web.admin.history.endCause.adminCommandUnconfirmed": "Unanswered admin command",
   "@web.admin.history.endCause.adminCommandUnconfirmed": {
     "description": "Web admin, Playback History detail drawer and the small line under a row's Result: why playback ended when an administrator pressed Pause or Resume, the player never confirmed it, and the server ended the session.",
     "x-platforms": [
