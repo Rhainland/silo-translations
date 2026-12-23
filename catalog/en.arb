@@ -94875,7 +94875,7 @@
       "web"
     ]
   },
-  "web.admin.history.endCause.adminCommandUnconfirmedDetail": "The player didn't confirm Pause or Resume, so Silo ended the session.",
+  "web.admin.history.endCause.adminCommandUnconfirmedDetail": "The player didn’t confirm Pause or Resume, so Silo ended the session.",
   "@web.admin.history.endCause.adminCommandUnconfirmedDetail": {
     "description": "Web admin, Playback History detail drawer: explanation under web.admin.history.endCause.adminCommandUnconfirmed. Pause and Resume are the menu items web.admin.sessions.playback.action.pause and .resume.",
     "x-platforms": [
