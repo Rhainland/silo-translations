@@ -134688,12 +134688,12 @@
   },
   "web.admin.settings.storage.failure.targetAccessDenied": "The S3 storage refused access. Check the access key and secret key, and that they can list the bucket and read, write, and delete files in it.",
   "@web.admin.settings.storage.failure.targetAccessDenied": {
-    "description": "Web admin, Storage settings page: reason a storage migration failed; the new S3 storage rejected the credentials or they lack permission. Shown alone as the text of the failure panel.",
+    "description": "Web admin, Storage settings page: reason a storage migration failed; the new S3 storage rejected the credentials or they lack permission. Access key and secret key are fields on the same page; “they” means these keys. Shown alone as the text of the failure panel.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.settings.storage.failure.targetBucketNotFound": "Couldn’t find that bucket. Check the bucket name and the endpoint.",
+  "web.admin.settings.storage.failure.targetBucketNotFound": "Couldn’t find the S3 bucket. Check the bucket name and the endpoint.",
   "@web.admin.settings.storage.failure.targetBucketNotFound": {
     "description": "Web admin, Storage settings page: reason a storage migration failed; the S3 bucket chosen as the new location doesn't exist. Bucket and endpoint are S3 settings on the same page. Shown alone as the text of the failure panel.",
     "x-platforms": [
@@ -134709,7 +134709,7 @@
   },
   "web.admin.settings.storage.failure.targetNotWritable": "Silo can’t write to the new folder. Check that the user Silo runs as can write to it. In Docker, also check that the folder is mounted into the container.",
   "@web.admin.settings.storage.failure.targetNotWritable": {
-    "description": "Web admin, Storage settings page: reason a storage migration failed; the server has no permission to create or write to the new local folder. Shown alone as the text of the failure panel.",
+    "description": "Web admin, Storage settings page: reason a storage migration failed; the server has no permission to create or write to the new local folder. “User” is the operating system account the server process runs under, not a Silo user. Shown alone as the text of the failure panel.",
     "x-platforms": [
       "web"
     ]
@@ -134721,9 +134721,9 @@
       "web"
     ]
   },
-  "web.admin.settings.storage.failure.targetStorageFull": "The disk with the new folder is almost full. Free up space or choose another disk, then try again.",
+  "web.admin.settings.storage.failure.targetStorageFull": "There isn’t enough free space for the new folder. Free up space, raise any storage quota, or choose another disk, then try again.",
   "@web.admin.settings.storage.failure.targetStorageFull": {
-    "description": "Web admin, Storage settings page: reason a storage migration failed; the disk holding the new local folder has too little free space. Shown alone as the text of the failure panel.",
+    "description": "Web admin, Storage settings page: reason a storage migration failed; the disk holding the new local folder has too little free space, or the storage quota for it is used up. Shown alone as the text of the failure panel.",
     "x-platforms": [
       "web"
     ]
