@@ -9365,6 +9365,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "downloads.failure.tooManyConversions": {
+    "source": "08f093ee8d31d4c7",
+    "value": "24cb48334fb6cb5e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "downloads.failure.unauthorized": {
     "source": "4639022fdcea2647",
     "value": "d6d9230de4f62a5e",

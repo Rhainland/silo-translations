@@ -9353,6 +9353,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "downloads.failure.tooManyConversions": {
+    "source": "08f093ee8d31d4c7",
+    "value": "1b8ba9e789ac2773",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "downloads.failure.unauthorized": {
     "source": "4639022fdcea2647",
     "value": "ca0fa172e408cc2c",
