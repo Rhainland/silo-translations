@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "Kunne ikke opdatere huskelisten",
   "web.markers.dialog.clearLabel": "Ryd {kind}",
   "web.markers.dialog.description": "Angiv tider for intro, resumé, rulletekster og forhåndsvisning. Brug m:ss eller h:mm:ss; lad begge felter være tomme for at fjerne en markør. Fjernede markører forbliver væk under registrering og genscanninger, indtil du angiver dem igen.",
-  "web.markers.dialog.descriptionWithReset": "Angiv tider for intro, resumé, rulletekster og forhåndsvisning. Brug m:ss eller h:mm:ss; lad begge felter være tomme for at fjerne en markør. Fjernede markører forbliver væk under registrering og genscanninger, indtil du angiver dem igen eller vælger ”Brug automatiske markører”.",
   "web.markers.dialog.endBeforeStart": "{kind}: slut skal ligge efter start.",
   "web.markers.dialog.endLabel": "Slut for {kind}",
   "web.markers.dialog.endPlaceholder": "slut",

@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "Nepodarilo sa aktualizovať zoznam na pozretie",
   "web.markers.dialog.clearLabel": "Vymazať značku {kind}",
   "web.markers.dialog.description": "Nastavte časy úvodu, zhrnutia, záverečných titulkov a ukážky. Použite formát m:ss alebo h:mm:ss; ak chcete značku odstrániť, nechajte obe polia prázdne. Odstránené značky sa nevrátia ani pri rozpoznávaní a opätovnom prehľadávaní, kým ich znova nenastavíte.",
-  "web.markers.dialog.descriptionWithReset": "Nastavte časy úvodu, zhrnutia, záverečných titulkov a ukážky. Použite formát m:ss alebo h:mm:ss; ak chcete značku odstrániť, nechajte obe polia prázdne. Odstránené značky sa nevrátia ani pri rozpoznávaní a opätovnom prehľadávaní, kým ich znova nenastavíte alebo nevyberiete „Použiť automatické značky“.",
   "web.markers.dialog.endBeforeStart": "{kind}: koniec musí byť po začiatku.",
   "web.markers.dialog.endLabel": "Koniec značky {kind}",
   "web.markers.dialog.endPlaceholder": "koniec",

@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "עדכון רשימת הצפייה נכשל",
   "web.markers.dialog.clearLabel": "ניקוי הסמן {kind}",
   "web.markers.dialog.description": "אפשר להגדיר זמנים לפתיח, לתקציר, לכתוביות הסיום ולתצוגה המקדימה. יש להשתמש בתבנית m:ss או h:mm:ss; כדי להסיר סמן, יש להשאיר את שני השדות ריקים. סמנים שהוסרו לא יחזרו בזיהוי ובסריקות חוזרות עד שיוגדרו שוב.",
-  "web.markers.dialog.descriptionWithReset": "אפשר להגדיר זמנים לפתיח, לתקציר, לכתוביות הסיום ולתצוגה המקדימה. יש להשתמש בתבנית m:ss או h:mm:ss; כדי להסיר סמן, יש להשאיר את שני השדות ריקים. סמנים שהוסרו לא יחזרו בזיהוי ובסריקות חוזרות עד שיוגדרו שוב או עד שתיבחר האפשרות ”שימוש בסמנים אוטומטיים”.",
   "web.markers.dialog.endBeforeStart": "הסמן {kind}: הסיום חייב להיות אחרי ההתחלה.",
   "web.markers.dialog.endLabel": "סיום הסמן {kind}",
   "web.markers.dialog.endPlaceholder": "סיום",

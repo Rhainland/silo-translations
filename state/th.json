@@ -125860,12 +125860,6 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.markers.dialog.descriptionWithReset": {
-    "source": "c993e82ba0a0bb0f",
-    "value": "cf2d174f4fd91ab6",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
   "web.markers.dialog.endBeforeStart": {
     "source": "db556ca9c008bcd6",
     "value": "b0888364c7889f33",

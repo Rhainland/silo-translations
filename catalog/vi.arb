@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "Không thể cập nhật danh sách xem",
   "web.markers.dialog.clearLabel": "Xóa hết {kind}",
   "web.markers.dialog.description": "Đặt thời gian đoạn mở đầu, tóm tắt, danh đề và đoạn xem trước. Dùng m:ss hoặc h:mm:ss; để trống cả hai ô để xóa một điểm đánh dấu. Điểm đánh dấu đã xóa sẽ vẫn vắng mặt qua các lần phát hiện và quét lại cho đến khi bạn đặt lại.",
-  "web.markers.dialog.descriptionWithReset": "Đặt thời gian đoạn mở đầu, tóm tắt, danh đề và đoạn xem trước. Dùng m:ss hoặc h:mm:ss; để trống cả hai ô để xóa một điểm đánh dấu. Điểm đánh dấu đã xóa sẽ vẫn vắng mặt qua các lần phát hiện và quét lại cho đến khi bạn đặt lại hoặc dùng điểm đánh dấu tự động.",
   "web.markers.dialog.endBeforeStart": "{kind}: điểm kết thúc phải sau điểm bắt đầu.",
   "web.markers.dialog.endLabel": "Kết thúc {kind}",
   "web.markers.dialog.endPlaceholder": "kết thúc",

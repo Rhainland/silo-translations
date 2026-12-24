@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "Nie udało się zaktualizować listy do obejrzenia",
   "web.markers.dialog.clearLabel": "Wyczyść: {kind}",
   "web.markers.dialog.description": "Ustaw czasy czołówki, streszczenia, napisów końcowych i zapowiedzi. Użyj formatu m:ss lub h:mm:ss; zostaw oba pola puste, aby usunąć znacznik. Usunięte znaczniki nie wracają przy wykrywaniu ani ponownym skanowaniu, dopóki nie ustawisz ich ponownie.",
-  "web.markers.dialog.descriptionWithReset": "Ustaw czasy czołówki, streszczenia, napisów końcowych i zapowiedzi. Użyj formatu m:ss lub h:mm:ss; zostaw oba pola puste, aby usunąć znacznik. Usunięte znaczniki nie wracają przy wykrywaniu ani ponownym skanowaniu, dopóki nie ustawisz ich ponownie lub nie wybierzesz opcji „Użyj automatycznych znaczników”.",
   "web.markers.dialog.endBeforeStart": "{kind}: koniec musi być po początku.",
   "web.markers.dialog.endLabel": "{kind} – koniec",
   "web.markers.dialog.endPlaceholder": "koniec",

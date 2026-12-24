@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "Det gick inte att uppdatera bevakningslistan",
   "web.markers.dialog.clearLabel": "Rensa {kind}",
   "web.markers.dialog.description": "Ange tider för intro, sammanfattning, eftertexter och förhandstitt. Använd m:ss eller h:mm:ss; lämna båda fälten tomma för att ta bort en markör. Borttagna markörer förblir borta vid identifiering och omsökningar tills du anger dem igen.",
-  "web.markers.dialog.descriptionWithReset": "Ange tider för intro, sammanfattning, eftertexter och förhandstitt. Använd m:ss eller h:mm:ss; lämna båda fälten tomma för att ta bort en markör. Borttagna markörer förblir borta vid identifiering och omsökningar tills du anger dem igen eller väljer Använd automatiska markörer.",
   "web.markers.dialog.endBeforeStart": "{kind}: slutet måste komma efter början.",
   "web.markers.dialog.endLabel": "{kind}, slut",
   "web.markers.dialog.endPlaceholder": "slut",

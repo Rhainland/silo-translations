@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "Não foi possível atualizar a lista para assistir",
   "web.markers.dialog.clearLabel": "Limpar {kind}",
   "web.markers.dialog.description": "Defina os tempos de abertura, recapitulação, créditos e prévia. Use m:ss ou h:mm:ss; deixe os dois campos vazios para remover um marcador. Marcadores removidos continuam ausentes em detecções e novas verificações até você defini-los novamente.",
-  "web.markers.dialog.descriptionWithReset": "Defina os tempos de abertura, recapitulação, créditos e prévia. Use m:ss ou h:mm:ss; deixe os dois campos vazios para remover um marcador. Marcadores removidos continuam ausentes em detecções e novas verificações até você defini-los novamente ou usar marcadores automáticos.",
   "web.markers.dialog.endBeforeStart": "{kind}: o fim deve ser depois do início.",
   "web.markers.dialog.endLabel": "Fim de {kind}",
   "web.markers.dialog.endPlaceholder": "fim",

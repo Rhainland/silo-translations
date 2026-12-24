@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "Katselulistan päivittäminen epäonnistui",
   "web.markers.dialog.clearLabel": "Tyhjennä merkki {kind}",
   "web.markers.dialog.description": "Aseta alkutunnarin, kertauksen, lopputekstien ja ennakkokatsauksen ajat. Käytä muotoa m:ss tai h:mm:ss; jätä molemmat kentät tyhjiksi, niin merkki poistetaan. Poistetut merkit pysyvät poissa tunnistuksista ja uudelleenskannauksista huolimatta, kunnes asetat ne uudelleen.",
-  "web.markers.dialog.descriptionWithReset": "Aseta alkutunnarin, kertauksen, lopputekstien ja ennakkokatsauksen ajat. Käytä muotoa m:ss tai h:mm:ss; jätä molemmat kentät tyhjiksi, niin merkki poistetaan. Poistetut merkit pysyvät poissa tunnistuksista ja uudelleenskannauksista huolimatta, kunnes asetat ne uudelleen tai valitset ”Käytä automaattisia merkkejä”.",
   "web.markers.dialog.endBeforeStart": "{kind}: lopun on oltava alun jälkeen.",
   "web.markers.dialog.endLabel": "{kind}: loppu",
   "web.markers.dialog.endPlaceholder": "loppu",

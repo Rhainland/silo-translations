@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "İzleme listesi güncellenemedi",
   "web.markers.dialog.clearLabel": "Temizle: {kind}",
   "web.markers.dialog.description": "Giriş, özet, jenerik ve önizleme zamanlarını ayarlayın. m:ss veya h:mm:ss biçimini kullanın; bir işaretçiyi kaldırmak için iki alanı da boş bırakın. Kaldırılan işaretçiler, siz yeniden ayarlayana kadar algılama ve yeniden taramalarda da eklenmez.",
-  "web.markers.dialog.descriptionWithReset": "Giriş, özet, jenerik ve önizleme zamanlarını ayarlayın. m:ss veya h:mm:ss biçimini kullanın; bir işaretçiyi kaldırmak için iki alanı da boş bırakın. Kaldırılan işaretçiler, siz yeniden ayarlayana veya “Otomatik işaretçileri kullan” düğmesini seçene kadar algılama ve yeniden taramalarda da eklenmez.",
   "web.markers.dialog.endBeforeStart": "{kind}: bitiş, başlangıçtan sonra olmalıdır.",
   "web.markers.dialog.endLabel": "{kind} bitişi",
   "web.markers.dialog.endPlaceholder": "bitiş",

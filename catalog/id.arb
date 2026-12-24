@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "Gagal memperbarui daftar tonton",
   "web.markers.dialog.clearLabel": "Kosongkan {kind}",
   "web.markers.dialog.description": "Atur waktu intro, rekap, kredit, dan pratinjau. Gunakan m:ss atau h:mm:ss; kosongkan kedua kolom untuk menghapus penanda. Penanda yang dihapus tetap tidak ada selama deteksi dan pemindaian ulang sampai Anda mengaturnya lagi.",
-  "web.markers.dialog.descriptionWithReset": "Atur waktu intro, rekap, kredit, dan pratinjau. Gunakan m:ss atau h:mm:ss; kosongkan kedua kolom untuk menghapus penanda. Penanda yang dihapus tetap tidak ada selama deteksi dan pemindaian ulang sampai Anda mengaturnya lagi atau memilih “Gunakan penanda otomatis”.",
   "web.markers.dialog.endBeforeStart": "{kind}: akhir harus setelah awal.",
   "web.markers.dialog.endLabel": "Akhir {kind}",
   "web.markers.dialog.endPlaceholder": "akhir",

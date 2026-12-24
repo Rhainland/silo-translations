@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "Merkliste konnte nicht aktualisiert werden",
   "web.markers.dialog.clearLabel": "{kind} leeren",
   "web.markers.dialog.description": "Lege die Zeiten für Intro, Rückblick, Abspann und Vorschau fest. Verwende m:ss oder h:mm:ss; lass beide Felder leer, um einen Marker zu entfernen. Entfernte Marker bleiben auch bei Erkennung und erneuten Scans entfernt, bis du sie wieder festlegst.",
-  "web.markers.dialog.descriptionWithReset": "Lege die Zeiten für Intro, Rückblick, Abspann und Vorschau fest. Verwende m:ss oder h:mm:ss; lass beide Felder leer, um einen Marker zu entfernen. Entfernte Marker bleiben auch bei Erkennung und erneuten Scans entfernt, bis du sie wieder festlegst oder „Automatische Marker verwenden“ wählst.",
   "web.markers.dialog.endBeforeStart": "{kind}: Das Ende muss nach dem Beginn liegen.",
   "web.markers.dialog.endLabel": "Ende von {kind}",
   "web.markers.dialog.endPlaceholder": "Ende",

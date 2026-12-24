@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "Seznama za ogled ni bilo mogoče posodobiti",
   "web.markers.dialog.clearLabel": "Počisti oznako {kind}",
   "web.markers.dialog.description": "Nastavite čase za uvod, povzetek, odjavno špico in predogled. Uporabite m:ss ali h:mm:ss; za odstranitev oznake pustite obe polji prazni. Odstranjene oznake ostanejo odsotne tudi ob zaznavanju in ponovnih pregledih, dokler jih znova ne nastavite.",
-  "web.markers.dialog.descriptionWithReset": "Nastavite čase za uvod, povzetek, odjavno špico in predogled. Uporabite m:ss ali h:mm:ss; za odstranitev oznake pustite obe polji prazni. Odstranjene oznake ostanejo odsotne tudi ob zaznavanju in ponovnih pregledih, dokler jih znova ne nastavite ali ne izberete „Uporabi samodejne oznake“.",
   "web.markers.dialog.endBeforeStart": "{kind}: konec mora biti za začetkom.",
   "web.markers.dialog.endLabel": "Konec oznake {kind}",
   "web.markers.dialog.endPlaceholder": "konec",

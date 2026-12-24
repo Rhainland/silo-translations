@@ -20977,7 +20977,6 @@
   "web.library.watchlist.updateFailed": "Impossibile aggiornare la lista Da guardare",
   "web.markers.dialog.clearLabel": "Cancella {kind}",
   "web.markers.dialog.description": "Imposta i tempi di intro, riepilogo, titoli di coda e anteprima. Usa m:ss o h:mm:ss; lascia vuoti entrambi i campi per rimuovere un marcatore. I marcatori rimossi restano assenti anche dopo rilevamenti e nuove scansioni finché non li imposti di nuovo.",
-  "web.markers.dialog.descriptionWithReset": "Imposta i tempi di intro, riepilogo, titoli di coda e anteprima. Usa m:ss o h:mm:ss; lascia vuoti entrambi i campi per rimuovere un marcatore. I marcatori rimossi restano assenti anche dopo rilevamenti e nuove scansioni finché non li imposti di nuovo o non scegli “Usa i marcatori automatici”.",
   "web.markers.dialog.endBeforeStart": "{kind}: la fine deve essere successiva all’inizio.",
   "web.markers.dialog.endLabel": "Fine {kind}",
   "web.markers.dialog.endPlaceholder": "fine",
