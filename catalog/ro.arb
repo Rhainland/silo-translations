@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "Aceste titluri nu sunt încă în bibliotecă, deci nu pot fi redate. Au fost solicitate pentru dvs. Când unul sosește, se mută în fila În biblioteca dvs. și primiți o notificare.",
   "web.library.watchlist.updateFailed": "Nu s-a putut actualiza lista de vizionare",
   "web.markers.dialog.clearLabel": "Ștergeți marcajul {kind}",
-  "web.markers.dialog.description": "Setați timpii pentru intro, recapitulare, generic și previzualizare. Folosiți m:ss sau h:mm:ss; lăsați ambele câmpuri goale pentru a elimina un marcaj. Marcajele eliminate rămân absente după detectare și rescanări până când le setați din nou sau folosiți marcajele automate.",
+  "web.markers.dialog.description": "Setați timpii pentru intro, recapitulare, generic și previzualizare. Folosiți m:ss sau h:mm:ss; lăsați ambele câmpuri goale pentru a elimina un marcaj. Marcajele eliminate rămân absente după detectare și rescanări până când le setați din nou.",
   "web.markers.dialog.endBeforeStart": "{kind}: sfârșitul trebuie să fie după început.",
   "web.markers.dialog.endLabel": "{kind}: sfârșit",
   "web.markers.dialog.endPlaceholder": "sfârșit",

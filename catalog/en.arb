@@ -175858,9 +175858,16 @@
       "web"
     ]
   },
-  "web.markers.dialog.description": "Set intro, recap, credits, and preview times. Use m:ss or h:mm:ss; leave both fields empty to remove a marker. Removed markers stay absent through detection and rescans until you set them again or use automatic markers.",
+  "web.markers.dialog.description": "Set intro, recap, credits, and preview times. Use m:ss or h:mm:ss; leave both fields empty to remove a marker. Removed markers stay absent through detection and rescans until you set them again.",
   "@web.markers.dialog.description": {
     "description": "Web: description in the Edit markers dialog on a title's page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.markers.dialog.descriptionWithReset": "Set intro, recap, credits, and preview times. Use m:ss or h:mm:ss; leave both fields empty to remove a marker. Removed markers stay absent through detection and rescans until you set them again or use automatic markers.",
+  "@web.markers.dialog.descriptionWithReset": {
+    "description": "Web: description in the Edit markers dialog on a title's page, when the server can hand markers back to automatic detection. “use automatic markers” names the button web.markers.dialog.useAutomatic.",
     "x-platforms": [
       "web"
     ]
@@ -175941,7 +175948,7 @@
       "web"
     ]
   },
-  "web.markers.dialog.useAutomaticDescription": "This removes the markers you set or removed on this version, so detection and marker providers can place them again.",
+  "web.markers.dialog.useAutomaticDescription": "This discards every marker change made by hand on this version. Those markers stay missing until detection or a marker provider finds them, which may not happen.",
   "@web.markers.dialog.useAutomaticDescription": {
     "description": "Web, Edit markers dialog: confirmation text before removing manual markers. Detection is the server's own marker analysis; marker providers are online sources such as IntroDB.",
     "x-platforms": [

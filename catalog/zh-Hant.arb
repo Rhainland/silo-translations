@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "這些作品尚未加入媒體庫，因此無法播放。系統已為你提出請求。作品上架後會移至「已在你的媒體庫中」，你也會收到通知。",
   "web.library.watchlist.updateFailed": "無法更新待看清單",
   "web.markers.dialog.clearLabel": "清除 {kind}",
-  "web.markers.dialog.description": "設定片頭、前情提要、片尾名單和預告的時間。請使用 m:ss 或 h:mm:ss；將兩個欄位都留空即可移除標記。已移除的標記在偵測和重新掃描後仍會保持移除，直到你再次設定或使用自動標記為止。",
+  "web.markers.dialog.description": "設定片頭、前情提要、片尾名單和預告的時間。請使用 m:ss 或 h:mm:ss；將兩個欄位都留空即可移除標記。已移除的標記在偵測和重新掃描後仍會保持移除，直到你再次設定為止。",
   "web.markers.dialog.endBeforeStart": "{kind}：結束時間必須晚於開始時間。",
   "web.markers.dialog.endLabel": "{kind} 結束",
   "web.markers.dialog.endPlaceholder": "結束",

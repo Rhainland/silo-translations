@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "Šių kūrinių bibliotekoje dar nėra, todėl jų negalima leisti. Jiems jūsų vardu pateiktos užklausos. Kai kuris nors atsiras, jis bus perkeltas į skirtuką „Jūsų bibliotekoje“ ir gausite pranešimą.",
   "web.library.watchlist.updateFailed": "Nepavyko atnaujinti žiūrėjimo sąrašo",
   "web.markers.dialog.clearLabel": "Išvalyti žymę „{kind}“",
-  "web.markers.dialog.description": "Nustatykite įžangos, santraukos, titrų ir peržiūros laikus. Naudokite formatą m:ss arba h:mm:ss; jei norite pašalinti žymę, palikite abu laukus tuščius. Pašalintos žymės neatsiranda per aptikimą ir pakartotinius nuskaitymus, kol vėl jų nenustatysite arba nepasirinksite parinkties „Naudoti automatines žymes“.",
+  "web.markers.dialog.description": "Nustatykite įžangos, santraukos, titrų ir peržiūros laikus. Naudokite formatą m:ss arba h:mm:ss; jei norite pašalinti žymę, palikite abu laukus tuščius. Pašalintos žymės neatsiranda per aptikimą ir pakartotinius nuskaitymus, kol vėl jų nenustatysite.",
   "web.markers.dialog.endBeforeStart": "{kind}: pabaiga turi būti po pradžios.",
   "web.markers.dialog.endLabel": "Žymės „{kind}“ pabaiga",
   "web.markers.dialog.endPlaceholder": "pabaiga",

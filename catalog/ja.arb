@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "これらの作品はまだライブラリにないため、再生できません。自動的にリクエストされています。追加されると「ライブラリ内」に移動し、通知が届きます。",
   "web.library.watchlist.updateFailed": "ウォッチリストを更新できませんでした",
   "web.markers.dialog.clearLabel": "{kind}をクリア",
-  "web.markers.dialog.description": "イントロ、前回のあらすじ、クレジット、予告の時間を設定します。m:ssまたはh:mm:ssの形式で入力してください。マーカーを削除するには両方の欄を空にします。削除したマーカーは、再度設定するか自動マーカーを使用するまで、検出や再スキャンでも追加されません。",
+  "web.markers.dialog.description": "イントロ、前回のあらすじ、クレジット、予告の時間を設定します。m:ssまたはh:mm:ssの形式で入力してください。マーカーを削除するには両方の欄を空にします。削除したマーカーは、再度設定するまで検出や再スキャンでも追加されません。",
   "web.markers.dialog.endBeforeStart": "{kind}：終了は開始より後にしてください。",
   "web.markers.dialog.endLabel": "{kind}の終了",
   "web.markers.dialog.endPlaceholder": "終了",

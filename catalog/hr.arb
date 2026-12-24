@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "Ovi naslovi još nisu u medijateci pa se ne mogu reproducirati. Zatraženi su za vas. Kad neki stigne, premješta se na karticu „U vašoj medijateci“ i dobit ćete obavijest.",
   "web.library.watchlist.updateFailed": "Ažuriranje popisa za gledanje nije uspjelo",
   "web.markers.dialog.clearLabel": "Očisti {kind}",
-  "web.markers.dialog.description": "Postavite vremena za uvod, sažetak, odjavnu špicu i pretpregled. Koristite m:ss ili h:mm:ss; ostavite oba polja prazna da biste uklonili oznaku. Uklonjene oznake ostaju odsutne i nakon detekcije i ponovnih skeniranja dok ih ponovno ne postavite ili ne odaberete „Koristi automatske oznake“.",
+  "web.markers.dialog.description": "Postavite vremena za uvod, sažetak, odjavnu špicu i najavu. Koristite m:ss ili h:mm:ss; ostavite oba polja prazna da biste uklonili oznaku. Uklonjene oznake ostaju odsutne i nakon detekcije i ponovnih skeniranja dok ih ponovno ne postavite.",
   "web.markers.dialog.endBeforeStart": "{kind}: kraj mora biti nakon početka.",
   "web.markers.dialog.endLabel": "{kind} – kraj",
   "web.markers.dialog.endPlaceholder": "kraj",

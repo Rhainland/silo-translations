@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "هذه العناوين ليست في المكتبة بعد، لذا لا يمكن تشغيلها. وقد طُلبت لك. عندما يصل أحدها، ينتقل إلى «في مكتبتك» ويصلك إشعار.",
   "web.library.watchlist.updateFailed": "تعذّر تحديث قائمة المشاهدة",
   "web.markers.dialog.clearLabel": "مسح {kind}",
-  "web.markers.dialog.description": "حدّد أوقات المقدمة والملخص وشارة النهاية والمعاينة. استخدم m:ss أو h:mm:ss؛ اترك الحقلين فارغين لإزالة علامة. تبقى العلامات المُزالة غائبة خلال الاكتشاف وإعادة الفحص حتى تحدّدها مجددًا أو تستخدم العلامات التلقائية.",
+  "web.markers.dialog.description": "حدّد أوقات المقدمة والملخص وشارة النهاية والمعاينة. استخدم m:ss أو h:mm:ss؛ اترك الحقلين فارغين لإزالة علامة. تبقى العلامات المُزالة غائبة خلال الاكتشاف وإعادة الفحص حتى تحدّدها مجددًا.",
   "web.markers.dialog.endBeforeStart": "{kind}: يجب أن تكون النهاية بعد البداية.",
   "web.markers.dialog.endLabel": "نهاية {kind}",
   "web.markers.dialog.endPlaceholder": "النهاية",

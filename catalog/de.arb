@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "Diese Titel sind noch nicht in der Mediathek und können daher nicht abgespielt werden. Sie wurden für dich angefragt. Sobald einer verfügbar ist, wechselt er zu „In deiner Mediathek“ und du erhältst eine Benachrichtigung.",
   "web.library.watchlist.updateFailed": "Merkliste konnte nicht aktualisiert werden",
   "web.markers.dialog.clearLabel": "{kind} leeren",
-  "web.markers.dialog.description": "Lege die Zeiten für Intro, Rückblick, Abspann und Vorschau fest. Verwende m:ss oder h:mm:ss; lass beide Felder leer, um einen Marker zu entfernen. Entfernte Marker bleiben auch bei Erkennung und erneuten Scans entfernt, bis du sie wieder festlegst oder automatische Marker verwendest.",
+  "web.markers.dialog.description": "Lege die Zeiten für Intro, Rückblick, Abspann und Vorschau fest. Verwende m:ss oder h:mm:ss; lass beide Felder leer, um einen Marker zu entfernen. Entfernte Marker bleiben auch bei Erkennung und erneuten Scans entfernt, bis du sie wieder festlegst.",
   "web.markers.dialog.endBeforeStart": "{kind}: Das Ende muss nach dem Beginn liegen.",
   "web.markers.dialog.endLabel": "Ende von {kind}",
   "web.markers.dialog.endPlaceholder": "Ende",

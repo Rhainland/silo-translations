@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "这些作品还不在媒体库中，因此无法播放。已为你请求这些作品。作品到达后，会移到在你的媒体库中，你也会收到通知。",
   "web.library.watchlist.updateFailed": "无法更新待看清单",
   "web.markers.dialog.clearLabel": "清除{kind}",
-  "web.markers.dialog.description": "设置片头、前情提要、片尾和预告的时间。使用m:ss或h:mm:ss格式；将两个字段都留空即可移除标记。已移除的标记在检测和重新扫描后仍保持移除，直到你再次设置或使用自动标记。",
+  "web.markers.dialog.description": "设置片头、前情回顾、片尾字幕和预告的时间。使用m:ss或h:mm:ss格式；将两个字段都留空即可移除标记。已移除的标记在检测和重新扫描后仍保持移除，直到你再次设置。",
   "web.markers.dialog.endBeforeStart": "{kind}：结束时间必须晚于开始时间。",
   "web.markers.dialog.endLabel": "{kind}结束时间",
   "web.markers.dialog.endPlaceholder": "结束",

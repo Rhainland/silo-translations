@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "Judul ini belum ada di perpustakaan, jadi belum dapat diputar. Judul ini sudah diminta untuk Anda. Saat salah satunya tersedia, judul itu pindah ke “Di perpustakaan Anda” dan Anda menerima notifikasi.",
   "web.library.watchlist.updateFailed": "Gagal memperbarui daftar tonton",
   "web.markers.dialog.clearLabel": "Kosongkan {kind}",
-  "web.markers.dialog.description": "Atur waktu intro, rekap, kredit, dan pratinjau. Gunakan m:ss atau h:mm:ss; kosongkan kedua kolom untuk menghapus penanda. Penanda yang dihapus tetap tidak ada selama deteksi dan pemindaian ulang sampai Anda mengaturnya lagi atau menggunakan penanda otomatis.",
+  "web.markers.dialog.description": "Atur waktu intro, rekap, kredit, dan pratinjau. Gunakan m:ss atau h:mm:ss; kosongkan kedua kolom untuk menghapus penanda. Penanda yang dihapus tetap tidak ada selama deteksi dan pemindaian ulang sampai Anda mengaturnya lagi.",
   "web.markers.dialog.endBeforeStart": "{kind}: akhir harus setelah awal.",
   "web.markers.dialog.endLabel": "Akhir {kind}",
   "web.markers.dialog.endPlaceholder": "akhir",

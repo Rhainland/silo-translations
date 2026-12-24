@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "Šo vienumu bibliotēkā vēl nav, tāpēc tos nevar atskaņot. Tie ir pieprasīti jūsu vārdā. Kad kāds no tiem tiek pievienots, tas pāriet uz cilni „Jūsu bibliotēkā”, un jūs saņemat paziņojumu.",
   "web.library.watchlist.updateFailed": "Neizdevās atjaunināt skatīšanās sarakstu",
   "web.markers.dialog.clearLabel": "Notīrīt atzīmi „{kind}”",
-  "web.markers.dialog.description": "Iestatiet ievada, kopsavilkuma, titru un priekšskatījuma laikus. Izmantojiet formātu m:ss vai h:mm:ss; lai noņemtu atzīmi, atstājiet abus laukus tukšus. Noņemtās atzīmes netiek atjaunotas, arī noteikšanas un atkārtotas skenēšanas laikā, līdz tās atkal iestatāt vai izmantojat automātiskās atzīmes.",
+  "web.markers.dialog.description": "Iestatiet ievada, kopsavilkuma, titru un priekšskatījuma laikus. Izmantojiet formātu m:ss vai h:mm:ss; lai noņemtu atzīmi, atstājiet abus laukus tukšus. Noņemtās atzīmes netiek atjaunotas, arī noteikšanas un atkārtotas skenēšanas laikā, līdz tās atkal iestatāt.",
   "web.markers.dialog.endBeforeStart": "{kind}: beigām jābūt pēc sākuma.",
   "web.markers.dialog.endLabel": "{kind}: beigas",
   "web.markers.dialog.endPlaceholder": "beigas",

@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "Deze titels staan nog niet in de bibliotheek en kunnen dus niet worden afgespeeld. Ze zijn voor je aangevraagd. Zodra er een binnenkomt, verschuift die naar In je bibliotheek en krijg je een melding.",
   "web.library.watchlist.updateFailed": "Kan kijklijst niet bijwerken",
   "web.markers.dialog.clearLabel": "{kind} wissen",
-  "web.markers.dialog.description": "Stel de tijden in voor intro, samenvatting, aftiteling en vooruitblik. Gebruik m:ss of h:mm:ss; laat beide velden leeg om een markering te verwijderen. Verwijderde markeringen blijven weg bij detectie en nieuwe scans tot je ze opnieuw instelt of automatische markeringen gebruikt.",
+  "web.markers.dialog.description": "Stel de tijden in voor intro, samenvatting, aftiteling en vooruitblik. Gebruik m:ss of h:mm:ss; laat beide velden leeg om een markering te verwijderen. Verwijderde markeringen blijven weg bij detectie en nieuwe scans tot je ze opnieuw instelt.",
   "web.markers.dialog.endBeforeStart": "{kind}: het einde moet na het begin liggen.",
   "web.markers.dialog.endLabel": "Einde {kind}",
   "web.markers.dialog.endPlaceholder": "einde",

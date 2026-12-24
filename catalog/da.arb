@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "Disse titler er ikke i biblioteket endnu, så de kan ikke afspilles. Der er anmodet om dem for dig. Når en af dem kommer, flyttes den til I dit bibliotek, og du får en notifikation.",
   "web.library.watchlist.updateFailed": "Kunne ikke opdatere huskelisten",
   "web.markers.dialog.clearLabel": "Ryd {kind}",
-  "web.markers.dialog.description": "Angiv tider for intro, resumé, rulletekster og forhåndsvisning. Brug m:ss eller h:mm:ss; lad begge felter være tomme for at fjerne en markør. Fjernede markører forbliver væk under registrering og genscanninger, indtil du angiver dem igen eller bruger automatiske markører.",
+  "web.markers.dialog.description": "Angiv tider for intro, resumé, rulletekster og forhåndsvisning. Brug m:ss eller h:mm:ss; lad begge felter være tomme for at fjerne en markør. Fjernede markører forbliver væk under registrering og genscanninger, indtil du angiver dem igen.",
   "web.markers.dialog.endBeforeStart": "{kind}: slut skal ligge efter start.",
   "web.markers.dialog.endLabel": "Slut for {kind}",
   "web.markers.dialog.endPlaceholder": "slut",

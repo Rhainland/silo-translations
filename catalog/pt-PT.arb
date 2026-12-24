@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "Estes títulos ainda não estão na biblioteca, por isso não podem ser reproduzidos. Já foram pedidos para si. Quando um chegar, passa para Na sua biblioteca e recebe uma notificação.",
   "web.library.watchlist.updateFailed": "Não foi possível atualizar a lista para ver",
   "web.markers.dialog.clearLabel": "Limpar {kind}",
-  "web.markers.dialog.description": "Defina os tempos de introdução, resumo, créditos e pré-visualização. Use m:ss ou h:mm:ss; deixe ambos os campos vazios para remover um marcador. Os marcadores removidos continuam ausentes durante a deteção e as novas análises até os definir novamente ou usar marcadores automáticos.",
+  "web.markers.dialog.description": "Defina os tempos de introdução, resumo, créditos e antevisão. Use m:ss ou h:mm:ss; deixe ambos os campos vazios para remover um marcador. Os marcadores removidos continuam ausentes durante a deteção e as novas análises até os definir novamente.",
   "web.markers.dialog.endBeforeStart": "{kind}: o fim tem de ser depois do início.",
   "web.markers.dialog.endLabel": "{kind}: fim",
   "web.markers.dialog.endPlaceholder": "fim",

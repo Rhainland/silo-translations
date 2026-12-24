@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "Tieto tituly ešte nie sú v knižnici, takže sa nedajú prehrať. Boli pre vás vyžiadané. Keď niektorý pribudne, presunie sa na kartu Vo vašej knižnici a dostanete upozornenie.",
   "web.library.watchlist.updateFailed": "Nepodarilo sa aktualizovať zoznam na pozretie",
   "web.markers.dialog.clearLabel": "Vymazať značku {kind}",
-  "web.markers.dialog.description": "Nastavte časy úvodu, zhrnutia, záverečných titulkov a ukážky. Použite formát m:ss alebo h:mm:ss; ak chcete značku odstrániť, nechajte obe polia prázdne. Odstránené značky sa nevrátia ani pri rozpoznávaní a opätovnom prehľadávaní, kým ich znova nenastavíte alebo nepoužijete automatické značky.",
+  "web.markers.dialog.description": "Nastavte časy úvodu, zhrnutia, záverečných titulkov a ukážky. Použite formát m:ss alebo h:mm:ss; ak chcete značku odstrániť, nechajte obe polia prázdne. Odstránené značky sa nevrátia ani pri rozpoznávaní a opätovnom prehľadávaní, kým ich znova nenastavíte.",
   "web.markers.dialog.endBeforeStart": "{kind}: koniec musí byť po začiatku.",
   "web.markers.dialog.endLabel": "Koniec značky {kind}",
   "web.markers.dialog.endPlaceholder": "koniec",

@@ -20976,7 +20976,7 @@
   "web.library.watchlist.titlesHintRequested": "Disse titlene er ikke i biblioteket ennå, så de kan ikke spilles av. De er forespurt for deg. Når en av dem kommer, flyttes den til I biblioteket ditt, og du får et varsel.",
   "web.library.watchlist.updateFailed": "Kunne ikke oppdatere huskelisten",
   "web.markers.dialog.clearLabel": "Tøm {kind}",
-  "web.markers.dialog.description": "Angi tider for intro, sammendrag, rulletekster og forhåndsvisning. Bruk m:ss eller h:mm:ss. La begge feltene stå tomme for å fjerne en markør. Fjernede markører forblir borte gjennom gjenkjenning og nye skanninger til du angir dem igjen eller bruker automatiske markører.",
+  "web.markers.dialog.description": "Angi tider for intro, sammendrag, rulletekster og forhåndsvisning. Bruk m:ss eller h:mm:ss. La begge feltene stå tomme for å fjerne en markør. Fjernede markører forblir borte gjennom gjenkjenning og nye skanninger til du angir dem igjen.",
   "web.markers.dialog.endBeforeStart": "{kind}: slutt må være etter start.",
   "web.markers.dialog.endLabel": "Slutt for {kind}",
   "web.markers.dialog.endPlaceholder": "slutt",
