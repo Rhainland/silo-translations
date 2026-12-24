@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Hoàn tất nhưng có lỗi",
   "web.admin.common.taskStatus.failed": "không thành công",
   "web.admin.common.taskStatus.failedDetails": "Tác vụ không thành công. Xem thông tin chẩn đoán dành cho quản trị viên để biết chi tiết.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Đã dừng sau khi đạt thời gian chạy tối đa {limit}",
   "web.admin.common.taskStatus.queued": "trong hàng đợi",
   "web.admin.common.taskStatus.running": "đang chạy",
   "web.admin.common.title.header.accessGroups": "Nhóm truy cập",

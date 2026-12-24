@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "일부 오류와 함께 완료",
   "web.admin.common.taskStatus.failed": "실패",
   "web.admin.common.taskStatus.failedDetails": "작업이 실패했어요. 자세한 내용은 관리자 진단 정보에서 확인하세요.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "최대 실행 시간({limit})에 도달해 중지됨",
   "web.admin.common.taskStatus.queued": "대기 중",
   "web.admin.common.taskStatus.running": "실행 중",
   "web.admin.common.title.header.accessGroups": "액세스 그룹",

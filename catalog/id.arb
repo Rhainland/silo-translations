@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Selesai dengan kesalahan",
   "web.admin.common.taskStatus.failed": "gagal",
   "web.admin.common.taskStatus.failedDetails": "Tugas gagal. Periksa diagnostik administrator untuk melihat detailnya.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Dihentikan setelah mencapai waktu jalan maksimum {limit}",
   "web.admin.common.taskStatus.queued": "dalam antrean",
   "web.admin.common.taskStatus.running": "berjalan",
   "web.admin.common.title.header.accessGroups": "Grup akses",

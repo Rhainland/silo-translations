@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Baigta su klaidomis",
   "web.admin.common.taskStatus.failed": "nepavyko",
   "web.admin.common.taskStatus.failedDetails": "Užduotis nepavyko. Išsamią informaciją rasite administratoriaus diagnostikoje.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Sustabdyta, nes pasiekta didžiausia vykdymo trukmė ({limit})",
   "web.admin.common.taskStatus.queued": "eilėje",
   "web.admin.common.taskStatus.running": "vykdoma",
   "web.admin.common.title.header.accessGroups": "Prieigos grupės",

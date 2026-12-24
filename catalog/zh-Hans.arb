@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "已完成，但有错误",
   "web.admin.common.taskStatus.failed": "失败",
   "web.admin.common.taskStatus.failedDetails": "任务失败。请查看管理员诊断信息了解详情。",
+  "web.admin.common.taskStatus.maxRuntimeReached": "已达到最长运行时间{limit}，已停止",
   "web.admin.common.taskStatus.queued": "排队中",
   "web.admin.common.taskStatus.running": "运行中",
   "web.admin.common.title.header.accessGroups": "访问组",

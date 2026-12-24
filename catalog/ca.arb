@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Completada amb errors",
   "web.admin.common.taskStatus.failed": "ha fallat",
   "web.admin.common.taskStatus.failedDetails": "La tasca ha fallat. Consulta els diagnòstics d’administració per obtenir més detalls.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "S’ha aturat en arribar al temps màxim d’execució: {limit}",
   "web.admin.common.taskStatus.queued": "a la cua",
   "web.admin.common.taskStatus.running": "en curs",
   "web.admin.common.title.header.accessGroups": "Grups d’accés",

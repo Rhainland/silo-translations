@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Pabeigts ar kļūdām",
   "web.admin.common.taskStatus.failed": "neizdevās",
   "web.admin.common.taskStatus.failedDetails": "Uzdevums neizdevās. Sīkāku informāciju skatiet administratora diagnostikā.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Izpilde apturēta, jo tika sasniegts maksimālais izpildes laiks: {limit}",
   "web.admin.common.taskStatus.queued": "rindā",
   "web.admin.common.taskStatus.running": "darbojas",
   "web.admin.common.title.header.accessGroups": "Piekļuves grupas",

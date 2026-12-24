@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Lõpetatud vigadega",
   "web.admin.common.taskStatus.failed": "ebaõnnestunud",
   "web.admin.common.taskStatus.failedDetails": "Ülesanne ebaõnnestus. Üksikasju vaadake administraatori diagnostikast.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Peatati, kuna saavutati maksimaalne käitusaeg: {limit}",
   "web.admin.common.taskStatus.queued": "järjekorras",
   "web.admin.common.taskStatus.running": "käimas",
   "web.admin.common.title.header.accessGroups": "Juurdepääsurühmad",

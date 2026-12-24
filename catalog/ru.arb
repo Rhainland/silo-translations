@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Завершено с ошибками",
   "web.admin.common.taskStatus.failed": "ошибка",
   "web.admin.common.taskStatus.failedDetails": "Задача завершилась с ошибкой. Подробности смотрите в диагностике администратора.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Остановлено: достигнуто максимальное время выполнения ({limit})",
   "web.admin.common.taskStatus.queued": "в очереди",
   "web.admin.common.taskStatus.running": "выполняется",
   "web.admin.common.title.header.accessGroups": "Группы доступа",

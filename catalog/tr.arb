@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Hatalarla tamamlandı",
   "web.admin.common.taskStatus.failed": "başarısız",
   "web.admin.common.taskStatus.failedDetails": "Görev başarısız oldu. Ayrıntılar için yönetici tanılamalarını inceleyin.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Azami çalışma süresine ({limit}) ulaşıldıktan sonra durduruldu",
   "web.admin.common.taskStatus.queued": "kuyrukta",
   "web.admin.common.taskStatus.running": "çalışıyor",
   "web.admin.common.title.header.accessGroups": "Erişim grupları",

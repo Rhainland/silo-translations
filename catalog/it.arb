@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Completata con errori",
   "web.admin.common.taskStatus.failed": "non riuscita",
   "web.admin.common.taskStatus.failedDetails": "Attività non riuscita. Controlla la diagnostica dell’amministratore per i dettagli.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Interrotta al raggiungimento della durata massima di {limit}",
   "web.admin.common.taskStatus.queued": "in coda",
   "web.admin.common.taskStatus.running": "in esecuzione",
   "web.admin.common.title.header.accessGroups": "Gruppi di accesso",

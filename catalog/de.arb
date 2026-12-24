@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Mit Fehlern abgeschlossen",
   "web.admin.common.taskStatus.failed": "fehlgeschlagen",
   "web.admin.common.taskStatus.failedDetails": "Aufgabe fehlgeschlagen. Details findest du in der Administratordiagnose.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Nach Erreichen der maximalen Laufzeit von {limit} beendet",
   "web.admin.common.taskStatus.queued": "in Warteschlange",
   "web.admin.common.taskStatus.running": "läuft",
   "web.admin.common.title.header.accessGroups": "Zugriffsgruppen",

@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Ukończono z błędami",
   "web.admin.common.taskStatus.failed": "niepowodzenie",
   "web.admin.common.taskStatus.failedDetails": "Zadanie nie powiodło się. Sprawdź szczegóły w diagnostyce administratora.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Zatrzymano po osiągnięciu maksymalnego czasu działania: {limit}",
   "web.admin.common.taskStatus.queued": "w kolejce",
   "web.admin.common.taskStatus.running": "w toku",
   "web.admin.common.title.header.accessGroups": "Grupy dostępu",

@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "הושלמה עם שגיאות",
   "web.admin.common.taskStatus.failed": "נכשלה",
   "web.admin.common.taskStatus.failedDetails": "המשימה נכשלה. לפרטים, יש לבדוק את נתוני האבחון למנהלים.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "ההרצה נעצרה אחרי שהגיעה לזמן הריצה המרבי של {limit}",
   "web.admin.common.taskStatus.queued": "בתור",
   "web.admin.common.taskStatus.running": "פועלת",
   "web.admin.common.title.header.accessGroups": "קבוצות גישה",

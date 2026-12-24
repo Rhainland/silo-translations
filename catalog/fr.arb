@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Terminée avec des erreurs",
   "web.admin.common.taskStatus.failed": "échouée",
   "web.admin.common.taskStatus.failedDetails": "La tâche a échoué. Consultez les diagnostics d’administration pour plus de détails.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Arrêtée après avoir atteint la durée d’exécution maximale de {limit}",
   "web.admin.common.taskStatus.queued": "en file d’attente",
   "web.admin.common.taskStatus.running": "en cours",
   "web.admin.common.title.header.accessGroups": "Groupes d’accès",

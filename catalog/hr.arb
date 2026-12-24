@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Dovršeno s pogreškama",
   "web.admin.common.taskStatus.failed": "neuspjelo",
   "web.admin.common.taskStatus.failedDetails": "Zadatak nije uspio. Pojedinosti potražite u administratorskoj dijagnostici.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Zaustavljeno nakon što je dosegnuto najdulje vrijeme izvođenja od {limit}",
   "web.admin.common.taskStatus.queued": "u redu čekanja",
   "web.admin.common.taskStatus.running": "u tijeku",
   "web.admin.common.title.header.accessGroups": "Grupe pristupa",

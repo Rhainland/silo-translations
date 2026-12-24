@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Dokončeno s chybami",
   "web.admin.common.taskStatus.failed": "selhalo",
   "web.admin.common.taskStatus.failedDetails": "Úloha selhala. Podrobnosti najdete v diagnostice pro správce.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Zastaveno po dosažení maximální doby běhu {limit}",
   "web.admin.common.taskStatus.queued": "ve frontě",
   "web.admin.common.taskStatus.running": "probíhá",
   "web.admin.common.title.header.accessGroups": "Přístupové skupiny",

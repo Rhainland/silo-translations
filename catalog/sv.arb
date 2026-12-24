@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Slutförd med fel",
   "web.admin.common.taskStatus.failed": "misslyckad",
   "web.admin.common.taskStatus.failedDetails": "Uppgiften misslyckades. Se administratörsdiagnostiken för mer information.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Stoppades efter att ha nått den maximala körtiden på {limit}",
   "web.admin.common.taskStatus.queued": "i kö",
   "web.admin.common.taskStatus.running": "körs",
   "web.admin.common.title.header.accessGroups": "Åtkomstgrupper",

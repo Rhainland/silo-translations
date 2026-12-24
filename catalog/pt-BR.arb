@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Concluída com erros",
   "web.admin.common.taskStatus.failed": "com falha",
   "web.admin.common.taskStatus.failedDetails": "Falha na tarefa. Consulte os diagnósticos do administrador para ver os detalhes.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Interrompida após atingir o tempo máximo de execução de {limit}",
   "web.admin.common.taskStatus.queued": "na fila",
   "web.admin.common.taskStatus.running": "em execução",
   "web.admin.common.title.header.accessGroups": "Grupos de acesso",

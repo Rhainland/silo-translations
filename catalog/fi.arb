@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Valmistunut virheillä",
   "web.admin.common.taskStatus.failed": "epäonnistunut",
   "web.admin.common.taskStatus.failedDetails": "Tehtävä epäonnistui. Katso lisätiedot ylläpitäjän diagnostiikasta.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Pysäytetty, kun enimmäissuoritusaika {limit} täyttyi",
   "web.admin.common.taskStatus.queued": "jonossa",
   "web.admin.common.taskStatus.running": "käynnissä",
   "web.admin.common.title.header.accessGroups": "Käyttöoikeusryhmät",

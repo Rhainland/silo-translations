@@ -9784,6 +9784,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Ολοκληρώθηκε με σφάλματα",
   "web.admin.common.taskStatus.failed": "απέτυχε",
   "web.admin.common.taskStatus.failedDetails": "Η εργασία απέτυχε. Ελέγξτε τα διαγνωστικά στοιχεία διαχειριστή για λεπτομέρειες.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Διακόπηκε όταν συμπληρώθηκε ο μέγιστος χρόνος εκτέλεσης ({limit})",
   "web.admin.common.taskStatus.queued": "σε ουρά",
   "web.admin.common.taskStatus.running": "εκτελείται",
   "web.admin.common.title.header.accessGroups": "Ομάδες πρόσβασης",
