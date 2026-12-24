@@ -20986,7 +20986,7 @@
   "web.markers.dialog.startLabel": "เวลาเริ่มต้น {kind}",
   "web.markers.dialog.startPlaceholder": "เริ่มต้น",
   "web.markers.dialog.useAutomatic": "ใช้เครื่องหมายอัตโนมัติ",
-  "web.markers.dialog.useAutomaticDescription": "การดำเนินการนี้จะยกเลิกการเปลี่ยนแปลงเครื่องหมายทั้งหมดที่ทำด้วยตนเองในเวอร์ชันนี้ เครื่องหมายเหล่านั้นจะหายไปจนกว่าการตรวจจับหรือผู้ให้บริการเครื่องหมายจะพบ ซึ่งอาจไม่เกิดขึ้น",
+  "web.markers.dialog.useAutomaticDescription": "การดำเนินการนี้จะละทิ้งการเปลี่ยนแปลงเครื่องหมายทั้งหมดที่มีผู้แก้ไขด้วยตนเองในเวอร์ชันนี้ เครื่องหมายเหล่านั้นจะยังคงไม่มีจนกว่าการตรวจจับหรือผู้ให้บริการเครื่องหมายจะพบ ซึ่งอาจไม่เกิดขึ้น",
   "web.markers.dialog.useAutomaticTitle": "ใช้เครื่องหมายอัตโนมัติใช่ไหม",
   "web.markers.editTitle": "แก้ไขเครื่องหมาย",
   "web.markers.history.change": "{before} -> {after}",

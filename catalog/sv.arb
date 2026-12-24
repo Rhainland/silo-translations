@@ -20986,7 +20986,7 @@
   "web.markers.dialog.startLabel": "{kind}, början",
   "web.markers.dialog.startPlaceholder": "början",
   "web.markers.dialog.useAutomatic": "Använd automatiska markörer",
-  "web.markers.dialog.useAutomaticDescription": "Det här förkastar alla markörändringar som har gjorts för hand i den här versionen. De markörerna saknas sedan tills identifieringen eller en markörleverantör hittar dem, vilket kanske aldrig sker.",
+  "web.markers.dialog.useAutomaticDescription": "Det här förkastar alla markörändringar som har gjorts för hand i den här versionen. De markörerna saknas sedan tills identifieringen eller en markörleverantör hittar dem, vilket kanske inte sker.",
   "web.markers.dialog.useAutomaticTitle": "Vill du använda automatiska markörer?",
   "web.markers.editTitle": "Redigera markörer",
   "web.markers.history.change": "{before} -> {after}",

@@ -20986,7 +20986,7 @@
   "web.markers.dialog.startLabel": "{kind}: alku",
   "web.markers.dialog.startPlaceholder": "alku",
   "web.markers.dialog.useAutomatic": "Käytä automaattisia merkkejä",
-  "web.markers.dialog.useAutomaticDescription": "Tämä hylkää kaikki tähän versioon käsin tehdyt merkkimuutokset. Merkit puuttuvat, kunnes tunnistus tai merkkipalvelu löytää ne, eikä niin välttämättä käy.",
+  "web.markers.dialog.useAutomaticDescription": "Tämä hylkää kaikki tähän versioon käsin tehdyt merkkimuutokset. Nämä merkit puuttuvat, kunnes tunnistus tai merkkipalvelu löytää ne, eikä niin välttämättä käy.",
   "web.markers.dialog.useAutomaticTitle": "Käytetäänkö automaattisia merkkejä?",
   "web.markers.editTitle": "Muokkaa merkkejä",
   "web.markers.history.change": "{before} -> {after}",

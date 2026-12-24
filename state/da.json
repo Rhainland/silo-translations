@@ -125915,8 +125915,8 @@
     "model": "claude-opus-5-5"
   },
   "web.markers.dialog.useAutomaticDescription": {
-    "source": "0833ab00eef1a60f",
-    "value": "303d960c793776ab",
+    "source": "7e55d6327d6e4861",
+    "value": "8599e7a5b3be36c2",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -125957,7 +125957,7 @@
     "model": "claude-opus-5-5"
   },
   "web.markers.history.reset": {
-    "source": "bb659b0e953162a3",
+    "source": "ceac5cb1fa5c522c",
     "value": "66ecab7831aa6f33",
     "by": "opus",
     "model": "claude-opus-5-5"

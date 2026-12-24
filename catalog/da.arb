@@ -20986,7 +20986,7 @@
   "web.markers.dialog.startLabel": "Start for {kind}",
   "web.markers.dialog.startPlaceholder": "start",
   "web.markers.dialog.useAutomatic": "Brug automatiske markører",
-  "web.markers.dialog.useAutomaticDescription": "Dette forkaster alle markørændringer, der er foretaget manuelt i denne version. Disse markører forbliver væk, indtil registrering eller en markørudbyder finder dem, og det sker måske ikke.",
+  "web.markers.dialog.useAutomaticDescription": "Dette forkaster alle markørændringer, der er foretaget manuelt i denne version. Disse markører forbliver væk, indtil registreringen eller en markørudbyder finder dem, og det sker måske ikke.",
   "web.markers.dialog.useAutomaticTitle": "Brug automatiske markører?",
   "web.markers.editTitle": "Rediger markører",
   "web.markers.history.change": "{before} -> {after}",

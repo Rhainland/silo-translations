@@ -125899,7 +125899,7 @@
     "model": "claude-opus-5-5"
   },
   "web.markers.dialog.useAutomaticDescription": {
-    "source": "0833ab00eef1a60f",
+    "source": "7e55d6327d6e4861",
     "value": "838062f7ea4aa072",
     "by": "opus",
     "model": "claude-opus-5-5"
@@ -125941,7 +125941,7 @@
     "model": "claude-opus-5-5"
   },
   "web.markers.history.reset": {
-    "source": "bb659b0e953162a3",
+    "source": "ceac5cb1fa5c522c",
     "value": "57d2f64e53245096",
     "by": "opus",
     "model": "claude-opus-5-5"

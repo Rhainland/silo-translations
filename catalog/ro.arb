@@ -20986,7 +20986,7 @@
   "web.markers.dialog.startLabel": "{kind}: început",
   "web.markers.dialog.startPlaceholder": "început",
   "web.markers.dialog.useAutomatic": "Folosiți marcajele automate",
-  "web.markers.dialog.useAutomaticDescription": "Astfel se renunță la toate modificările de marcaje făcute manual pentru această versiune. Marcajele respective vor lipsi până când le găsește detectarea sau un furnizor de marcaje, lucru care s-ar putea să nu se întâmple.",
+  "web.markers.dialog.useAutomaticDescription": "Astfel se renunță la toate modificările de marcaje făcute manual pe această versiune. Marcajele respective vor lipsi până când le găsește detectarea sau un furnizor de marcaje, lucru care s-ar putea să nu se întâmple.",
   "web.markers.dialog.useAutomaticTitle": "Folosiți marcajele automate?",
   "web.markers.editTitle": "Editare marcaje",
   "web.markers.history.change": "{before} -> {after}",

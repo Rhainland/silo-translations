@@ -20993,7 +20993,7 @@
   "web.markers.history.cleared": "{kind} dihapus",
   "web.markers.history.empty": "Tidak ada edit penanda yang tercatat.",
   "web.markers.history.none": "tidak ada",
-  "web.markers.history.reset": "{kind} direset ke otomatis",
+  "web.markers.history.reset": "{kind} dikembalikan ke otomatis",
   "web.markers.history.set": "{kind} diatur",
   "web.markers.history.title": "Perubahan terbaru",
   "web.markers.history.unknownUser": "Pengguna tidak dikenal",

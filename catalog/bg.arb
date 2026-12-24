@@ -20986,7 +20986,7 @@
   "web.markers.dialog.startLabel": "{kind}: начало",
   "web.markers.dialog.startPlaceholder": "начало",
   "web.markers.dialog.useAutomatic": "Използване на автоматични маркери",
-  "web.markers.dialog.useAutomaticDescription": "Това отхвърля всички ръчно направени промени по маркерите в тази версия. Тези маркери ще липсват, докато разпознаването или доставчик на маркери не ги открие, а това може и да не стане.",
+  "web.markers.dialog.useAutomaticDescription": "Така ще се отхвърлят всички ръчно направени промени по маркерите в тази версия. Тези маркери ще продължат да липсват, докато разпознаването или доставчик на маркери не ги открие, а това може и да не стане.",
   "web.markers.dialog.useAutomaticTitle": "Да се използват ли автоматични маркери?",
   "web.markers.editTitle": "Редактиране на маркери",
   "web.markers.history.change": "{before} -> {after}",

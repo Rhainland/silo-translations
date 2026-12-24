@@ -20993,7 +20993,7 @@
   "web.markers.history.cleared": "Effacement : {kind}",
   "web.markers.history.empty": "Aucune modification de marqueur enregistrée.",
   "web.markers.history.none": "aucun",
-  "web.markers.history.reset": "Retour à l’automatique : {kind}",
+  "web.markers.history.reset": "Remise en automatique : {kind}",
   "web.markers.history.set": "Définition : {kind}",
   "web.markers.history.title": "Modifications récentes",
   "web.markers.history.unknownUser": "Utilisateur inconnu",

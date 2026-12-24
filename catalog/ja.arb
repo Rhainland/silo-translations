@@ -20986,7 +20986,7 @@
   "web.markers.dialog.startLabel": "{kind}の開始",
   "web.markers.dialog.startPlaceholder": "開始",
   "web.markers.dialog.useAutomatic": "自動マーカーを使用",
-  "web.markers.dialog.useAutomaticDescription": "このバージョンで手動で行ったマーカーの変更をすべて破棄します。これらのマーカーは、検出またはマーカープロバイダーで見つかるまで失われたままになります。見つからない場合もあります。",
+  "web.markers.dialog.useAutomaticDescription": "このバージョンに手動で加えられたマーカーの変更をすべて破棄します。これらのマーカーは、検出またはマーカープロバイダーによって見つかるまで失われたままになります。見つからない場合もあります。",
   "web.markers.dialog.useAutomaticTitle": "自動マーカーを使用しますか？",
   "web.markers.editTitle": "マーカーを編集",
   "web.markers.history.change": "{before} -> {after}",

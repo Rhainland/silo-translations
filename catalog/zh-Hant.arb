@@ -20986,7 +20986,7 @@
   "web.markers.dialog.startLabel": "{kind} 開始",
   "web.markers.dialog.startPlaceholder": "開始",
   "web.markers.dialog.useAutomatic": "使用自動標記",
-  "web.markers.dialog.useAutomaticDescription": "這會捨棄此版本上所有手動進行的標記變更。在偵測功能或標記提供者找到這些標記之前，它們會一直缺少，而且可能永遠找不到。",
+  "web.markers.dialog.useAutomaticDescription": "這會捨棄此版本中所有手動進行的標記變更。這些標記會一直缺少，直到偵測功能或標記提供者找到為止，而這不一定會發生。",
   "web.markers.dialog.useAutomaticTitle": "要使用自動標記嗎？",
   "web.markers.editTitle": "編輯標記",
   "web.markers.history.change": "{before} -> {after}",

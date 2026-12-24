@@ -20986,7 +20986,7 @@
   "web.markers.dialog.startLabel": "{kind}开始时间",
   "web.markers.dialog.startPlaceholder": "开始",
   "web.markers.dialog.useAutomatic": "使用自动标记",
-  "web.markers.dialog.useAutomaticDescription": "这会丢弃你在此版本上手动做出的所有标记更改。这些标记将一直缺失，直到检测或标记提供商找到它们，但这未必会发生。",
+  "web.markers.dialog.useAutomaticDescription": "这会丢弃此版本上所有手动做出的标记更改。这些标记将一直缺失，直到检测或标记提供商找到它们，而这未必会发生。",
   "web.markers.dialog.useAutomaticTitle": "使用自动标记？",
   "web.markers.editTitle": "编辑标记",
   "web.markers.history.change": "{before} -> {after}",

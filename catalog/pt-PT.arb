@@ -20993,7 +20993,7 @@
   "web.markers.history.cleared": "Removido: {kind}",
   "web.markers.history.empty": "Nenhuma edição de marcadores registada.",
   "web.markers.history.none": "nenhum",
-  "web.markers.history.reset": "Reposto para automático: {kind}",
+  "web.markers.history.reset": "Reposto para o modo automático: {kind}",
   "web.markers.history.set": "Definido: {kind}",
   "web.markers.history.title": "Alterações recentes",
   "web.markers.history.unknownUser": "Utilizador desconhecido",

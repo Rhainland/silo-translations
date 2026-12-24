@@ -20986,7 +20986,7 @@
   "web.markers.dialog.startLabel": "{kind} kezdete",
   "web.markers.dialog.startPlaceholder": "kezdet",
   "web.markers.dialog.useAutomatic": "Automatikus jelölők használata",
-  "web.markers.dialog.useAutomaticDescription": "Ez elveti az összes jelölőmódosítást, amelyet ezen a verzión kézzel végzett. Ezek a jelölők addig hiányoznak, amíg az észlelés vagy egy jelölőszolgáltató meg nem találja őket, és előfordulhat, hogy ez nem történik meg.",
+  "web.markers.dialog.useAutomaticDescription": "Ez elveti az ezen a verzión kézzel végzett összes jelölőmódosítást. Ezek a jelölők addig hiányoznak, amíg az észlelés vagy egy jelölőszolgáltató meg nem találja őket, és előfordulhat, hogy ez nem történik meg.",
   "web.markers.dialog.useAutomaticTitle": "Automatikus jelölőket használ?",
   "web.markers.editTitle": "Jelölők szerkesztése",
   "web.markers.history.change": "{before} -> {after}",
