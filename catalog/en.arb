@@ -175956,7 +175956,7 @@
   },
   "web.markers.dialog.useAutomaticDescription": "This discards every marker change made by hand on this version. Those markers stay missing until detection or a marker provider finds them, which may not happen.",
   "@web.markers.dialog.useAutomaticDescription": {
-    "description": "Web, Edit markers dialog: confirmation text before removing manual markers. Detection is the server's own marker analysis; marker providers are online sources such as IntroDB.",
+    "description": "Web, Edit markers dialog: confirmation text before removing manual markers. It covers manual changes made by anyone, not only the reader. Detection is the server's own marker analysis; marker providers are online sources such as IntroDB.",
     "x-platforms": [
       "web"
     ]
@@ -176018,7 +176018,7 @@
   },
   "web.markers.history.reset": "Reset {kind} to automatic",
   "@web.markers.history.reset": {
-    "description": "Web: marker edit history entry in the Edit markers dialog for a marker handed back to automatic detection. {kind}: marker name, such as Intro.",
+    "description": "Web: marker edit history entry in the Edit markers dialog. A person discarded the manual {kind} marker, so automatic detection places it from now on. The person did the reset; it did not happen automatically. {kind}: marker name, such as Intro.",
     "placeholders": {
       "kind": {
         "type": "String"
