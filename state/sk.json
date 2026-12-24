@@ -108022,6 +108022,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.catalog.sort.defaultNamed": {
+    "source": "789a0aff21f21ca6",
+    "value": "aac3852586e93221",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.catalog.sort.descShort": {
     "source": "abc9f1a68ea531d0",
     "value": "784021a2bd82c374",
@@ -113113,6 +113119,12 @@
   "web.collections.toast.reorderItemsFailed": {
     "source": "759d91c9d441d77d",
     "value": "24cb2999e1a45052",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.toast.resetSortFailed": {
+    "source": "de3228e077d16bc6",
+    "value": "755568be35957023",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
