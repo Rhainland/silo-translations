@@ -178285,6 +178285,13 @@
       "web"
     ]
   },
+  "web.partyGuest.ended.comeBack": "To come back, open your link again or ask the host for a new one.",
+  "@web.partyGuest.ended.comeBack": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: shown to a guest who left on their own. A link for one person no longer works, a link for anyone does.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.partyGuest.ended.newLink": "To come back, ask the host for a new link.",
   "@web.partyGuest.ended.newLink": {
     "description": "Web page where someone without an account joins and watches a Watch Party: text under the title after the guest’s place ended.",
@@ -178367,7 +178374,7 @@
       "web"
     ]
   },
-  "web.partyGuest.join.full": "This party is full. Ask the host to make room, then try again.",
+  "web.partyGuest.join.full": "This party is full. If the host makes room, they may need to send you a new link.",
   "@web.partyGuest.join.full": {
     "description": "Web page where someone without an account joins and watches a Watch Party: error when the party already has as many guests as the server allows.",
     "x-platforms": [
@@ -204928,7 +204935,7 @@
       "web"
     ]
   },
-  "web.watchTogether.guests.removeBody": "Their video stops, and the link they used stops working for everyone.",
+  "web.watchTogether.guests.removeBody": "Their video stops, and the link they used stops working for everyone. To let others in, create a new one.",
   "@web.watchTogether.guests.removeBody": {
     "description": "Web Watch Party room, dialog where the host invites people who have no account: text of the confirmation for removing a guest.",
     "x-platforms": [
