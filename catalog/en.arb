@@ -63332,6 +63332,13 @@
       "web"
     ]
   },
+  "web.admin.access.groups.streams.partyGuestsDescription": "Members may invite people without an account to parties they host.",
+  "@web.admin.access.groups.streams.partyGuestsDescription": {
+    "description": "Web: admin Access Groups page, group editor: help under the switch that lets members invite Watch Party guests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.access.groups.streams.videoTranscode": "Allow video transcoding",
   "@web.admin.access.groups.streams.videoTranscode": {
     "description": "Web: admin Access Groups page, group editor: switch that lets members play items needing server video conversion.",
@@ -80781,7 +80788,7 @@
   },
   "web.admin.common.policy.partyGuestsHelp": "Lets this person invite people without an account to parties they host.",
   "@web.admin.common.policy.partyGuestsHelp": {
-    "description": "Admin user and access group policy: help under the permission to invite Watch Party guests.",
+    "description": "Admin user policy: help under the permission to invite Watch Party guests.",
     "x-platforms": [
       "web"
     ]
