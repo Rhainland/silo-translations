@@ -108963,7 +108963,7 @@
       "web"
     ]
   },
-  "web.admin.playback.partyGuests.maxHelp": "Unused links count.",
+  "web.admin.playback.partyGuests.maxHelp": "Unused links for one person count.",
   "@web.admin.playback.partyGuests.maxHelp": {
     "description": "Admin playback settings, Watch Party guests group: help under the number field. Unused guest links count toward the number.",
     "x-platforms": [
@@ -178367,6 +178367,13 @@
       "web"
     ]
   },
+  "web.partyGuest.join.full": "This party is full. Ask the host to make room, then try again.",
+  "@web.partyGuest.join.full": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: error when the party already has as many guests as the server allows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.partyGuest.join.name": "Your name",
   "@web.partyGuest.join.name": {
     "description": "Web page where someone without an account joins and watches a Watch Party: label of the name field.",
@@ -204757,6 +204764,20 @@
       "web"
     ]
   },
+  "web.watchTogether.guests.anyone": "Anyone with the link",
+  "@web.watchTogether.guests.anyone": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: choice of who can use the new link. Keep it short.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.anyoneHint": "People can join until the party is full.",
+  "@web.watchTogether.guests.anyoneHint": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: line under the choice “Anyone with the link”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.watchTogether.guests.away": "Away",
   "@web.watchTogether.guests.away": {
     "description": "Web Watch Party room, dialog where the host invites people who have no account: state of a guest whose browser is not connected.",
@@ -204794,7 +204815,7 @@
   },
   "web.watchTogether.guests.create": "Create guest link",
   "@web.watchTogether.guests.create": {
-    "description": "Web Watch Party room, dialog where the host invites people who have no account: button that creates a one-time link.",
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: button that creates a link.",
     "x-platforms": [
       "web"
     ]
@@ -204820,7 +204841,7 @@
       "web"
     ]
   },
-  "web.watchTogether.guests.help": "Each link lets one person watch this party in a browser. It works once and expires after 24 hours.",
+  "web.watchTogether.guests.help": "Guests watch this party in a browser. A link expires after 24 hours.",
   "@web.watchTogether.guests.help": {
     "description": "Web Watch Party room, dialog where the host invites people who have no account: explanation under the title.",
     "x-platforms": [
@@ -204834,7 +204855,7 @@
       "web"
     ]
   },
-  "web.watchTogether.guests.limit": "{count, plural, one {This party already has # guest or unused link.} other {This party already has # guests and unused links.}}",
+  "web.watchTogether.guests.limit": "{count, plural, one {This party is full. It can have # guest, counting unused links for one person.} other {This party is full. It can have # guests, counting unused links for one person.}}",
   "@web.watchTogether.guests.limit": {
     "description": "Web Watch Party room, dialog where the host invites people who have no account: shown when no more links can be created. {count}: the limit.",
     "placeholders": {
@@ -204848,12 +204869,12 @@
   },
   "web.watchTogether.guests.link": "Guest link",
   "@web.watchTogether.guests.link": {
-    "description": "Web Watch Party room, dialog where the host invites people who have no account: label of the field showing the new one-time link.",
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: label of the field showing the new link.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.watchTogether.guests.list": "Guests and unused links",
+  "web.watchTogether.guests.list": "Guests and links",
   "@web.watchTogether.guests.list": {
     "description": "Web Watch Party room, dialog where the host invites people who have no account: heading of the list of guests and links.",
     "x-platforms": [
@@ -204863,6 +204884,32 @@
   "web.watchTogether.guests.loadFailed": "Couldn't load the guests",
   "@web.watchTogether.guests.loadFailed": {
     "description": "Web Watch Party room, dialog where the host invites people who have no account: error when the list could not be loaded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.onePerson": "One person",
+  "@web.watchTogether.guests.onePerson": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: choice of who can use the new link. Keep it short.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.onePersonHint": "The link works once.",
+  "@web.watchTogether.guests.onePersonHint": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: line under the choice “One person”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.openLink": "Link for anyone · expires {time}",
+  "@web.watchTogether.guests.openLink": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: row for a link that anyone who has it can use. {time}: formatted date and time.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -204881,7 +204928,7 @@
       "web"
     ]
   },
-  "web.watchTogether.guests.removeBody": "Their video stops and their link won't work again.",
+  "web.watchTogether.guests.removeBody": "Their video stops, and the link they used stops working for everyone.",
   "@web.watchTogether.guests.removeBody": {
     "description": "Web Watch Party room, dialog where the host invites people who have no account: text of the confirmation for removing a guest.",
     "x-platforms": [
@@ -204912,6 +204959,13 @@
       "web"
     ]
   },
+  "web.watchTogether.guests.replaces": "This replaces the link for anyone you made earlier. Guests who already joined stay.",
+  "@web.watchTogether.guests.replaces": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: note above the button that creates a link, when the party already has a link for anyone and the new one makes it stop working.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.watchTogether.guests.revoke": "Cancel link",
   "@web.watchTogether.guests.revoke": {
     "description": "Web Watch Party room, dialog where the host invites people who have no account: button that makes an unused link stop working.",
@@ -204933,7 +204987,7 @@
       "web"
     ]
   },
-  "web.watchTogether.guests.unused": "Unused link · expires {time}",
+  "web.watchTogether.guests.unused": "Unused link for one person · expires {time}",
   "@web.watchTogether.guests.unused": {
     "description": "Web Watch Party room, dialog where the host invites people who have no account: row for a link nobody used yet. {time}: formatted date and time.",
     "placeholders": {
@@ -204948,6 +205002,13 @@
   "web.watchTogether.guests.watching": "Watching",
   "@web.watchTogether.guests.watching": {
     "description": "Web Watch Party room, dialog where the host invites people who have no account: state of a guest who is watching the video.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.who": "Who can use the link",
+  "@web.watchTogether.guests.who": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: screen reader name of the choice between a link for one person and a link for anyone.",
     "x-platforms": [
       "web"
     ]
