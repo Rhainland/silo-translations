@@ -108942,7 +108942,7 @@
       "web"
     ]
   },
-  "web.admin.playback.partyGuests.enabledHelp": "A party's host can send links that let someone watch that party only. Guest streams count toward the host's limits.",
+  "web.admin.playback.partyGuests.enabledHelp": "A party's host can send links that let someone watch that party only. Guest streams count toward the host's limits. Once this is on, everyone can invite guests unless you turn that off for their access group or account. If Silo runs on more than one server, update them all first.",
   "@web.admin.playback.partyGuests.enabledHelp": {
     "description": "Admin playback settings, Watch Party guests group: help under the switch.",
     "x-platforms": [
@@ -178316,6 +178316,13 @@
   "web.partyGuest.invalid.body": "It may have expired or been used already. Ask the host for a new one.",
   "@web.partyGuest.invalid.body": {
     "description": "Web page where someone without an account joins and watches a Watch Party: text shown for a used, expired or wrong link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.invalid.return": "Return to your party",
+  "@web.partyGuest.invalid.return": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: button under the text for a used, expired or wrong link, for someone who is already a guest in another party in this browser. Opens that party again.",
     "x-platforms": [
       "web"
     ]
