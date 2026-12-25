@@ -46997,7 +46997,7 @@
       "android"
     ]
   },
-  "settingsManifest.watch_party.guest_control_policy.option.guest_play_pause": "Host and guests",
+  "settingsManifest.watch_party.guest_control_policy.option.guest_play_pause": "Host and members",
   "@settingsManifest.watch_party.guest_control_policy.option.guest_play_pause": {
     "description": "Choice \"guest_play_pause\" for the watch_party.guest_control_policy setting. From the server's settings manifest.",
     "x-platforms": [
