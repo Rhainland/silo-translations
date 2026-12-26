@@ -31653,6 +31653,13 @@
       "apple"
     ]
   },
+  "player.subtitles.imageSizeNote": "Image subtitles keep their own styling — only Size applies.",
+  "@player.subtitles.imageSizeNote": {
+    "description": "Android TV: player subtitles pane; note shown under the appearance controls when the selected subtitle is an image format (PGS, DVB). Size is the name of one of those controls.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "player.subtitles.imageStylingNote": "Image subtitles keep their own styling — only Position and Size apply.",
   "@player.subtitles.imageStylingNote": {
     "description": "Android TV: player subtitles pane; note shown under the appearance controls when the selected subtitle is an image format (PGS, DVB). Position and Size are the names of two of those controls.",
