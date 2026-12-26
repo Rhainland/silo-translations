@@ -104813,6 +104813,20 @@
       }
     }
   },
+  "web.admin.insights.wrapped.cardEpisodePlays": "Episode plays",
+  "@web.admin.insights.wrapped.cardEpisodePlays": {
+    "description": "Web admin Server Wrapped stat tile label under the total count of episode plays, including repeats, on the exported summary PNG.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.cardMoviePlays": "Movie plays",
+  "@web.admin.insights.wrapped.cardMoviePlays": {
+    "description": "Web admin Server Wrapped stat tile label under the total count of movie plays, including repeats, on the exported summary PNG.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.insights.wrapped.episodePlays": "{count, plural, one {# episode play} other {# episode plays}}",
   "@web.admin.insights.wrapped.episodePlays": {
     "description": "Web admin Server Wrapped count of recorded episode plays, with {count} as the number of plays.",
@@ -104824,6 +104838,32 @@
         "type": "int"
       }
     }
+  },
+  "web.admin.insights.wrapped.inviteDescription": "Revisit the year’s viewing activity across all profiles on this server.",
+  "@web.admin.insights.wrapped.inviteDescription": {
+    "description": "Web admin Server Wrapped seasonal invitation subtitle in Admin Insights describing the server-wide activity recap with no spoilers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.inviteTitle": "{year} Server Wrapped is here",
+  "@web.admin.insights.wrapped.inviteTitle": {
+    "description": "Web admin Server Wrapped seasonal invitation heading and reminder title in Admin Insights, where {year} is the preformatted Wrapped year.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.insights.wrapped.inviteWatch": "Watch Server Wrapped",
+  "@web.admin.insights.wrapped.inviteWatch": {
+    "description": "Web admin Server Wrapped primary button label that opens the seasonal server recap in Admin Insights.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.admin.insights.wrapped.mix": "Movie and episode plays",
   "@web.admin.insights.wrapped.mix": {
@@ -226990,6 +227030,27 @@
       }
     }
   },
+  "web.wrapped.cardDays": "Viewing days",
+  "@web.wrapped.cardDays": {
+    "description": "Web personal Silo Wrapped stat tile label under the count of active viewing days on the exported summary PNG.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.cardError": "Couldn’t create the summary image.",
+  "@web.wrapped.cardError": {
+    "description": "Web Silo Wrapped and Server Wrapped error shown when generating the shareable summary PNG fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.cardPrivacy": "Includes only the year and summary counts, with no profile names, titles, or viewing dates.",
+  "@web.wrapped.cardPrivacy": {
+    "description": "Web Silo Wrapped and Server Wrapped privacy note on the closing scene confirming that the exported PNG includes only the year and summary counts, with no profile names, titles, or viewing dates.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.wrapped.consecutive": "{count, plural, one {# consecutive day} other {# consecutive days}}",
   "@web.wrapped.consecutive": {
     "description": "Web personal Silo Wrapped count of consecutive viewing days in the longest streak, with {count} as the number of days.",
@@ -227105,6 +227166,46 @@
         "type": "String"
       }
     }
+  },
+  "web.wrapped.inviteDescription": "Revisit the movies, series, and moments that made your year.",
+  "@web.wrapped.inviteDescription": {
+    "description": "Web personal Silo Wrapped seasonal invitation subtitle on Home with no viewing spoilers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.inviteDismiss": "Hide Wrapped reminder until next year",
+  "@web.wrapped.inviteDismiss": {
+    "description": "Web Silo Wrapped accessible label for the button that hides the seasonal reminder until next year.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.inviteLater": "Maybe later",
+  "@web.wrapped.inviteLater": {
+    "description": "Web Silo Wrapped secondary button label that closes the seasonal invitation and keeps a small reminder.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.inviteTitle": "Your {year} Silo Wrapped is here",
+  "@web.wrapped.inviteTitle": {
+    "description": "Web personal Silo Wrapped seasonal invitation heading and reminder title on Home, where {year} is the preformatted Wrapped year.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.inviteWatch": "Watch my Wrapped",
+  "@web.wrapped.inviteWatch": {
+    "description": "Web personal Silo Wrapped primary button label that opens the seasonal recap.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.wrapped.latestTitle": "Latest title of the year",
   "@web.wrapped.latestTitle": {
@@ -227241,6 +227342,27 @@
   "web.wrapped.rhythm": "Your year, month by month",
   "@web.wrapped.rhythm": {
     "description": "Web, Silo Wrapped. Personal chart heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.saveCard": "Save PNG",
+  "@web.wrapped.saveCard": {
+    "description": "Web Silo Wrapped and Server Wrapped button label that saves the generated summary card as a PNG image.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.shareCard": "Share image",
+  "@web.wrapped.shareCard": {
+    "description": "Web Silo Wrapped and Server Wrapped button label that generates a summary PNG on the device and opens the system share sheet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.shareError": "Couldn’t share the summary image. Use Save PNG to download it.",
+  "@web.wrapped.shareError": {
+    "description": "Web Silo Wrapped and Server Wrapped error shown when system sharing fails, directing the viewer to use Save PNG.",
     "x-platforms": [
       "web"
     ]
