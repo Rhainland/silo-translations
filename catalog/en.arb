@@ -31653,9 +31653,9 @@
       "apple"
     ]
   },
-  "player.subtitles.imageSizeNote": "Image subtitles keep their own styling — only Size applies.",
+  "player.subtitles.imageSizeNote": "Image subtitles keep their own styling — only Size and Brightness apply.",
   "@player.subtitles.imageSizeNote": {
-    "description": "Android TV: player subtitles pane; note shown under the appearance controls when the selected subtitle is an image format (PGS, DVB). Size is the name of one of those controls.",
+    "description": "Android TV: player subtitles pane; note shown under the appearance controls when the selected subtitle is an image format (PGS, DVB). Size and Brightness are names of controls there.",
     "x-platforms": [
       "android"
     ]
@@ -31692,7 +31692,7 @@
   },
   "player.subtitles.move.down": "Move down",
   "@player.subtitles.move.down": {
-    "description": "Apple and Android apps. Screen reader label of the down arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that lowers them in subtitle settings.",
+    "description": "Apple and Android apps. Screen reader label of the down arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture.",
     "x-platforms": [
       "apple",
       "android"
@@ -31700,7 +31700,7 @@
   },
   "player.subtitles.move.height": "Height",
   "@player.subtitles.move.height": {
-    "description": "Apple and Android apps. Subtitle settings: label of the stepper that raises or lowers the subtitles.",
+    "description": "Apple and Android apps. Subtitle settings and the player's subtitle appearance controls: label of the control that raises or lowers the subtitles. On Android TV also the title of its picker.",
     "x-platforms": [
       "apple",
       "android"
@@ -31716,7 +31716,7 @@
   },
   "player.subtitles.move.horizontal": "Left and right",
   "@player.subtitles.move.horizontal": {
-    "description": "Apple and Android apps. Subtitle settings: label of the stepper that shifts the subtitles to the left or right.",
+    "description": "Apple and Android apps. Subtitle settings and the player's subtitle appearance controls: label of the control that shifts the subtitles to the left or right. On Android TV also the title of its picker.",
     "x-platforms": [
       "apple",
       "android"
@@ -31724,7 +31724,7 @@
   },
   "player.subtitles.move.left": "Move left",
   "@player.subtitles.move.left": {
-    "description": "Apple and Android apps. Screen reader label of the left arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that shifts them left in subtitle settings.",
+    "description": "Apple and Android apps. Screen reader label of the left arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture.",
     "x-platforms": [
       "apple",
       "android"
@@ -31740,7 +31740,7 @@
   },
   "player.subtitles.move.right": "Move right",
   "@player.subtitles.move.right": {
-    "description": "Apple and Android apps. Screen reader label of the right arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that shifts them right in subtitle settings.",
+    "description": "Apple and Android apps. Screen reader label of the right arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture.",
     "x-platforms": [
       "apple",
       "android"
@@ -31748,7 +31748,7 @@
   },
   "player.subtitles.move.row": "Position",
   "@player.subtitles.move.row": {
-    "description": "Apple and Android apps. Row in the player subtitle menu that opens the subtitle move mode, where the viewer moves the subtitle text on the picture. Its value is the current height and left/right shift. Also labels the position in subtitle settings.",
+    "description": "Apple and Android apps. Row in the player subtitle menu that opens the subtitle move mode, where the viewer moves the subtitle text on the picture. Its value is the current height and left/right shift.",
     "x-platforms": [
       "apple",
       "android"
@@ -31756,13 +31756,13 @@
   },
   "player.subtitles.move.sample": "Subtitles will appear here",
   "@player.subtitles.move.sample": {
-    "description": "Apple and Android apps. Sample line drawn on the picture in the subtitle move mode, where the viewer moves the subtitle text on the picture when no subtitle is showing at that moment.",
+    "description": "Apple and Android apps. Sample line drawn on the picture while the viewer is moving the subtitles, shown when no subtitle is on screen at that moment.",
     "x-platforms": [
       "apple",
       "android"
     ]
   },
-  "player.subtitles.move.saveFailed": "Couldn't save the subtitle position.",
+  "player.subtitles.move.saveFailed": "Couldn’t save the subtitle position.",
   "@player.subtitles.move.saveFailed": {
     "description": "Apple and Android apps. Error message when saving a new subtitle position fails; the subtitles return to the last saved place.",
     "x-platforms": [
@@ -31786,12 +31786,11 @@
       "android"
     ]
   },
-  "player.subtitles.move.unavailableOutput": "Can't move subtitles on this screen",
+  "player.subtitles.move.unavailableOutput": "Can’t move subtitles on this screen",
   "@player.subtitles.move.unavailableOutput": {
-    "description": "Apple and Android apps. Reason under the disabled Position row in the player subtitle menu: the screen or output now playing the video, such as AirPlay or picture in picture, draws the subtitles itself.",
+    "description": "Apple apps. Reason under the disabled Position row in the player subtitle menu: the screen or output now playing the video, such as AirPlay or picture in picture, draws the subtitles itself.",
     "x-platforms": [
-      "apple",
-      "android"
+      "apple"
     ]
   },
   "player.subtitles.move.unavailableTrack": "These subtitles have a fixed place",
@@ -31804,7 +31803,7 @@
   },
   "player.subtitles.move.up": "Move up",
   "@player.subtitles.move.up": {
-    "description": "Apple and Android apps. Screen reader label of the up arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that raises them in subtitle settings.",
+    "description": "Apple and Android apps. Screen reader label of the up arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture.",
     "x-platforms": [
       "apple",
       "android"
@@ -220586,12 +220585,12 @@
   },
   "web.subtitles.move.sample": "Subtitles will appear here",
   "@web.subtitles.move.sample": {
-    "description": "Web. Sample line drawn on the picture in the subtitle move mode, where the viewer moves the subtitle text on the picture when no subtitle is showing at that moment.",
+    "description": "Web. Sample line drawn on the picture while the viewer is moving the subtitles, shown when no subtitle is on screen at that moment.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.subtitles.move.saveFailed": "Couldn't save the subtitle position.",
+  "web.subtitles.move.saveFailed": "Couldn’t save the subtitle position.",
   "@web.subtitles.move.saveFailed": {
     "description": "Web. Error message when saving a new subtitle position fails; the subtitles return to the last saved place.",
     "x-platforms": [
@@ -220605,7 +220604,7 @@
       "web"
     ]
   },
-  "web.subtitles.move.unavailableOutput": "Can't move subtitles on this screen",
+  "web.subtitles.move.unavailableOutput": "Can’t move subtitles on this screen",
   "@web.subtitles.move.unavailableOutput": {
     "description": "Web. Reason under the disabled Position row in the player subtitle menu: the screen or output now playing the video, such as AirPlay or picture in picture, draws the subtitles itself.",
     "x-platforms": [
