@@ -31675,6 +31675,179 @@
       "apple"
     ]
   },
+  "player.subtitles.move.defaultPlace": "Normal place",
+  "@player.subtitles.move.defaultPlace": {
+    "description": "Apple and Android apps. Current subtitle position when the viewer has not moved the subtitles. Value of the Position row and in subtitle settings summaries.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.down": "Move down",
+  "@player.subtitles.move.down": {
+    "description": "Apple and Android apps. Screen reader label of the down arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that lowers them in subtitle settings.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.height": "Height",
+  "@player.subtitles.move.height": {
+    "description": "Apple and Android apps. Subtitle settings: label of the stepper that raises or lowers the subtitles.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.hint": "Drag the subtitles or use the arrows",
+  "@player.subtitles.move.hint": {
+    "description": "Apple and Android apps. Instruction in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, on touch and pointer devices.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.horizontal": "Left and right",
+  "@player.subtitles.move.horizontal": {
+    "description": "Apple and Android apps. Subtitle settings: label of the stepper that shifts the subtitles to the left or right.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.left": "Move left",
+  "@player.subtitles.move.left": {
+    "description": "Apple and Android apps. Screen reader label of the left arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that shifts them left in subtitle settings.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.reset": "Reset position",
+  "@player.subtitles.move.reset": {
+    "description": "Apple and Android apps. Button in the subtitle move mode, where the viewer moves the subtitle text on the picture, in the player subtitle menu and in subtitle settings that puts the subtitles back in their normal place.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.right": "Move right",
+  "@player.subtitles.move.right": {
+    "description": "Apple and Android apps. Screen reader label of the right arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that shifts them right in subtitle settings.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.row": "Position",
+  "@player.subtitles.move.row": {
+    "description": "Apple and Android apps. Row in the player subtitle menu that opens the subtitle move mode, where the viewer moves the subtitle text on the picture. Its value is the current height and left/right shift. Also labels the position in subtitle settings.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.sample": "Subtitles will appear here",
+  "@player.subtitles.move.sample": {
+    "description": "Apple and Android apps. Sample line drawn on the picture in the subtitle move mode, where the viewer moves the subtitle text on the picture when no subtitle is showing at that moment.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.saveFailed": "Couldn't save the subtitle position.",
+  "@player.subtitles.move.saveFailed": {
+    "description": "Apple and Android apps. Error message when saving a new subtitle position fails; the subtitles return to the last saved place.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.title": "Move subtitles",
+  "@player.subtitles.move.title": {
+    "description": "Apple and Android apps. Title of the subtitle move mode, where the viewer moves the subtitle text on the picture.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.tvHint": "Arrows move, Select when done",
+  "@player.subtitles.move.tvHint": {
+    "description": "Apple and Android apps. Instruction in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, on a TV remote: the arrow buttons move the text and the Select button finishes.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.unavailableOutput": "Can't move subtitles on this screen",
+  "@player.subtitles.move.unavailableOutput": {
+    "description": "Apple and Android apps. Reason under the disabled Position row in the player subtitle menu: the screen or output now playing the video, such as AirPlay or picture in picture, draws the subtitles itself.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.unavailableTrack": "These subtitles have a fixed place",
+  "@player.subtitles.move.unavailableTrack": {
+    "description": "Apple and Android apps. Reason under the disabled Position row in the player subtitle menu: the selected subtitle track, such as an image-based or burned-in one, cannot be moved.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.up": "Move up",
+  "@player.subtitles.move.up": {
+    "description": "Apple and Android apps. Screen reader label of the up arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that raises them in subtitle settings.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.valueHeight": "Height {height}",
+  "@player.subtitles.move.valueHeight": {
+    "description": "Apple and Android apps. Current subtitle position when the text is centered. Used as the value of the Position row in the player subtitle menu, in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, and in subtitle settings summaries. {height}: distance from the lowest place, 0 (lowest) to 100 (highest).",
+    "placeholders": {
+      "height": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.valueLeft": "Height {height}, left {steps}",
+  "@player.subtitles.move.valueLeft": {
+    "description": "Apple and Android apps. Current subtitle position when the text is shifted left. Used as the value of the Position row in the player subtitle menu, in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, and in subtitle settings summaries. {height}: distance from the lowest place, 0 (lowest) to 100 (highest); {steps}: how far left of the center, 1 to 20.",
+    "placeholders": {
+      "height": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.valueRight": "Height {height}, right {steps}",
+  "@player.subtitles.move.valueRight": {
+    "description": "Apple and Android apps. Current subtitle position when the text is shifted right. Used as the value of the Position row in the player subtitle menu, in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, and in subtitle settings summaries. {height}: distance from the lowest place, 0 (lowest) to 100 (highest); {steps}: how far right of the center, 1 to 20.",
+    "placeholders": {
+      "height": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "player.subtitles.onlyOnThisDevice": "Only on this device",
   "@player.subtitles.onlyOnThisDevice": {
     "description": "Apple iOS: switch on the Subtitle Appearance page of the iPhone and iPad player settings sheet that keeps the subtitle style on this device instead of saving it to the profile.",
@@ -220132,6 +220305,160 @@
     "placeholders": {
       "value": {
         "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.defaultPlace": "Normal place",
+  "@web.subtitles.move.defaultPlace": {
+    "description": "Web. Current subtitle position when the viewer has not moved the subtitles. Value of the Position row and in subtitle settings summaries.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.down": "Move down",
+  "@web.subtitles.move.down": {
+    "description": "Web. Screen reader label of the down arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that lowers them in subtitle settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.height": "Height",
+  "@web.subtitles.move.height": {
+    "description": "Web. Subtitle settings: label of the stepper that raises or lowers the subtitles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.hint": "Drag the subtitles or use the arrows",
+  "@web.subtitles.move.hint": {
+    "description": "Web. Instruction in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, on touch and pointer devices.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.horizontal": "Left and right",
+  "@web.subtitles.move.horizontal": {
+    "description": "Web. Subtitle settings: label of the stepper that shifts the subtitles to the left or right.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.left": "Move left",
+  "@web.subtitles.move.left": {
+    "description": "Web. Screen reader label of the left arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that shifts them left in subtitle settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.reset": "Reset position",
+  "@web.subtitles.move.reset": {
+    "description": "Web. Button in the subtitle move mode, where the viewer moves the subtitle text on the picture, in the player subtitle menu and in subtitle settings that puts the subtitles back in their normal place.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.right": "Move right",
+  "@web.subtitles.move.right": {
+    "description": "Web. Screen reader label of the right arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that shifts them right in subtitle settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.row": "Position",
+  "@web.subtitles.move.row": {
+    "description": "Web. Row in the player subtitle menu that opens the subtitle move mode, where the viewer moves the subtitle text on the picture. Its value is the current height and left/right shift. Also labels the position in subtitle settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.sample": "Subtitles will appear here",
+  "@web.subtitles.move.sample": {
+    "description": "Web. Sample line drawn on the picture in the subtitle move mode, where the viewer moves the subtitle text on the picture when no subtitle is showing at that moment.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.saveFailed": "Couldn't save the subtitle position.",
+  "@web.subtitles.move.saveFailed": {
+    "description": "Web. Error message when saving a new subtitle position fails; the subtitles return to the last saved place.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.title": "Move subtitles",
+  "@web.subtitles.move.title": {
+    "description": "Web. Title of the subtitle move mode, where the viewer moves the subtitle text on the picture.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.tvHint": "Arrows move, Select when done",
+  "@web.subtitles.move.tvHint": {
+    "description": "Web. Instruction in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, on a TV remote: the arrow buttons move the text and the Select button finishes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.unavailableOutput": "Can't move subtitles on this screen",
+  "@web.subtitles.move.unavailableOutput": {
+    "description": "Web. Reason under the disabled Position row in the player subtitle menu: the screen or output now playing the video, such as AirPlay or picture in picture, draws the subtitles itself.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.unavailableTrack": "These subtitles have a fixed place",
+  "@web.subtitles.move.unavailableTrack": {
+    "description": "Web. Reason under the disabled Position row in the player subtitle menu: the selected subtitle track, such as an image-based or burned-in one, cannot be moved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.up": "Move up",
+  "@web.subtitles.move.up": {
+    "description": "Web. Screen reader label of the up arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that raises them in subtitle settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.valueHeight": "Height {height}",
+  "@web.subtitles.move.valueHeight": {
+    "description": "Web. Current subtitle position when the text is centered. Used as the value of the Position row in the player subtitle menu, in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, and in subtitle settings summaries. {height}: distance from the lowest place, 0 (lowest) to 100 (highest).",
+    "placeholders": {
+      "height": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.valueLeft": "Height {height}, left {steps}",
+  "@web.subtitles.move.valueLeft": {
+    "description": "Web. Current subtitle position when the text is shifted left. Used as the value of the Position row in the player subtitle menu, in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, and in subtitle settings summaries. {height}: distance from the lowest place, 0 (lowest) to 100 (highest); {steps}: how far left of the center, 1 to 20.",
+    "placeholders": {
+      "height": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.valueRight": "Height {height}, right {steps}",
+  "@web.subtitles.move.valueRight": {
+    "description": "Web. Current subtitle position when the text is shifted right. Used as the value of the Position row in the player subtitle menu, in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, and in subtitle settings summaries. {height}: distance from the lowest place, 0 (lowest) to 100 (highest); {steps}: how far right of the center, 1 to 20.",
+    "placeholders": {
+      "height": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
       }
     },
     "x-platforms": [
