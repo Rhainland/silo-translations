@@ -73841,6 +73841,144 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.insights.wrapped.audience": {
+    "source": "36ab2d47c03d1cb9",
+    "value": "84595c0f2b8bc554",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.busiest": {
+    "source": "998a6e974ae6717c",
+    "value": "1e38ed57358a7607",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.busiestNote": {
+    "source": "80aab55973ee41f5",
+    "value": "98d46990e22f173f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.cardEpisodePlays": {
+    "source": "f28b74f1c8fc69e0",
+    "value": "f046a0c11a749dc8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.cardMoviePlays": {
+    "source": "de85d91df1cbd06e",
+    "value": "0a7586afef3797bd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.episodePlays": {
+    "source": "6b44079e37aa787e",
+    "value": "518afc00aa93e054",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.inviteDescription": {
+    "source": "72dd8b91d90a757b",
+    "value": "f04bd37ef1097ad6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.inviteTitle": {
+    "source": "c0e1e634f9834d0e",
+    "value": "3a4a7f0ebc670649",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.inviteWatch": {
+    "source": "dc121617cd20ac38",
+    "value": "ecd02910168c0c9d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.mix": {
+    "source": "f89e22dfa13b9a14",
+    "value": "54efdb22bee3cf2a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.mixNote": {
+    "source": "5eacd20f0592b92c",
+    "value": "eab25eb65a76d801",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.moviePlays": {
+    "source": "310bb5676d94f1d5",
+    "value": "e64b5f63f52037b1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.peak": {
+    "source": "e75722132dfd800f",
+    "value": "b1398802658aabd2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.peakCoverage": {
+    "source": "f4ae2679c67e3c21",
+    "value": "df58177b37fd025e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.peakStreams": {
+    "source": "0634b5e6eac55a11",
+    "value": "905861253ab8d332",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.people": {
+    "source": "3eb7df045df77c87",
+    "value": "90ec1f314a238953",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.profiles": {
+    "source": "58339fdcfa6beb4b",
+    "value": "6c8d9ace3634834a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.serverCoverage": {
+    "source": "354e87b05891e655",
+    "value": "9513d3e7538c4569",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.serverRhythm": {
+    "source": "9f0404403765177d",
+    "value": "1045eb7e98a582f4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.serverTime": {
+    "source": "d691acbacb772839",
+    "value": "5930d47b87750366",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.serverTitle": {
+    "source": "5661ba2ba2c78704",
+    "value": "10309a4252602471",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.topMovies": {
+    "source": "cb595d3e8afe96c6",
+    "value": "f6ab90586d98bbdd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.insights.wrapped.topShows": {
+    "source": "1ddb7c57b1da826c",
+    "value": "8372a44c811a7d1a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.issues.activity.reporter": {
     "source": "15244eb4c5b7dfa8",
     "value": "e26c18c9f5647cb9",
@@ -102383,6 +102521,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.tasks.task.cleanup_scan_runs.name": {
+    "source": "6753c2f1746c25bd",
+    "value": "cc467a08ee8d1810",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.tasks.task.cleanup_task_history.description": {
     "source": "55d0365cd0057f6b",
     "value": "27a9fdd1528e0590",
@@ -102408,8 +102552,8 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.tasks.task.database_maintenance.description": {
-    "source": "a7b6f1a710d62b77",
-    "value": "77a05fff10dbd4bc",
+    "source": "d82cf12cede7bdc2",
+    "value": "6c23adff999e04b7",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -162732,6 +162876,312 @@
   "web.watchTogether.voting.theHost": {
     "source": "f23d77be17e53c76",
     "value": "01874645d31d3ecd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.actor": {
+    "source": "66578a5fec1ca316",
+    "value": "4809f85a2381fa73",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.actorTitles": {
+    "source": "5ff5d830a8a93770",
+    "value": "53d369dbc5daa304",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.cardDays": {
+    "source": "7c0f3407229f9987",
+    "value": "5772459278d99fbd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.cardError": {
+    "source": "96cb57bf475addc6",
+    "value": "d5b78135239386c8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.cardPrivacy": {
+    "source": "c9b79003902d99e2",
+    "value": "3ab6d717c4f7631b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.consecutive": {
+    "source": "67b0b6593698258d",
+    "value": "e17532415fe6f630",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.coverage": {
+    "source": "8a8ac734fc2c1abd",
+    "value": "d8a1fe2fc36c490f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.days": {
+    "source": "a8a2858ac9378576",
+    "value": "7f65ec14f991a222",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.decade": {
+    "source": "4c6c4890adcbd3d2",
+    "value": "982193f6b8c4b3a5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.empty": {
+    "source": "e3e1974d67f778ca",
+    "value": "1e3bab5f054e2d1c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.episodeRun": {
+    "source": "e0cc81b4d40e899e",
+    "value": "e7194c5522887556",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.episodes": {
+    "source": "091da7a6365a1e3c",
+    "value": "879c84a2b07d6f96",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.error": {
+    "source": "32610368a229bca3",
+    "value": "481b822d6380f047",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.estimated": {
+    "source": "16513eeefd530b6d",
+    "value": "f623439bf9b71395",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.finale": {
+    "source": "d1275acace3bb5c4",
+    "value": "6e81d4c978676f9c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.first": {
+    "source": "1e32afc10532d010",
+    "value": "215814e7ce9994eb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.firstTitle": {
+    "source": "5d906912301d5959",
+    "value": "b4ecf2c5e0482a33",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.imported": {
+    "source": "a1dd4105ad0d2dca",
+    "value": "d43659a5f06b72dc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.inviteDescription": {
+    "source": "eaa487b2d346d50f",
+    "value": "20682c0f8d27018f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.inviteDismiss": {
+    "source": "6f6a608934fc70e1",
+    "value": "a41aac2250286a84",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.inviteLater": {
+    "source": "b968325ed26af2b4",
+    "value": "e3624c6c2d54defc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.inviteTitle": {
+    "source": "1795c4ebbcf796c7",
+    "value": "c634d8150215f971",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.inviteWatch": {
+    "source": "d16d508ac40ba36e",
+    "value": "c243f5ffc0f6757d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.latestTitle": {
+    "source": "9c40fd8074d03c0d",
+    "value": "26a0b8565b17f759",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.mix": {
+    "source": "8ad4d048912486d0",
+    "value": "c78743a88b45c56d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.mixNote": {
+    "source": "47952bf567ecb93f",
+    "value": "d54854f02bb62948",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.monthTotal": {
+    "source": "b72684252c618ea5",
+    "value": "8a01dfa972fa478d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.monthWinner": {
+    "source": "33e68bd32f47b2a1",
+    "value": "67b803a7afe708f2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.months": {
+    "source": "4966b8c859368eca",
+    "value": "fcd976eaad2d16a0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.movies": {
+    "source": "d8d1d576bb1add14",
+    "value": "3c865657e776fb68",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.next": {
+    "source": "23304a8d1c90212f",
+    "value": "55a6c16fa9a1db2c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.origins": {
+    "source": "957fd9bb2aa397d7",
+    "value": "1da9f02c1bb13844",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.peakDay": {
+    "source": "4de968bad83123ca",
+    "value": "f5bbcbe2017f456a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.peakMonth": {
+    "source": "00254bcb50596b5d",
+    "value": "97e6894df159fedc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.previous": {
+    "source": "950b0187fea957f2",
+    "value": "acb56f96058c3415",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.replay": {
+    "source": "2e890b54394e67e5",
+    "value": "bd61b6aad23c9592",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.rewatch": {
+    "source": "4ac298b87c421f18",
+    "value": "66aa6d8d309c94c3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.rhythm": {
+    "source": "afa41e36d01b46a5",
+    "value": "c8aaa6522b2f5948",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.saveCard": {
+    "source": "88050e94a8eb0050",
+    "value": "c6401d9b111ac893",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.shareCard": {
+    "source": "8a43aa063a4a8b14",
+    "value": "cc3a0644b35be3d5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.shareError": {
+    "source": "872e3be7699481ad",
+    "value": "10a4c0ba65c9cc62",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.step": {
+    "source": "84672a1124926787",
+    "value": "e71d5820afaf6562",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.streak": {
+    "source": "ad970c33d9534c45",
+    "value": "cdf06568a1cc5365",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.taste": {
+    "source": "2e5d6d9ffb5a88e2",
+    "value": "3fad6d3fcad3bf2d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.time": {
+    "source": "bb8e25e5e4aa2534",
+    "value": "e8c0da2e3c1fb0a2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.title": {
+    "source": "85c9e5838f9038db",
+    "value": "2b21f41f3ab239ab",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.topMovies": {
+    "source": "8943c99d7d23b5cf",
+    "value": "19fdbd6deba8d9fc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.topShows": {
+    "source": "b062e329cd5c5ebd",
+    "value": "0159b3cfb1a4a56b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.usualHour": {
+    "source": "d1b1dab64d0a13cb",
+    "value": "ece8d82c19bf039c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.watches": {
+    "source": "5d7b06e5f4e5fa45",
+    "value": "5f53044407d38302",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.year": {
+    "source": "a35a4f68a20c69d7",
+    "value": "14e1ed88ff52fdf7",
     "by": "opus",
     "model": "claude-opus-5-5"
   }
