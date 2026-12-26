@@ -220395,13 +220395,6 @@
       "web"
     ]
   },
-  "web.subtitles.move.tvHint": "Arrows move, Select when done",
-  "@web.subtitles.move.tvHint": {
-    "description": "Web. Instruction in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, on a TV remote: the arrow buttons move the text and the Select button finishes.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.subtitles.move.unavailableOutput": "Can't move subtitles on this screen",
   "@web.subtitles.move.unavailableOutput": {
     "description": "Web. Reason under the disabled Position row in the player subtitle menu: the screen or output now playing the video, such as AirPlay or picture in picture, draws the subtitles itself.",
