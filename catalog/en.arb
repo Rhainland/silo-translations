@@ -25866,7 +25866,7 @@
   },
   "phonePin.description": "{device} opens this profile when you enter its PIN.",
   "@phonePin.description": {
-    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): text under the title on the phone's keypad screen. {device}: the TV's name, such as Living room TV.",
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): text under the title on the phone's keypad screen. {device}: the TV's name, such as Living room TV. \"Its\" is the profile's PIN, not the TV's.",
     "placeholders": {
       "device": {
         "type": "String"
