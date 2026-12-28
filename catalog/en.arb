@@ -25850,7 +25850,7 @@
   },
   "phonePin.card.title": "Unlock {profile} on {device}?",
   "@phonePin.card.title": {
-    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): title of the phone's card about a TV nearby. {profile}: the profile's name. {device}: the TV's name, such as Living room TV.",
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): title of the phone's card about a TV nearby. {device}: the TV's name, such as Living room TV. {profile}: the profile's name.",
     "placeholders": {
       "device": {
         "type": "String"
