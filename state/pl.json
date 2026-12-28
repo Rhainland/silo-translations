@@ -30072,26 +30072,38 @@
     "model": "claude-opus-5-5"
   },
   "settings.playback.virtualChannels.help": {
-    "source": "362522cecbfc69a7",
-    "value": "52e8a4be17d70da1",
+    "source": "722db0f9a9b6de16",
+    "value": "33ac383a5dd7e6c9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.playback.virtualChannels.logoHdrBrightness": {
+    "source": "3106698e2f8194a3",
+    "value": "6974e1e330aded8f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.playback.virtualChannels.logoHdrBrightnessHelp": {
+    "source": "4d61928407868a1f",
+    "value": "065c7dec9e8e5f6b",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "settings.playback.virtualChannels.matchDynamicRange": {
-    "source": "eb216dd35e0d99fb",
+    "source": "9da916fa199563a0",
     "value": "11decca40b6ea0d3",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "settings.playback.virtualChannels.matchFrameRate": {
-    "source": "fcb5a9e6ffb588eb",
+    "source": "750340fa2add7298",
     "value": "955f177473555268",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "settings.playback.virtualChannels.section": {
-    "source": "94b32907c12a4225",
-    "value": "800a10bef78bfd0e",
+    "source": "e808bb99b1ac2587",
+    "value": "eadaf24e30bf426b",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -42110,6 +42122,12 @@
   "tv.player.startFailed.nextProgram": {
     "source": "805065d57a7f453f",
     "value": "e69cfe65a072f5cd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.startFailed.only4K": {
+    "source": "35b736b773647805",
+    "value": "9cc4810f6afe4275",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -60407,6 +60425,24 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.common.setupBanner.action": {
+    "source": "3c7dfddd771aaf42",
+    "value": "67071d2977560ff5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.common.setupBanner.description": {
+    "source": "ff7e5a8674f51178",
+    "value": "852bb5c382147273",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.common.setupBanner.title": {
+    "source": "bf73025dcb93ed78",
+    "value": "3f1b9746f20ed5c7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.common.subtitleAppearanceDialog.createsOverride": {
     "source": "fe9ff39761577fae",
     "value": "51008e01806b88f5",
@@ -73879,7 +73915,7 @@
   },
   "web.admin.insights.wrapped.inviteDescription": {
     "source": "72dd8b91d90a757b",
-    "value": "c6bb42e8eddbcd6d",
+    "value": "c0b5dba1a2d11b24",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -84743,6 +84779,36 @@
     "by": "opus",
     "model": "gemini-4-neon"
   },
+  "web.admin.settings.ai.companionModel.description": {
+    "source": "243a1ca1b483c233",
+    "value": "f86c944c7d04099c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.ai.companionModel.shared": {
+    "source": "af54aabc2a50af36",
+    "value": "e50b1986ea08dd61",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.ai.companionModel.test": {
+    "source": "256bb063a3f24edc",
+    "value": "d8cbfd35be80aee6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.ai.companionModel.testing": {
+    "source": "0365d59ecaaad0b0",
+    "value": "7c5baaad4b86a4d0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.ai.companionModel.title": {
+    "source": "9bba45c17d1172d6",
+    "value": "acaa0c5ceeff6205",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.settings.ai.embeddingProvider.connect": {
     "source": "4ec048df51452595",
     "value": "b8b0cc45f9e45d0d",
@@ -95159,6 +95225,18 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.settings.requests.system.importExisting": {
+    "source": "26631b188ed032ce",
+    "value": "f4ce5491551f2891",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.requests.system.importExistingHelp": {
+    "source": "5b810cdca9f64e3a",
+    "value": "9ec248b8504c4295",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.settings.requests.system.label": {
     "source": "82614829cd00839a",
     "value": "9e486bb180be038e",
@@ -102696,8 +102774,8 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.tasks.task.reconcile_requests.description": {
-    "source": "38791a606eb83a3b",
-    "value": "c1509a7cdc10712a",
+    "source": "51bc10783a7ee521",
+    "value": "fe00a23c7aa94339",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -102768,8 +102846,8 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.tasks.task.refresh_request_downloads.description": {
-    "source": "39bc9189212d8972",
-    "value": "5c71f97a58985497",
+    "source": "8953b46303938149",
+    "value": "dc7ff29cbd9fd103",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -105869,6 +105947,48 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.tv.builder.versions.any": {
+    "source": "70368aa31d8ac927",
+    "value": "3b80e3b6edd5ab42",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.tv.builder.versions.anyHelp": {
+    "source": "94f0f1ca4dfe9c62",
+    "value": "a122a5356a4e1f2e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.tv.builder.versions.has4k": {
+    "source": "674bd69702861360",
+    "value": "8ac37ed905ac5267",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.tv.builder.versions.has4kHelp": {
+    "source": "4eb88761e745a90b",
+    "value": "10d05499bddf53bb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.tv.builder.versions.skip4k": {
+    "source": "9c33ee2b50838e85",
+    "value": "64dae690c92b81a3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.tv.builder.versions.skip4kHelp": {
+    "source": "dce0dab0078b2c23",
+    "value": "9a8b15f023c15ac6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.tv.builder.versions.title": {
+    "source": "211f51483fa34799",
+    "value": "4a05e58bae33991f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.tv.builder.what.filters": {
     "source": "7de8cc243cdb5ec5",
     "value": "73373981642c067e",
@@ -108476,6 +108596,18 @@
   "web.admin.tv.live.activity.reasonValue": {
     "source": "ba71fe98df88681b",
     "value": "228959acecadf2e1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.tv.live.activity.startBuffer": {
+    "source": "6a7ad208b19425e3",
+    "value": "6933f55a2ce4a6ab",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.tv.live.activity.startup": {
+    "source": "601759c67c4622b2",
+    "value": "12a71901610bc3df",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -141443,6 +141575,18 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.player.info.diskBuffer": {
+    "source": "d42c3f344ab57072",
+    "value": "3106146d03821e26",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.player.info.diskBufferValue": {
+    "source": "2e355cac26c59b1c",
+    "value": "4ce0be2f2c71fd49",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.player.info.droppedFrames": {
     "source": "197a53468603f77c",
     "value": "3542bcc00bfb6821",
@@ -152681,6 +152825,24 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.settings.playback.browser.diskBufferDescription": {
+    "source": "f333ad5fd2752d18",
+    "value": "4face6d6c0e05c0e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.playback.browser.diskBufferLabel": {
+    "source": "c93e3e917a967165",
+    "value": "3106146d03821e26",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.settings.playback.browser.diskBufferOff": {
+    "source": "7e201e8efc38d2e1",
+    "value": "f2520a2624842deb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.settings.playback.browser.title": {
     "source": "c1ebc76accbb866f",
     "value": "ae69132f879ca680",
@@ -156281,6 +156443,192 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.setup.ai.descriptionsDescription": {
+    "source": "790a1c302637dbed",
+    "value": "9135699a7b43fccc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.finishAnyway": {
+    "source": "51ab5e8ecc9cb674",
+    "value": "2b44cbb6cfe79174",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.lede": {
+    "source": "f9a12b2943cac6d6",
+    "value": "51d72847c14d822b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.modelRequired": {
+    "source": "a44f67301a3046a9",
+    "value": "37cbb6718cf86dff",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.modelsTitle": {
+    "source": "ec93094ab4638616",
+    "value": "2c50aed4e1ac8f01",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.providerNone": {
+    "source": "c2bb694cbf96bf98",
+    "value": "e7cdb238209ff261",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.providerTitle": {
+    "source": "12c37ea53de2e762",
+    "value": "166424ed48f1be0e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.recommendationsDescription": {
+    "source": "075ec3ed4cff232e",
+    "value": "c28e6625e61b3429",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.removeProvider": {
+    "source": "4b1531f161d952c7",
+    "value": "13b090212fd320d5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.restartNote": {
+    "source": "00316363e7b8b55d",
+    "value": "1035370c354c97cf",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.restartingBody": {
+    "source": "54643d29cd3ae107",
+    "value": "f523616bb9f9d245",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.restartingTitle": {
+    "source": "45155a4e04f7072c",
+    "value": "3f6557ab6f7a3e6e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ai.title": {
+    "source": "17c2065ce6e057a8",
+    "value": "b50352256348a4a7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.addressHint": {
+    "source": "6af946f15ea3fe88",
+    "value": "ae367b363b708201",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.addressInvalid": {
+    "source": "c32fe7da52722aff",
+    "value": "be0cb10088aa0c0c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.addressLabel": {
+    "source": "330ab9c1c41bbce5",
+    "value": "fc78b0646ca4f2e8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.addressUse": {
+    "source": "f3b033acd1752b47",
+    "value": "9cf884665097baad",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.finish": {
+    "source": "a6a0aa20af38b5fc",
+    "value": "67071d2977560ff5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.jellyfinDescription": {
+    "source": "1c5236be4f7f4727",
+    "value": "ceb71d43be8f664b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.lede": {
+    "source": "78f9515cabdaf0b0",
+    "value": "ca54d0549519538c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.loadFailed": {
+    "source": "1f753ef096b8001d",
+    "value": "a8db59f8ceb22b15",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.onlineDescription": {
+    "source": "8a7f5e1ff6238182",
+    "value": "ab03ee2db91581e0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.onlineLabel": {
+    "source": "e03a16aca0f5f2b7",
+    "value": "41a09d8f85189715",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.pushAllow": {
+    "source": "64e03ca2ce372209",
+    "value": "eca935d8029fd06c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.pushDeny": {
+    "source": "15638e3ddbad8441",
+    "value": "fb61d12903ff9525",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.pushDescription": {
+    "source": "6403a1496763d1a0",
+    "value": "856e4cdfdb6ad433",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.pushRequired": {
+    "source": "e7438e397883ffbf",
+    "value": "5b910f24d06d2816",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.pushTitle": {
+    "source": "ba48752a9083f87c",
+    "value": "341ed555ded4fea4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.reload": {
+    "source": "ff20e230a5c7a718",
+    "value": "c258f8c16018052f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.saveFailed": {
+    "source": "7290f4d815feef3f",
+    "value": "25649ce86cb750cb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.choices.title": {
+    "source": "43d493b6ce809892",
+    "value": "cd42eea6a6532613",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.setup.connect.addressDescription": {
     "source": "0542377e269ac237",
     "value": "9e7a917ebbcd59eb",
@@ -156731,6 +157079,180 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.setup.media.addFailed": {
+    "source": "c3f52c4e0850f473",
+    "value": "890d061f78cbb24c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.addFolders": {
+    "source": "0c82b9b54c308ec7",
+    "value": "04402d8a9b9cb6ca",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.adding": {
+    "source": "11a6f7224e3e1502",
+    "value": "66a7c701b301b160",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.checkAgain": {
+    "source": "bf786295e4ec5755",
+    "value": "35eae2fbe3d6a8c2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.emptyBody": {
+    "source": "c79198f1d96a19b5",
+    "value": "6eadda248f14f559",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.emptyTitle": {
+    "source": "3e90d1146b81875a",
+    "value": "61e9045189b7d529",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.folderUnreadable": {
+    "source": "80a0b4dd555c3003",
+    "value": "88e18467a187018c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.foldersHint": {
+    "source": "3cc81a0ebf138e22",
+    "value": "e65899174a10b125",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.language": {
+    "source": "a446c239b41397a3",
+    "value": "b304f190ce5c11bf",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.languageHint": {
+    "source": "1c12b5c3005af91a",
+    "value": "dcfa2e72423e0e98",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.later": {
+    "source": "2559cec4bfb1d79c",
+    "value": "23002b46c2fd7c12",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.librariesFailed": {
+    "source": "0b729665abebe009",
+    "value": "875c10fe5eee1654",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.librariesLede": {
+    "source": "b56e4a267c924115",
+    "value": "3cd52064ba035f83",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.loadFailed": {
+    "source": "2ddeb8b058d6e162",
+    "value": "00e215d3ca51bbab",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.metadataMissing": {
+    "source": "ab0160d4f45484b0",
+    "value": "e6a71bc69d8b8dbe",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.missingBody": {
+    "source": "4ed52728bb7010c1",
+    "value": "6e322eb33979f3f6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.missingTitle": {
+    "source": "f94241807c9121bb",
+    "value": "b16ba1e18e141ab1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.overlaps": {
+    "source": "cb53454140070016",
+    "value": "19ac53d0d593ebcd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.restart": {
+    "source": "69e0d726f909ba5f",
+    "value": "a0940dac1cdf637d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.storageLocal": {
+    "source": "ef480aaea734efe4",
+    "value": "63a029ee69c8310c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.storageRestartBody": {
+    "source": "cf5f4ea8e7717ea7",
+    "value": "03444ab9193dfc21",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.storageRestartTitle": {
+    "source": "5b54160c239b58b7",
+    "value": "5e7c8752397d98d2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.storageS3": {
+    "source": "cce3dd90b3e9050b",
+    "value": "333239ff1e9111ee",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.storageUnknown": {
+    "source": "52a739e27682ca50",
+    "value": "964e0fee6baf2936",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.title": {
+    "source": "20f7fc63eefedfc8",
+    "value": "ecde1913179e71eb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.typeRequired": {
+    "source": "18691bd9aac10398",
+    "value": "6c20650e4fb441e2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.unreadableBody": {
+    "source": "584450672f0bf714",
+    "value": "c5849fa47ee17e1e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.unreadableTitle": {
+    "source": "ca5977d95a2f4584",
+    "value": "2446a3290a7381ac",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.media.useRoot": {
+    "source": "479981094462d189",
+    "value": "bd60623a9b981f1e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.setup.playback.allow4kDescription": {
     "source": "a06e792df1a280bb",
     "value": "317ff16ee76b4c89",
@@ -156893,6 +157415,36 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.setup.progress.account": {
+    "source": "2c5b7a2914ce94d6",
+    "value": "df8525011f618f54",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.progress.ai": {
+    "source": "84397f64d64c1919",
+    "value": "11fb682be0a0233d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.progress.choices": {
+    "source": "1e7a8cd717b3f01f",
+    "value": "d86ff26305294dbd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.progress.label": {
+    "source": "3d5545d513f96756",
+    "value": "905deb384d535f38",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.progress.media": {
+    "source": "a1ea5edbd649d655",
+    "value": "33f67dcf8b1d06ae",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.setup.rail.account": {
     "source": "b6ecd302d6834a28",
     "value": "df8525011f618f54",
@@ -156950,6 +157502,306 @@
   "web.setup.rail.subtitles": {
     "source": "b3b663ad9a7fb664",
     "value": "d0998a37e6292f1d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.addLibrary": {
+    "source": "df4b82abc5844917",
+    "value": "bffccaae096e8d4f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.addressAway": {
+    "source": "ce62c7b3cfff59be",
+    "value": "69ad2e5e7b1cc611",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.addressHome": {
+    "source": "296c8af95aaa7800",
+    "value": "2d0231d02f997cb2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.copied": {
+    "source": "cc0657d66958da68",
+    "value": "c57c813fd4a85e0c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.copyAddress": {
+    "source": "842b1a3629904e95",
+    "value": "689d1d8813d0d16f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.deviceBody": {
+    "source": "2558b02fa7777e25",
+    "value": "12295f25fe930ad8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.deviceBodyBoth": {
+    "source": "751da457372466ff",
+    "value": "30bad48a7c5e6386",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.deviceLocalhost": {
+    "source": "bc76e8995d9c3c2d",
+    "value": "5f03a7cacc23eab8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.deviceTitle": {
+    "source": "30565d6d3ded45fb",
+    "value": "cc37ebc63887793f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.goHome": {
+    "source": "65b656224473f0d9",
+    "value": "8a89aa3dc3425f51",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.ledeArriving": {
+    "source": "71ff4b773919e90a",
+    "value": "1d9e8c1ac084b4cf",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.ledeDone": {
+    "source": "2d77688af40a2b12",
+    "value": "9f52f5a27899ca85",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.ledeNoLibraries": {
+    "source": "70df8350739c0866",
+    "value": "c44a819fa5565cd8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.ledeNothingFound": {
+    "source": "36d351a093e6bf60",
+    "value": "e32b20fe43a033ab",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.ledeScanning": {
+    "source": "382b91675a7ce5c4",
+    "value": "38827a7888f6294c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.librariesTitle": {
+    "source": "84044655a4a5c34c",
+    "value": "d74eebfb8d1e9b59",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.looking": {
+    "source": "d08c50340b3f43b1",
+    "value": "dfb3ad0bb560ff57",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextDownloads": {
+    "source": "e331209bf8e6737a",
+    "value": "ac04a9706e77f13d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextDownloadsDetail": {
+    "source": "69c1248af930e236",
+    "value": "b074ae0cdfa21f3e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextGraphics": {
+    "source": "7c860701ea8ddec2",
+    "value": "82e9e94c0f58ab29",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextGraphicsDetail": {
+    "source": "dddefda75fbc4d2f",
+    "value": "bba451bbcba43281",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextHistory": {
+    "source": "7e5ef0940d9edba8",
+    "value": "054a38ea7c6b6e79",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextHistoryDetail": {
+    "source": "bed037ee0af4427e",
+    "value": "5681987b1daee8c5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextInvite": {
+    "source": "424aa23fe2c2490a",
+    "value": "7fed8ed1f2936b57",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextInviteDetail": {
+    "source": "d32366decdf5aa22",
+    "value": "480b98a10cae28c2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextNotifications": {
+    "source": "daed3ceb22115f37",
+    "value": "1c5f223e910961de",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextNotificationsDetail": {
+    "source": "d5ef853f25b154ab",
+    "value": "0be12fd82433bb09",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextRemote": {
+    "source": "313bedb45738587b",
+    "value": "59cb5d2a915668de",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextRemoteDetail": {
+    "source": "79976d89e1c49083",
+    "value": "395221ec33f37678",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextSubtitles": {
+    "source": "c1e7594943a75227",
+    "value": "5a71e3e6ecf27b44",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextSubtitlesDetail": {
+    "source": "23bc6c1c17ed2ea6",
+    "value": "12c75982fd537b51",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.nextTitle": {
+    "source": "8eb6bdca670d4592",
+    "value": "322ecc52ddb41ac6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.scanDone": {
+    "source": "7375f7c9dbeac41c",
+    "value": "e0e8a496947fdc80",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.scanNone": {
+    "source": "5fa961c0c3fa977d",
+    "value": "5c1888eac228c4d6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.scanNow": {
+    "source": "a0586aa9237f96f4",
+    "value": "a6cbaa467258e9df",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.scanPercent": {
+    "source": "eedd52c05510699f",
+    "value": "d93aa4bd4354da4c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.scanQueued": {
+    "source": "07daa5a40e4a5cad",
+    "value": "56db9278cb1dd253",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.scanRunning": {
+    "source": "4148356cf49dacec",
+    "value": "9f3bafed8e0879bd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.ready.watch": {
+    "source": "b9a4150af6da7791",
+    "value": "9f5660353c218322",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.s3.body": {
+    "source": "c7018df572f3ee1e",
+    "value": "44c694c28823171f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.s3.bucketHint": {
+    "source": "2e8697139bf419e8",
+    "value": "0ebaa7663f53c016",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.s3.endpointHint": {
+    "source": "f5154f6a7498709b",
+    "value": "cbee22dc74c67727",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.s3.folderHint": {
+    "source": "dc3ead2cf5872fb1",
+    "value": "3e2630ec3a727662",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.s3.keysRequired": {
+    "source": "388968f09d068a3e",
+    "value": "ae2acb5fc134d5d1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.s3.more": {
+    "source": "c35304459baacc80",
+    "value": "fb8843ba814b2e2b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.s3.privateBucket": {
+    "source": "e5b710bb15946ef9",
+    "value": "0a8f897b386031b0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.s3.privateBucketHint": {
+    "source": "3ad48993527a2139",
+    "value": "4d752e41d8d5df98",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.s3.privateFailed": {
+    "source": "40cbd56190c70c0a",
+    "value": "60531f148b5a677e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.s3.submit": {
+    "source": "1ba1e6b34b1e9063",
+    "value": "2f6076b7b324ff3a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.setup.s3.title": {
+    "source": "ae7a2ac98228589f",
+    "value": "e5923b26e7de4e56",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -160499,6 +161351,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.tv.player.startFailed.only4K": {
+    "source": "5eda3c44a6781984",
+    "value": "ee49f0e3fdff636b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.tv.player.startFailed.retrying": {
     "source": "57e186e1ead74a56",
     "value": "10f9e5cdc5f20357",
@@ -162882,14 +163740,14 @@
     "model": "claude-opus-5-5"
   },
   "web.wrapped.actor": {
-    "source": "66578a5fec1ca316",
-    "value": "c39aaadda5d1a7c7",
+    "source": "aafb6c085f608add",
+    "value": "95087bda4bec50d1",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "web.wrapped.actorTitles": {
-    "source": "5ff5d830a8a93770",
-    "value": "bd9c887484527a23",
+    "source": "d3b7b17e06202fb8",
+    "value": "193c77ee422ec7b6",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -162983,6 +163841,60 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.wrapped.habits.heading": {
+    "source": "7be522b219071ace",
+    "value": "e23add414071221e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.habits.premiere.label": {
+    "source": "a222bf6ac171a429",
+    "value": "5791c1f96559ebce",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.habits.premiere.line": {
+    "source": "cce3837c043e0a6a",
+    "value": "cd10661ee8851d40",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.habits.sampler.label": {
+    "source": "d21004a9dd2dc4d5",
+    "value": "18a85e17323991b9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.habits.sampler.line": {
+    "source": "f88a1550eba8142b",
+    "value": "43235c5dc4ecc3fb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.habits.season.label": {
+    "source": "11be5f6917e420af",
+    "value": "6ae0c4bb1c944f7f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.habits.season.line": {
+    "source": "8aac7b18fde8aaff",
+    "value": "dba5e65faaf9d754",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.habits.weekday.label": {
+    "source": "7c050844acc428b9",
+    "value": "43f17d9acab9132b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.habits.weekday.line": {
+    "source": "4620106f3646cd5a",
+    "value": "a7dd917d936ffb14",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.wrapped.imported": {
     "source": "a1dd4105ad0d2dca",
     "value": "07a7e9a5361261c7",
@@ -162990,14 +163902,8 @@
     "model": "claude-opus-5-5"
   },
   "web.wrapped.inviteDescription": {
-    "source": "eaa487b2d346d50f",
-    "value": "9cc33d83ab24ecb9",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
-  "web.wrapped.inviteDismiss": {
-    "source": "6f6a608934fc70e1",
-    "value": "29212ef69216a85c",
+    "source": "fff29ffaf215b945",
+    "value": "846cd518a821fda7",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -163136,6 +164042,210 @@
   "web.wrapped.streak": {
     "source": "ad970c33d9534c45",
     "value": "74e40da7a665156d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.streakTitle": {
+    "source": "342527ed80f86b66",
+    "value": "584f37cbfe5f0329",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.binger.name": {
+    "source": "a21b4115ddad9a5c",
+    "value": "fe22e0758b084cc7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.binger.proof": {
+    "source": "2a6d953fc4c3f348",
+    "value": "2d18f4bd19abdf1a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.binger.tease": {
+    "source": "063a2344a7f5bfeb",
+    "value": "7e7204c83e515224",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.card": {
+    "source": "a07286b72e97d671",
+    "value": "152acd20ba1e1fff",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.cardPrivacy": {
+    "source": "e2ca54f5a7ad0e13",
+    "value": "f454fb09dd7e3818",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.cinephile.name": {
+    "source": "8b7aa5882c085432",
+    "value": "998a6aa7f45d914f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.cinephile.proof": {
+    "source": "cc09bccf992e0b6c",
+    "value": "8c8cc45aa5c9aec4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.cinephile.tease": {
+    "source": "f2ed75fbd6e2358f",
+    "value": "34f766f5ec59414d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.explorer.name": {
+    "source": "4e7d762ed815dd0d",
+    "value": "69f717c74cb2edc7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.explorer.proof": {
+    "source": "d56c39ea8797e6cd",
+    "value": "82610b5622370548",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.explorer.tease": {
+    "source": "6cc853a71b969e6e",
+    "value": "01ad111d9991470e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.heading": {
+    "source": "067241223532ef86",
+    "value": "650777483a10c5a1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.loyalist.name": {
+    "source": "144a7ed442e5e613",
+    "value": "4547cc04257b3d1a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.loyalist.proof": {
+    "source": "765112f2d460c144",
+    "value": "54a05eb6759f5659",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.loyalist.tease": {
+    "source": "6eedbdf15f5f979c",
+    "value": "7427e2fb514b85f6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.oldSoul.name": {
+    "source": "a5a0e1bbf185c059",
+    "value": "6cb1789d2542d0ec",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.oldSoul.proof": {
+    "source": "4899f911372a7fa6",
+    "value": "4f38b7785cf4ac89",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.oldSoul.tease": {
+    "source": "2c15a56c76c04891",
+    "value": "a1e7ba4cfb7a50f6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.premiere.name": {
+    "source": "d7d073d2c9baa8c3",
+    "value": "7017513a3f7a204b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.premiere.proof": {
+    "source": "634bdeebe0dd0f19",
+    "value": "28b302aeb1a67dc4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.premiere.tease": {
+    "source": "74b3d6689cdbb779",
+    "value": "4d55b34d34f28d9c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.rewatcher.name": {
+    "source": "934b613c600ee737",
+    "value": "9926e10d0ddc1697",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.rewatcher.proof": {
+    "source": "dd2017b3a4758b48",
+    "value": "560b5a5dece81394",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.rewatcher.tease": {
+    "source": "0f4ac27eb7883829",
+    "value": "23b2888f809f093a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.ritual.name": {
+    "source": "8c7004635f190bca",
+    "value": "9420564822a8c90a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.ritual.proof": {
+    "source": "52c73512dcbc2ff4",
+    "value": "4003fdb493d31679",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.ritual.tease": {
+    "source": "ca909aa74686c055",
+    "value": "95bd7a08427e638e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.sampler.name": {
+    "source": "1c2ccb870b7fd2cd",
+    "value": "df6e3736ac8aa967",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.sampler.proof": {
+    "source": "69f2f6ff3dca89e0",
+    "value": "b1f5a7d7b3a11c75",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.sampler.tease": {
+    "source": "576f6162ac139b64",
+    "value": "b732e4dee943ee6d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.season.name": {
+    "source": "5a3ee7c4878c12bf",
+    "value": "dd8f560fd08915ed",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.season.proof": {
+    "source": "9c7488bfc47b0da3",
+    "value": "44120182b3a712aa",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.wrapped.style.season.tease": {
+    "source": "1083af3df8342f74",
+    "value": "1956f07188bfdc9a",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
