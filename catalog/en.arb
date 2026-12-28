@@ -166663,13 +166663,6 @@
       "web"
     ]
   },
-  "web.auth.unlock.descriptionUnknown": "Your TV opens this profile when you enter its PIN.",
-  "@web.auth.unlock.descriptionUnknown": {
-    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): text under the title, above the PIN field, when the TV sent no name.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.auth.unlock.documentTitle": "Unlock a profile",
   "@web.auth.unlock.documentTitle": {
     "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): browser tab title, and the card's title while no profile is known or the code can't be used any more.",
