@@ -31308,7 +31308,7 @@
       "android"
     ]
   },
-  "player.subtitles.builtInStylingNote": "Subtitles with their own built-in styling and image-based subtitles keep their original appearance.",
+  "player.subtitles.builtInStylingNote": "Subtitles with their own built-in styling keep their original appearance; image-based subtitles keep their authored fonts and colors but follow the size, position, and background settings.",
   "@player.subtitles.builtInStylingNote": {
     "description": "Apple iOS: note under the device settings switches on the Subtitle Appearance page of the iPhone and iPad player settings sheet while Use device settings is off.",
     "x-platforms": [
@@ -31653,13 +31653,6 @@
       "apple"
     ]
   },
-  "player.subtitles.imageSizeNote": "Image subtitles keep their own styling — only Size and Brightness apply.",
-  "@player.subtitles.imageSizeNote": {
-    "description": "Android TV: player subtitles pane; note shown under the appearance controls when the selected subtitle is an image format (PGS, DVB). Size and Brightness are names of controls there.",
-    "x-platforms": [
-      "android"
-    ]
-  },
   "player.subtitles.imageStylingNote": "Image subtitles keep their own styling — only Position and Size apply.",
   "@player.subtitles.imageStylingNote": {
     "description": "Android TV: player subtitles pane; note shown under the appearance controls when the selected subtitle is an image format (PGS, DVB). Position and Size are the names of two of those controls.",
@@ -31682,9 +31675,17 @@
       "apple"
     ]
   },
-  "player.subtitles.move.defaultPlace": "Normal place",
-  "@player.subtitles.move.defaultPlace": {
-    "description": "Apple and Android apps. Current subtitle position when the viewer has not moved the subtitles. Value of the Position row and in subtitle settings summaries.",
+  "player.subtitles.move.clearFailed": "The position was saved, but these subtitles are still moved on this device. Try again.",
+  "@player.subtitles.move.clearFailed": {
+    "description": "Apple and Android apps. Error message after choosing a subtitle position (Bottom, Lower third or Top): the choice was saved, but removing the place the subtitles were moved to on this device failed, so they stay there.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.deviceNote": "Moving subtitles only affects this device.",
+  "@player.subtitles.move.deviceNote": {
+    "description": "Apple and Android apps. Note under the controls for moving subtitles freely, in the player and in subtitle settings: the moved place is saved for one device, while the chosen position (Bottom, Lower third or Top) can apply to the whole profile.",
     "x-platforms": [
       "apple",
       "android"
@@ -31730,9 +31731,25 @@
       "android"
     ]
   },
+  "player.subtitles.move.moved": "Moved",
+  "@player.subtitles.move.moved": {
+    "description": "Apple and Android apps. Value of the subtitle position choice (Bottom, Lower third or Top) while the viewer has moved the subtitles to another place, so none of the choices is selected.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "player.subtitles.move.reset": "Reset position",
   "@player.subtitles.move.reset": {
-    "description": "Apple and Android apps. Button in the subtitle move mode, where the viewer moves the subtitle text on the picture, in the player subtitle menu and in subtitle settings that puts the subtitles back in their normal place.",
+    "description": "Apple and Android apps. Button in the subtitle move mode, where the viewer moves the subtitle text on the picture, in the player subtitle menu and in subtitle settings. It undoes the move on this device, so the subtitles return to the chosen position (Bottom, Lower third or Top).",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.resetFailed": "Couldn’t reset the subtitle position.",
+  "@player.subtitles.move.resetFailed": {
+    "description": "Apple and Android apps. Error message when the Reset position button fails; the subtitles stay where they were moved.",
     "x-platforms": [
       "apple",
       "android"
@@ -31741,14 +31758,6 @@
   "player.subtitles.move.right": "Move right",
   "@player.subtitles.move.right": {
     "description": "Apple and Android apps. Screen reader label of the right arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture.",
-    "x-platforms": [
-      "apple",
-      "android"
-    ]
-  },
-  "player.subtitles.move.row": "Position",
-  "@player.subtitles.move.row": {
-    "description": "Apple and Android apps. Row in the player subtitle menu that opens the subtitle move mode, where the viewer moves the subtitle text on the picture. Its value is the current height and left/right shift.",
     "x-platforms": [
       "apple",
       "android"
@@ -31764,7 +31773,7 @@
   },
   "player.subtitles.move.saveFailed": "Couldn’t save the subtitle position.",
   "@player.subtitles.move.saveFailed": {
-    "description": "Apple and Android apps. Error message when saving a new subtitle position fails; the subtitles return to the last saved place.",
+    "description": "Apple and Android apps. Error message when saving a moved subtitle place or a chosen subtitle position (Bottom, Lower third or Top) fails; the subtitles return to where they were.",
     "x-platforms": [
       "apple",
       "android"
@@ -31772,7 +31781,7 @@
   },
   "player.subtitles.move.title": "Move subtitles",
   "@player.subtitles.move.title": {
-    "description": "Apple and Android apps. Title of the subtitle move mode, where the viewer moves the subtitle text on the picture.",
+    "description": "Apple and Android apps. Row in the player subtitle menu that opens the subtitle move mode, where the viewer moves the subtitle text on the picture, and the title of that mode. The row’s value is the current height and left/right shift, if the subtitles were moved.",
     "x-platforms": [
       "apple",
       "android"
@@ -31781,6 +31790,22 @@
   "player.subtitles.move.tvHint": "Arrows move, Select when done",
   "@player.subtitles.move.tvHint": {
     "description": "Apple and Android apps. Instruction in the bar of the subtitle move mode, where the viewer moves the subtitle text on the picture, on a TV remote: the arrow buttons move the text and the Select button finishes.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.unavailableImage": "Image subtitles can’t be moved freely. Choose a position instead.",
+  "@player.subtitles.move.unavailableImage": {
+    "description": "Apple and Android apps. Reason under the disabled controls for moving subtitles freely: the selected subtitles are pictures (PGS, DVB, VobSub). The position choice (Bottom, Lower third or Top) still works for them.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.unavailableLive": "Live TV captions can’t be moved freely. Choose a position instead.",
+  "@player.subtitles.move.unavailableLive": {
+    "description": "Apple and Android apps. Reason under the disabled controls for moving subtitles freely while watching live TV. The position choice (Bottom, Lower third or Top) still works there.",
     "x-platforms": [
       "apple",
       "android"
@@ -31795,7 +31820,7 @@
   },
   "player.subtitles.move.unavailableTrack": "These subtitles have a fixed place",
   "@player.subtitles.move.unavailableTrack": {
-    "description": "Apple and Android apps. Reason under the disabled Position row in the player subtitle menu: the selected subtitle track, such as an image-based or burned-in one, cannot be moved.",
+    "description": "Apple and Android apps. Reason under the disabled controls for moving subtitles freely: the selected subtitle track is burned into the picture or sets its own place, so it cannot be moved.",
     "x-platforms": [
       "apple",
       "android"
@@ -31829,6 +31854,32 @@
       "height": {
         "type": "int"
       },
+      "steps": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.valueOnlyLeft": "Left {steps}",
+  "@player.subtitles.move.valueOnlyLeft": {
+    "description": "Apple and Android apps. Current subtitle position when the text is only shifted left and its height still follows the chosen position. Shown in the player subtitle menu, the move bar and subtitle settings summaries. {steps}: how far left of the center, 1 to 20.",
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "player.subtitles.move.valueOnlyRight": "Right {steps}",
+  "@player.subtitles.move.valueOnlyRight": {
+    "description": "Apple and Android apps. Current subtitle position when the text is only shifted right and its height still follows the chosen position. Shown in the player subtitle menu, the move bar and subtitle settings summaries. {steps}: how far right of the center, 1 to 20.",
+    "placeholders": {
       "steps": {
         "type": "int"
       }
@@ -44458,7 +44509,7 @@
       "android"
     ]
   },
-  "settings.subtitles.authoredStyle": "Subtitles with their own built-in styling and image-based subtitles keep their original appearance.",
+  "settings.subtitles.authoredStyle": "Subtitles with their own built-in styling keep their original appearance; image-based subtitles keep their authored fonts and colors but follow the size, position, and background settings.",
   "@settings.subtitles.authoredStyle": {
     "description": "Apple Settings > Subtitles (iPhone, iPad, Mac) and Apple TV Settings > Subtitles: footer sentence about subtitles that carry their own styling.",
     "x-platforms": [
@@ -220520,9 +220571,16 @@
       "web"
     ]
   },
-  "web.subtitles.move.defaultPlace": "Normal place",
-  "@web.subtitles.move.defaultPlace": {
-    "description": "Web. Current subtitle position when the viewer has not moved the subtitles. Value of the Position row and in subtitle settings summaries.",
+  "web.subtitles.move.clearFailed": "The position was saved, but these subtitles are still moved on this device. Try again.",
+  "@web.subtitles.move.clearFailed": {
+    "description": "Web. Error message after choosing a subtitle position (Bottom, Lower third or Top): the choice was saved, but removing the place the subtitles were moved to on this device failed, so they stay there.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.deviceNote": "Moving subtitles only affects this device.",
+  "@web.subtitles.move.deviceNote": {
+    "description": "Web. Note under the controls for moving subtitles freely, in the player and in subtitle settings: the moved place is saved for one device, while the chosen position (Bottom, Lower third or Top) can apply to the whole profile.",
     "x-platforms": [
       "web"
     ]
@@ -220562,9 +220620,23 @@
       "web"
     ]
   },
+  "web.subtitles.move.moved": "Moved",
+  "@web.subtitles.move.moved": {
+    "description": "Web. Value of the subtitle position choice (Bottom, Lower third or Top) while the viewer has moved the subtitles to another place, so none of the choices is selected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.subtitles.move.reset": "Reset position",
   "@web.subtitles.move.reset": {
-    "description": "Web. Button in the subtitle move mode, where the viewer moves the subtitle text on the picture, in the player subtitle menu and in subtitle settings that puts the subtitles back in their normal place.",
+    "description": "Web. Button in the subtitle move mode, where the viewer moves the subtitle text on the picture, in the player subtitle menu and in subtitle settings. It undoes the move on this device, so the subtitles return to the chosen position (Bottom, Lower third or Top).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.resetFailed": "Couldn’t reset the subtitle position.",
+  "@web.subtitles.move.resetFailed": {
+    "description": "Web. Error message when the Reset position button fails; the subtitles stay where they were moved.",
     "x-platforms": [
       "web"
     ]
@@ -220572,13 +220644,6 @@
   "web.subtitles.move.right": "Move right",
   "@web.subtitles.move.right": {
     "description": "Web. Screen reader label of the right arrow button in the subtitle move mode, where the viewer moves the subtitle text on the picture, and of the button that shifts them right in subtitle settings.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.subtitles.move.row": "Position",
-  "@web.subtitles.move.row": {
-    "description": "Web. Row in the player subtitle menu that opens the subtitle move mode, where the viewer moves the subtitle text on the picture. Its value is the current height and left/right shift. Also labels the position in subtitle settings.",
     "x-platforms": [
       "web"
     ]
@@ -220592,14 +220657,28 @@
   },
   "web.subtitles.move.saveFailed": "Couldn’t save the subtitle position.",
   "@web.subtitles.move.saveFailed": {
-    "description": "Web. Error message when saving a new subtitle position fails; the subtitles return to the last saved place.",
+    "description": "Web. Error message when saving a moved subtitle place or a chosen subtitle position (Bottom, Lower third or Top) fails; the subtitles return to where they were.",
     "x-platforms": [
       "web"
     ]
   },
   "web.subtitles.move.title": "Move subtitles",
   "@web.subtitles.move.title": {
-    "description": "Web. Title of the subtitle move mode, where the viewer moves the subtitle text on the picture.",
+    "description": "Web. Row in the player subtitle menu that opens the subtitle move mode, where the viewer moves the subtitle text on the picture, and the title of that mode. The row’s value is the current height and left/right shift, if the subtitles were moved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.unavailableImage": "Image subtitles can’t be moved freely. Choose a position instead.",
+  "@web.subtitles.move.unavailableImage": {
+    "description": "Web. Reason under the disabled controls for moving subtitles freely: the selected subtitles are pictures (PGS, DVB, VobSub). The position choice (Bottom, Lower third or Top) still works for them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.unavailableLive": "Live TV captions can’t be moved freely. Choose a position instead.",
+  "@web.subtitles.move.unavailableLive": {
+    "description": "Web. Reason under the disabled controls for moving subtitles freely while watching live TV. The position choice (Bottom, Lower third or Top) still works there.",
     "x-platforms": [
       "web"
     ]
@@ -220613,7 +220692,7 @@
   },
   "web.subtitles.move.unavailableTrack": "These subtitles have a fixed place",
   "@web.subtitles.move.unavailableTrack": {
-    "description": "Web. Reason under the disabled Position row in the player subtitle menu: the selected subtitle track, such as an image-based or burned-in one, cannot be moved.",
+    "description": "Web. Reason under the disabled controls for moving subtitles freely: the selected subtitle track is burned into the picture or sets its own place, so it cannot be moved.",
     "x-platforms": [
       "web"
     ]
@@ -220644,6 +220723,30 @@
       "height": {
         "type": "int"
       },
+      "steps": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.valueOnlyLeft": "Left {steps}",
+  "@web.subtitles.move.valueOnlyLeft": {
+    "description": "Web. Current subtitle position when the text is only shifted left and its height still follows the chosen position. Shown in the player subtitle menu, the move bar and subtitle settings summaries. {steps}: how far left of the center, 1 to 20.",
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.subtitles.move.valueOnlyRight": "Right {steps}",
+  "@web.subtitles.move.valueOnlyRight": {
+    "description": "Web. Current subtitle position when the text is only shifted right and its height still follows the chosen position. Shown in the player subtitle menu, the move bar and subtitle settings summaries. {steps}: how far right of the center, 1 to 20.",
+    "placeholders": {
       "steps": {
         "type": "int"
       }
