@@ -118193,7 +118193,7 @@
       "web"
     ]
   },
-  "web.admin.settings.general.network.localNetworks.description": "Comma-separated CIDR ranges that count as local, besides private networks. Clients in them get the local bitrate limit. Some internet providers change your IPv6 prefix, so update the list if home devices start showing as remote.",
+  "web.admin.settings.general.network.localNetworks.description": "Comma-separated CIDR ranges that count as local for bitrate limits and Auto quality, in addition to private ranges.",
   "@web.admin.settings.general.network.localNetworks.description": {
     "description": "Web admin, General settings page: help text of the Local networks field. Local and remote are the labels admin activity shows for a playing client, each with its own bitrate limit.",
     "x-platforms": [
