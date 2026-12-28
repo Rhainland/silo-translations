@@ -31653,9 +31653,9 @@
       "apple"
     ]
   },
-  "player.subtitles.imageStylingNote": "Image subtitles keep their own styling — only Position and Size apply.",
+  "player.subtitles.imageStylingNote": "Image subtitles keep their own styling — only Position, Size and Brightness apply.",
   "@player.subtitles.imageStylingNote": {
-    "description": "Android TV: player subtitles pane; note shown under the appearance controls when the selected subtitle is an image format (PGS, DVB). Position and Size are the names of two of those controls.",
+    "description": "Android TV: player subtitles pane; note shown under the appearance controls when the selected subtitle is an image format (PGS, DVB). Position, Size and Brightness are the names of three controls there.",
     "x-platforms": [
       "android"
     ]
@@ -221738,20 +221738,6 @@
   "web.subtitles.move.title": "Move subtitles",
   "@web.subtitles.move.title": {
     "description": "Web. Row in the player subtitle menu that opens the subtitle move mode, where the viewer moves the subtitle text on the picture, and the title of that mode. The row’s value is the current height and left/right shift, if the subtitles were moved.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.subtitles.move.unavailableImage": "Image subtitles can’t be moved freely. Choose a position instead.",
-  "@web.subtitles.move.unavailableImage": {
-    "description": "Web. Reason under the disabled controls for moving subtitles freely: the selected subtitles are pictures (PGS, DVB, VobSub). The position choice (Bottom, Lower third or Top) still works for them.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.subtitles.move.unavailableLive": "Live TV captions can’t be moved freely. Choose a position instead.",
-  "@web.subtitles.move.unavailableLive": {
-    "description": "Web. Reason under the disabled controls for moving subtitles freely while watching live TV. The position choice (Bottom, Lower third or Top) still works there.",
     "x-platforms": [
       "web"
     ]
