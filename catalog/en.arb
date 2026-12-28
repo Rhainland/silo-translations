@@ -46942,6 +46942,24 @@
       "android"
     ]
   },
+  "settingsManifest.player.subtitle_place.description": "Where subtitles were moved to on this device.",
+  "@settingsManifest.player.subtitle_place.description": {
+    "description": "Help text under the player.subtitle_place setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.player.subtitle_place.label": "Subtitle place",
+  "@settingsManifest.player.subtitle_place.label": {
+    "description": "Label of the player.subtitle_place setting in settings screens. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
   "settingsManifest.player.subtitle_sync_ms.description": "Shift subtitles earlier or later for this profile. A device can keep its own offset.",
   "@settingsManifest.player.subtitle_sync_ms.description": {
     "description": "Help text under the player.subtitle_sync_ms setting. From the server's settings manifest.",
