@@ -166691,9 +166691,31 @@
       "web"
     ]
   },
-  "web.auth.unlock.failed": "Too many incorrect PINs. To try again, scan the new code on the TV.",
+  "web.auth.unlock.failed": "Too many incorrect PINs. Wait five minutes, then scan the new code on the TV.",
   "@web.auth.unlock.failed": {
-    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): shown instead of the form after five wrong PINs for this code. The TV shows a new code by itself.",
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): shown instead of the form after five wrong PINs for this code. The profile is locked for five minutes, so a PIN entered sooner is refused. The TV shows a new code by itself.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.limitedLater": "Too many tries. Try again later.",
+  "@web.auth.unlock.limitedLater": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): error when the server refuses to check a PIN because of too many tries, and the wait is unknown. The tries can be wrong PINs on another device or requests from the same network, so don't say the PINs were incorrect.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.limitedMinutes": "{count, plural, one {Too many tries. Try again in {count_text} minute.} other {Too many tries. Try again in {count_text} minutes.}}",
+  "@web.auth.unlock.limitedMinutes": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): error when the server refuses to check a PIN because of too many tries, saying how long to wait. The tries can be wrong PINs on another device or requests from the same network, so don't say the PINs were incorrect. {count}: minutes until a PIN can be tried again, 1 or more. {count_text}: the same number, as written.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
