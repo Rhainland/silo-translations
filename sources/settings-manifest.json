@@ -1742,7 +1742,7 @@
         "type": "enum",
         "values": [
           { "value": "host_only", "label": "Host only" },
-          { "value": "guest_play_pause", "label": "Host and members" }
+          { "value": "guest_play_pause", "label": "Host and guests" }
         ]
       },
       "default_value": "host_only",

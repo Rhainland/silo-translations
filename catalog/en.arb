@@ -47852,7 +47852,7 @@
       "android"
     ]
   },
-  "settingsManifest.watch_party.guest_control_policy.option.guest_play_pause": "Host and members",
+  "settingsManifest.watch_party.guest_control_policy.option.guest_play_pause": "Host and guests",
   "@settingsManifest.watch_party.guest_control_policy.option.guest_play_pause": {
     "description": "Choice \"guest_play_pause\" for the watch_party.guest_control_policy setting. From the server's settings manifest.",
     "x-platforms": [
@@ -64108,9 +64108,9 @@
       }
     }
   },
-  "watchParty.next.everyone": "Everyone",
+  "watchParty.next.everyone": "All members",
   "@watchParty.next.everyone": {
-    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "description": "Apple, Android and Roku: short value of the Watch Party playback policy where all members (people with an account), and not only the host, can play, pause, seek and skip intros. Guests who joined without an account never can.",
     "x-platforms": [
       "web",
       "apple",
@@ -64150,7 +64150,7 @@
   },
   "watchParty.next.legacy": "Members can play and pause",
   "@watchParty.next.legacy": {
-    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "description": "Watch Party on web, Apple, Android and Roku. Playback policy in the room and player: members (people with an account who are not the host) can play and pause for everyone. Guests who joined without an account never can.",
     "x-platforms": [
       "web",
       "apple",
@@ -64241,9 +64241,9 @@
       }
     }
   },
-  "watchParty.next.sharedControls": "Everyone can play, pause, seek and skip intros",
+  "watchParty.next.sharedControls": "Members can play, pause, seek and skip intros",
   "@watchParty.next.sharedControls": {
-    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "description": "Watch Party on web, Apple, Android and Roku. Playback policy in the room and player: members (people with an account who are not the host) can play, pause, seek and skip intros for everyone. Guests who joined without an account never can.",
     "x-platforms": [
       "web",
       "apple",
@@ -64338,9 +64338,9 @@
   "@watchParty.options.everyoneVotes": {
     "description": "Option where members vote on the next title: in the Watch Party options dialog on Roku, Android phone and TV, in party options on Apple iPhone, iPad and Apple TV, and on web in the Watch Together start sheet, hub and room status strip."
   },
-  "watchParty.options.guestsPlayPause": "Guests can play and pause",
+  "watchParty.options.guestsPlayPause": "Members can play and pause",
   "@watchParty.options.guestsPlayPause": {
-    "description": "Roku and Android TV: option in the options dialog: guests can play and pause for everyone. Apple TV: same value in the party options overlay.",
+    "description": "Roku and Android TV: option in the options dialog: members (people with an account who are not the host) can play and pause for everyone. Apple TV: same value in the party options overlay.",
     "x-platforms": [
       "apple",
       "android",
@@ -64355,9 +64355,9 @@
       "android"
     ]
   },
-  "watchParty.options.hostAndGuests": "Host and guests",
+  "watchParty.options.hostAndGuests": "Host and members",
   "@watchParty.options.hostAndGuests": {
-    "description": "Phone: Watch Party options menu, Play & pause value and choice letting guests play and pause too. Apple (iPhone, iPad): same choice and value in the lobby's party options menu.",
+    "description": "Phone: Watch Party options menu, Play & pause value and choice letting members (people with an account who are not the host) play and pause too. Apple (iPhone, iPad): same choice and value in the lobby's party options menu.",
     "x-platforms": [
       "apple",
       "android"
@@ -196083,7 +196083,7 @@
   },
   "web.partyGuest.ended.comeBack": "To come back, open your link again or ask the host for a new one.",
   "@web.partyGuest.ended.comeBack": {
-    "description": "Web page where someone without an account joins and watches a Watch Party: shown to a guest who left on their own. A link for one person no longer works, a link for anyone does.",
+    "description": "Web page where someone without an account joins and watches a Watch Party: shown to a guest after they left on their own, and before they leave in the box that asks them to confirm. A link for one person no longer works, a link for anyone does.",
     "x-platforms": [
       "web"
     ]
@@ -196118,7 +196118,7 @@
   },
   "web.partyGuest.ended.unavailable": "Guest access is no longer available",
   "@web.partyGuest.ended.unavailable": {
-    "description": "Web page where someone without an account joins and watches a Watch Party: title after guest access was turned off.",
+    "description": "Web page where someone without an account joins and watches a Watch Party: title when their access ended: guest access was turned off, their place expired, the host may no longer invite guests, or the reason is unknown.",
     "x-platforms": [
       "web"
     ]
@@ -196323,9 +196323,9 @@
       "web"
     ]
   },
-  "web.partyGuest.player.unplayable": "This browser can't play the video",
+  "web.partyGuest.player.unplayable": "Couldn't play the video",
   "@web.partyGuest.player.unplayable": {
-    "description": "Web page where someone without an account joins and watches a Watch Party: error title when playback could not start.",
+    "description": "Web page where someone without an account joins and watches a Watch Party: title when playback could not start or stopped with an error. The reason may be shown below it.",
     "x-platforms": [
       "web"
     ]
@@ -200303,7 +200303,7 @@
   },
   "web.player.watchTogether.allowPause": "Allow Pause",
   "@web.player.watchTogether.allowPause": {
-    "description": "Web player: host button in the Watch Party panel that lets guests pause and resume playback.",
+    "description": "Web player: host button in the Watch Party panel that lets members (people with an account who are not the host) pause and resume playback.",
     "x-platforms": [
       "web"
     ]
@@ -200387,7 +200387,7 @@
   },
   "web.player.watchTogether.policy.guestsCanPause": "Members can pause & resume",
   "@web.player.watchTogether.policy.guestsCanPause": {
-    "description": "Web player: Watch Party panel line for the host when guests may pause and resume playback.",
+    "description": "Web player: Watch Party panel line for the host when members (people with an account who are not the host) may pause and resume playback.",
     "x-platforms": [
       "web"
     ]
@@ -226038,7 +226038,7 @@
   },
   "web.watchTogether.actions.guestControlOn": "Members can now pause and resume",
   "@web.watchTogether.actions.guestControlOn": {
-    "description": "Web Watch Party room page and player panel: toast after the host let guests pause and resume playback.",
+    "description": "Web Watch Party room page and player panel: toast after the host let members (people with an account who are not the host) pause and resume playback.",
     "x-platforms": [
       "web"
     ]
@@ -226261,7 +226261,7 @@
   },
   "web.watchTogether.activity.policy": "{who} set {policy}",
   "@web.watchTogether.activity.policy": {
-    "description": "Web Watch Party room, activity feed: the host changed the playback policy. {who}: the host's name; {policy}: the new policy, such as \"guests can pause\".",
+    "description": "Web Watch Party room, activity feed: the host changed the playback policy. {who}: the host's name; {policy}: the new policy, such as \"members can pause\" (members are people with an account who are not the host).",
     "placeholders": {
       "who": {
         "type": "String"
@@ -226755,7 +226755,7 @@
   },
   "web.watchTogether.common.policyGuestPlayPause": "members can pause",
   "@web.watchTogether.common.policyGuestPlayPause": {
-    "description": "Web Watch Party room: lowercase phrase for the playback policy that lets guests play and pause (activity feed line and the rail footer).",
+    "description": "Web Watch Party room: lowercase phrase for the playback policy that lets members (people with an account who are not the host) play and pause (activity feed line and the rail footer).",
     "x-platforms": [
       "web"
     ]
@@ -226980,7 +226980,7 @@
   },
   "web.watchTogether.guests.badge": "Guest",
   "@web.watchTogether.guests.badge": {
-    "description": "Web Watch Party room, dialog where the host invites people who have no account: badge beside the name of someone in the party who has no account. Keep it short.",
+    "description": "Web Watch Party: badge next to the name of someone without an account, in the room, the player panel, the guest's own lobby and the invite dialog. Also used as their name in admin activity when it is unknown. Keep it short.",
     "x-platforms": [
       "web"
     ]
@@ -227027,7 +227027,7 @@
       "web"
     ]
   },
-  "web.watchTogether.guests.endFailed": "Couldn't remove the guest",
+  "web.watchTogether.guests.endFailed": "Couldn't remove the guest or link",
   "@web.watchTogether.guests.endFailed": {
     "description": "Web Watch Party room, dialog where the host invites people who have no account: error when removing a guest or cancelling a link failed.",
     "x-platforms": [
@@ -227591,7 +227591,7 @@
   },
   "web.watchTogether.inviteBar.guestsCanPause": "Members can pause",
   "@web.watchTogether.inviteBar.guestsCanPause": {
-    "description": "Web Watch Party room, invite bar: the host's switch label, and the guests' view of that policy.",
+    "description": "Web Watch Party room, invite bar: the host's switch label, and how members (people with an account who are not the host) see that policy.",
     "x-platforms": [
       "web"
     ]
@@ -227764,7 +227764,7 @@
   },
   "web.watchTogether.lobby.waitingGuest": "Waiting for someone to join",
   "@web.watchTogether.lobby.waitingGuest": {
-    "description": "Web Watch Party room, lobby with a queued title: host caption when no guest is in the room.",
+    "description": "Web Watch Party room, lobby with a queued title: host caption when nobody else is in the room.",
     "x-platforms": [
       "web"
     ]
@@ -228096,9 +228096,9 @@
       "web"
     ]
   },
-  "web.watchTogether.readyCheck.title": "Member ready check",
+  "web.watchTogether.readyCheck.title": "Ready check",
   "@web.watchTogether.readyCheck.title": {
-    "description": "Web Watch Party room, lobby: heading of the guest ready check.",
+    "description": "Web Watch Party room, lobby: heading of the list showing who is ready, both members with an account and guests without one.",
     "x-platforms": [
       "web"
     ]
@@ -228161,7 +228161,7 @@
   },
   "web.watchTogether.room.guestFooter": "Host: {host} · {policy}",
   "@web.watchTogether.room.guestFooter": {
-    "description": "Web Watch Party room rail footer, shown to guests. {host}: the host's name; {policy}: the playback policy, such as \"guests can pause\".",
+    "description": "Web Watch Party room rail footer, shown to members (people with an account who are not the host). {host}: the host's name; {policy}: the playback policy, such as \"members can pause\".",
     "placeholders": {
       "host": {
         "type": "String"
@@ -228462,7 +228462,7 @@
   },
   "web.watchTogether.startSheet.allowPause": "Allow members to pause",
   "@web.watchTogether.startSheet.allowPause": {
-    "description": "Web title detail page, start a party sheet: label of the switch that lets guests pause.",
+    "description": "Web title detail page, start a party sheet: label of the switch that lets members (people with an account who are not the host) pause.",
     "x-platforms": [
       "web"
     ]
@@ -228601,12 +228601,12 @@
   },
   "web.watchTogether.startSheet.policyFailed": "Room created, but members can't pause yet. Change it from the room.",
   "@web.watchTogether.startSheet.policyFailed": {
-    "description": "Web title detail page, start a party sheet: error toast when the party was created but the guests-can-pause setting failed.",
+    "description": "Web title detail page, start a party sheet: error toast when the party was created but the members-can-pause setting failed.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.watchTogether.startSheet.policyGuestsCanPause": "Members can pause in this party. Change it from the room.",
+  "web.watchTogether.startSheet.policyGuestsCanPause": "Guests can pause in this party. Change it from the room.",
   "@web.watchTogether.startSheet.policyGuestsCanPause": {
     "description": "Web start a party sheet: info toast when the saved choice couldn't be read and the new party lets guests play and pause.",
     "x-platforms": [
