@@ -31803,14 +31803,6 @@
       "android"
     ]
   },
-  "player.subtitles.move.unavailableLive": "Live TV captions can’t be moved freely. Choose a position instead.",
-  "@player.subtitles.move.unavailableLive": {
-    "description": "Apple and Android apps. Reason under the disabled controls for moving subtitles freely while watching live TV. The position choice (Bottom, Lower third or Top) still works there.",
-    "x-platforms": [
-      "apple",
-      "android"
-    ]
-  },
   "player.subtitles.move.unavailableOutput": "Can’t move subtitles on this screen",
   "@player.subtitles.move.unavailableOutput": {
     "description": "Apple apps. Reason under the disabled Position row in the player subtitle menu: the screen or output now playing the video, such as AirPlay or picture in picture, draws the subtitles itself.",
