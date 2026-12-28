@@ -166653,7 +166653,7 @@
   },
   "web.auth.unlock.description": "{device} opens this profile when you enter its PIN.",
   "@web.auth.unlock.description": {
-    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): text under the title, above the PIN field. {device}: the TV's name, such as Living room TV.",
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): text under the title, above the PIN field. {device}: the TV's name, such as Living room TV. \"Its\" is the profile's PIN, not the TV's.",
     "placeholders": {
       "device": {
         "type": "String"
