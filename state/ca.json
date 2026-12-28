@@ -58416,32 +58416,20 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.libraryEditor.advanced.dialogueAskWithProviderDescription": {
-    "source": "8c10af7345c9ded1",
-    "value": "9d725941db82ae73",
+    "source": "1dbd386f40cbb664",
+    "value": "2c0df06a5757e456",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "web.admin.common.libraryEditor.advanced.dialogueAskWithProviderUnnamedDescription": {
-    "source": "d0f639c89d1d1699",
-    "value": "ee3a6683f4727555",
+    "source": "972b69a4bab4b4ee",
+    "value": "dee7533b6d193e19",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "web.admin.common.libraryEditor.advanced.dialogueProcessing": {
     "source": "1081e0d1d2d1a1b4",
     "value": "1d8d76137565d444",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
-  "web.admin.common.libraryEditor.advanced.dialogueProcessingDescription": {
-    "source": "4dfabb988af1d3bc",
-    "value": "8580e64a767d3e20",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
-  "web.admin.common.libraryEditor.advanced.dialogueProcessingDescriptionNoProvider": {
-    "source": "88cccce32a4038c9",
-    "value": "49a2f3aa534cadf4",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -84930,8 +84918,8 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.ai.features.watchCompanionDescription": {
-    "source": "7ecd4ae31e76200a",
-    "value": "bf9a7e4178ced255",
+    "source": "3be5111331c693c0",
+    "value": "841caa9ca300a429",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
