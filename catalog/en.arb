@@ -153496,14 +153496,14 @@
       "web"
     ]
   },
-  "web.admin.tv.live.guide.scope.none": "This guide serves no source, so it provides no listings. The sources it was limited to were deleted. Select other sources or choose “All sources”.",
+  "web.admin.tv.live.guide.scope.none": "This guide serves no source, so it matches no channels. The sources it was limited to were deleted. Select other sources or choose “All sources”.",
   "@web.admin.tv.live.guide.scope.none": {
     "description": "Web admin, Live TV sources, guide source page: warning when every tuner and playlist the guide was limited to has been deleted. “All sources” is the choice web.admin.tv.live.guide.scope.all.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.tv.live.guide.scope.noneShort": "Serves no source, so it provides no listings",
+  "web.admin.tv.live.guide.scope.noneShort": "Serves no source, so it matches no channels",
   "@web.admin.tv.live.guide.scope.noneShort": {
     "description": "Web admin, Live TV sources, list of guide sources: warning under a guide when every tuner and playlist it was limited to has been deleted.",
     "x-platforms": [
