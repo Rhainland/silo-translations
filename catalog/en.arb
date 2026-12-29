@@ -17354,6 +17354,10 @@
   "@error.field.duplicate": {
     "description": "Error shown next to or about one request field when the server reports the field-error code `duplicate`: the value, such as a name, is already taken by another item of the same kind. Clients show it instead of the server's English detail in a translated interface."
   },
+  "error.field.guide_source_limit": "Your server has as many guide sources as its settings allow.",
+  "@error.field.guide_source_limit": {
+    "description": "Error shown when the server reports the field-error code `guide_source_limit`: a new guide source (program guide file) was refused because the server already has as many as its limit allows. Clients show it instead of the server's English detail in a translated interface, where the limit itself is not known, so it names no number. On the web a link to the settings page follows it."
+  },
   "error.field.invalid": "This value isn’t valid.",
   "@error.field.invalid": {
     "description": "Error shown next to or about one request field when the server reports the field-error code `invalid`. Clients show it instead of the server's English detail in a translated interface."
@@ -17377,6 +17381,10 @@
   "error.field.key_enrolled": "This key is already in use on this server.",
   "@error.field.key_enrolled": {
     "description": "Field error shown for the v2 field-error code `key_enrolled`: a public key the Silo app tried to enroll is already enrolled on this server, so the app makes a new key. Clients show it instead of the server's English detail."
+  },
+  "error.field.live_source_limit": "Your server has as many channel sources as its settings allow.",
+  "@error.field.live_source_limit": {
+    "description": "Error shown when the server reports the field-error code `live_source_limit`: a new channel source (tuner or playlist) was refused because the server already has as many as its limit allows. Clients show it instead of the server's English detail in a translated interface, where the limit itself is not known, so it names no number. On the web a link to the settings page follows it."
   },
   "error.field.malformed_form": "The upload couldn’t be read.",
   "@error.field.malformed_form": {
@@ -154069,9 +154077,39 @@
       "web"
     ]
   },
+  "web.admin.tv.live.new.limit.guidesMost": "{count, plural, one {Your server allows {count_text} guide source, the most Silo supports. Remove one to add another.} other {Your server allows {count_text} guide sources, the most Silo supports. Remove one to add another.}}",
+  "@web.admin.tv.live.new.limit.guidesMost": {
+    "description": "Web admin, Live TV, Add guide source dialog: the server refused a new guide source because it already has as many as its limit allows, and that limit cannot be raised further. {count} is the limit and selects the plural. {count_text} is that number formatted for display.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.live.new.limit.sources": "{count, plural, one {Your server allows {count_text} channel source. <link>Raise the limit in settings</link> to add more.} other {Your server allows {count_text} channel sources. <link>Raise the limit in settings</link> to add more.}}",
   "@web.admin.tv.live.new.limit.sources": {
     "description": "Web admin, Live TV, Add source dialog: the server refused a new tuner or playlist because it already has as many as its limit allows. {count} is the limit and selects the plural. {count_text} is that number formatted for display. Keep the <link> tag; it opens the settings page in a new tab.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.new.limit.sourcesMost": "{count, plural, one {Your server allows {count_text} channel source, the most Silo supports. Remove one to add another.} other {Your server allows {count_text} channel sources, the most Silo supports. Remove one to add another.}}",
+  "@web.admin.tv.live.new.limit.sourcesMost": {
+    "description": "Web admin, Live TV, Add source dialog: the server refused a new tuner or playlist because it already has as many as its limit allows, and that limit cannot be raised further. {count} is the limit and selects the plural. {count_text} is that number formatted for display.",
     "placeholders": {
       "count": {
         "type": "int"
