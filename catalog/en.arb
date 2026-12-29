@@ -153453,6 +153453,21 @@
       "web"
     ]
   },
+  "web.admin.tv.live.guide.scope.chosen": "{count, plural, one {{count_text} selected} other {{count_text} selected}}",
+  "@web.admin.tv.live.guide.scope.chosen": {
+    "description": "Web admin, Live TV sources, guide source form: how many sources (tuners and playlists, not channels) are ticked in the list the guide is limited to. {count} is the number of selected sources and selects the plural. {count_text} is that number formatted for display.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.live.guide.scope.count": "{count, plural, one {{count_text} source} other {{count_text} sources}}",
   "@web.admin.tv.live.guide.scope.count": {
     "description": "Web admin, Live TV sources, list of guide sources: how many tuners and playlists a guide is limited to, when there are too many to name. {count} is the number of sources and selects the plural. {count_text} is that number formatted for display.",
