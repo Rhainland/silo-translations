@@ -136507,7 +136507,7 @@
       "web"
     ]
   },
-  "web.admin.tasks.task.cleanup_section_collections.description": "Deletes collections made for a section that no page shows anymore",
+  "web.admin.tasks.task.cleanup_section_collections.description": "Deletes collections made for a section that was deleted, once nothing uses them",
   "@web.admin.tasks.task.cleanup_section_collections.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `cleanup_section_collections`. Shown only when the interface language has it; otherwise the server's English description.",
     "x-platforms": [
@@ -136549,7 +136549,7 @@
       "web"
     ]
   },
-  "web.admin.tasks.task.database_maintenance.description": "Prunes expired activity and policy logs, task history, autoscan events, login sessions, device sign-in requests, OAuth sign-in flows, search index events, and notifications, and prepares upcoming log partitions",
+  "web.admin.tasks.task.database_maintenance.description": "Prunes expired activity and policy logs, task history, autoscan events, login sessions, device sign-in requests, OAuth sign-in flows, search index events, notifications, and unused collections of deleted sections, and prepares upcoming log partitions",
   "@web.admin.tasks.task.database_maintenance.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `database_maintenance`. Shown only when the interface language has it; otherwise the server's English description.",
     "x-platforms": [
