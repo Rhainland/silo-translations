@@ -80881,7 +80881,7 @@
       "web"
     ]
   },
-  "web.admin.common.adminUserSignIn.twoStep.resetDescription": "First make sure it’s really {username} who is asking. Resetting removes their authenticator app and recovery codes and signs them out everywhere. After that, their password alone signs them in until they set it up again. If this server can send email, they’re told about the reset.",
+  "web.admin.common.adminUserSignIn.twoStep.resetDescription": "First make sure it’s really {username} who is asking. Resetting removes their authenticator app and recovery codes and signs them out everywhere. If they sign in with a password, that password alone is enough until they set it up again. They get an email about the reset if this server can send email and their account has an address.",
   "@web.admin.common.adminUserSignIn.twoStep.resetDescription": {
     "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: confirmation text. {username}: the account's username.",
     "placeholders": {
@@ -217093,6 +217093,13 @@
       "web"
     ]
   },
+  "web.settings.twoStep.offNoPasswordSignIn": "Two-step sign-in is off. Signing in with a password is turned off on this server, so two-step sign-in does nothing until that is turned back on.",
+  "@web.settings.twoStep.offNoPasswordSignIn": {
+    "description": "Web Settings → Account → Two-step sign-in: status while it is off, on a server where nobody signs in with a password now.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.twoStep.on": "Two-step sign-in is on.",
   "@web.settings.twoStep.on": {
     "description": "Web Settings → Account → Two-step sign-in: status while it is on.",
@@ -217129,6 +217136,20 @@
   "web.settings.twoStep.replaceDialog.descriptionNoCodes": "Your current app keeps working until the new one is set up. After that, make new recovery codes: you have none left.",
   "@web.settings.twoStep.replaceDialog.descriptionNoCodes": {
     "description": "Web Settings → Account → Two-step sign-in: text of the dialog that sets up another authenticator app, for an account without recovery codes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.replaceDialog.descriptionUnreadable": "The codes from your current app no longer work, so set up a new one. Your recovery codes stay the same.",
+  "@web.settings.twoStep.replaceDialog.descriptionUnreadable": {
+    "description": "Web Settings → Account → Two-step sign-in: text of the dialog that sets up another authenticator app, for an account whose app the server can no longer check.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.replaceDialog.descriptionUnreadableNoCodes": "The codes from your current app no longer work, so set up a new one. After that, make new recovery codes: you have none left.",
+  "@web.settings.twoStep.replaceDialog.descriptionUnreadableNoCodes": {
+    "description": "Web Settings → Account → Two-step sign-in: text of the dialog that sets up another authenticator app, for an account whose app the server can no longer check and that has no recovery codes.",
     "x-platforms": [
       "web"
     ]
@@ -217288,6 +217309,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.setup.phoneAppsPasswordOff": "The Silo app on your phone can’t sign in with your password, because signing in with a password is turned off on this server.",
+  "@web.settings.twoStep.setup.phoneAppsPasswordOff": {
+    "description": "Web Settings → Account → Two-step sign-in: warning before it is turned on, on a server that turned password sign-in off.",
     "x-platforms": [
       "web"
     ]
