@@ -136507,6 +136507,20 @@
       "web"
     ]
   },
+  "web.admin.tasks.task.cleanup_section_collections.description": "Deletes collections made for a section that no page shows anymore",
+  "@web.admin.tasks.task.cleanup_section_collections.description": {
+    "description": "Web admin, task detail page: description of the scheduled task with id `cleanup_section_collections`. Shown only when the interface language has it; otherwise the server's English description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tasks.task.cleanup_section_collections.name": "Cleanup Unused Section Collections",
+  "@web.admin.tasks.task.cleanup_section_collections.name": {
+    "description": "Web admin, Tasks page and Server activity: name of the scheduled task with id `cleanup_section_collections`. Shown only when the interface language has it; otherwise the server's English name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tasks.task.cleanup_task_history.description": "Prunes old background task execution history",
   "@web.admin.tasks.task.cleanup_task_history.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `cleanup_task_history`. Shown only when the interface language has it; otherwise the server's English description.",
