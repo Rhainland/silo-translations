@@ -17314,6 +17314,10 @@
   "@error.capability_unsupported": {
     "description": "Error message shown when the server answers with the v2 problem type `capability_unsupported` (server title: \"Capability unsupported\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
+  "error.challenge_invalid": "That took too long, or there were too many wrong codes. Sign in again.",
+  "@error.challenge_invalid": {
+    "description": "Error message shown when the server answers with the v2 problem type `challenge_invalid` (server title: \"Sign-in challenge invalid\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
   "error.client_upgrade_required": "Update this app to keep using this server.",
   "@error.client_upgrade_required": {
     "description": "Error message shown when the server answers with the v2 problem type `client_upgrade_required` (server title: \"Client upgrade required\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
@@ -17590,6 +17594,10 @@
   "@error.rate_limited": {
     "description": "Error message shown when the server answers with the v2 problem type `rate_limited` (server title: \"Rate limited\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
+  "error.recent_second_factor_required": "Nothing was changed. Silo needs a code from your authenticator app first.",
+  "@error.recent_second_factor_required": {
+    "description": "Error message shown when the server answers with the v2 problem type `recent_second_factor_required` (server title: \"Recent second step required\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
   "error.recent_sign_in_required": "Sign in again, then try again right away.",
   "@error.recent_sign_in_required": {
     "description": "Error message shown when the server answers with the v2 problem type `recent_sign_in_required` (server title: \"Recent sign-in required\"): the session is too old for this change, or its sign-in wasn't approved in a way that allows it. Today only adding a first password answers it, from a browser session opened by device sign-in more than a few minutes ago (the server's detail gives the limit) or approved by another device sign-in; the person signs in again (approving from the Silo app) and repeats the change. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own on any client."
@@ -17601,6 +17609,10 @@
   "error.restore_set_changed": "The backup changed since you chose it. Choose it again.",
   "@error.restore_set_changed": {
     "description": "Error message shown when the server answers with the v2 problem type `restore_set_changed` (server title: \"Restore set changed\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
+  "error.second_factor_required": "This account uses two-step sign-in. You need a code to continue.",
+  "@error.second_factor_required": {
+    "description": "Error message shown when the server answers with the v2 problem type `second_factor_required` (server title: \"Second sign-in step required\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
   "error.session_expired": "Your session expired. Sign in again.",
   "@error.session_expired": {
@@ -80809,6 +80821,115 @@
   "web.admin.common.adminUserSignIn.provider.notEnabled": "Provider not enabled",
   "@web.admin.common.adminUserSignIn.provider.notEnabled": {
     "description": "Web admin, user detail, Sign-in tab: shown in place of a linked identity's provider name when that provider is no longer enabled.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.off": "Two-step sign-in is off for {username}.",
+  "@web.admin.common.adminUserSignIn.twoStep.off": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: status while it is off. {username}: the account's username.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.on": "{username} enters a code from an authenticator app after the password.",
+  "@web.admin.common.adminUserSignIn.twoStep.on": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: status while it is on. {username}: the account's username.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.own": "Change yours in your <link>account settings</link>.",
+  "@web.admin.common.adminUserSignIn.twoStep.own": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: text on the admin's own account. The <link> tag opens Settings → Account.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.ownerAccount": "The server owner’s two-step sign-in can’t be reset here.",
+  "@web.admin.common.adminUserSignIn.twoStep.ownerAccount": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: text on the server owner's account, seen by another admin.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.ownerOnly": "Only the server owner can reset this for another admin.",
+  "@web.admin.common.adminUserSignIn.twoStep.ownerOnly": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: text when the viewer may not reset this admin's two-step sign-in.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.reset": "Reset two-step sign-in",
+  "@web.admin.common.adminUserSignIn.twoStep.reset": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: button that opens the confirmation, and the confirm button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.resetDescription": "First make sure it’s really {username} who is asking. Resetting removes their authenticator app and recovery codes and signs them out everywhere. After that, their password alone signs them in until they set it up again. If this server can send email, they’re told about the reset.",
+  "@web.admin.common.adminUserSignIn.twoStep.resetDescription": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: confirmation text. {username}: the account's username.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.resetDone": "Two-step sign-in was reset for {username}.",
+  "@web.admin.common.adminUserSignIn.twoStep.resetDone": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: status after the reset. {username}: the account's username.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.resetFailed": "Couldn’t reset two-step sign-in.",
+  "@web.admin.common.adminUserSignIn.twoStep.resetFailed": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: error when the server gave no reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.resetHint": "Reset it if they lost both their phone and their recovery codes.",
+  "@web.admin.common.adminUserSignIn.twoStep.resetHint": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: help text beside the reset button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.resetTitle": "Reset two-step sign-in for {username}?",
+  "@web.admin.common.adminUserSignIn.twoStep.resetTitle": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: confirmation title. {username}: the account's username.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.twoStep.title": "Two-step sign-in",
+  "@web.admin.common.adminUserSignIn.twoStep.title": {
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: card heading.",
     "x-platforms": [
       "web"
     ]
@@ -166256,6 +166377,18 @@
       "web"
     ]
   },
+  "web.auth.passwordReset.savedSignInAs": "Your new password is saved. Sign in as {username} to continue. If you use two-step sign-in, have your code ready.",
+  "@web.auth.passwordReset.savedSignInAs": {
+    "description": "Web password reset page: text after the password was changed when the person must sign in themselves. {username}: the account's username.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.auth.passwordReset.setFailed": "Could not set the password.",
   "@web.auth.passwordReset.setFailed": {
     "description": "Web password reset page: error when saving the new password failed without a more specific reason.",
@@ -166485,6 +166618,177 @@
   "web.auth.quickConnect.wrongPin": "That PIN isn't right.",
   "@web.auth.quickConnect.wrongPin": {
     "description": "Web Quick Connect approval (device activation page): error when the profile PIN is wrong.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.backToSignIn": "Back to sign-in",
+  "@web.auth.secondFactor.backToSignIn": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): button that leaves the step and returns to the username and password form.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.checking": "Checking…",
+  "@web.auth.secondFactor.checking": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): submit button while the code is being checked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.error.recoveryEmpty": "Enter a recovery code.",
+  "@web.auth.secondFactor.error.recoveryEmpty": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): error when the recovery code field is empty.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.error.recoveryWrong": "That recovery code didn’t work. Check it for typing mistakes, or use another one. Each code works once.",
+  "@web.auth.secondFactor.error.recoveryWrong": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): error for a wrong or already used recovery code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.error.tooMany": "{minutes, plural, one {Too many tries. Try again in # minute.} other {Too many tries. Try again in # minutes.}}",
+  "@web.auth.secondFactor.error.tooMany": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): error after too many wrong codes or passwords. {minutes}: how long to wait.",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.error.tooManyLater": "Too many tries. Try again later.",
+  "@web.auth.secondFactor.error.tooManyLater": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): error after too many wrong codes or passwords, when the wait isn't known.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.error.totpFormat": "Enter the 6 digits your app shows.",
+  "@web.auth.secondFactor.error.totpFormat": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): error when what was typed isn't a 6-digit code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.error.totpWrong": "That code didn’t work. Wait until your app shows a new code, then enter that one.",
+  "@web.auth.secondFactor.error.totpWrong": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): error for a wrong or already used app code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.error.unreachable": "Silo couldn’t check the code. Check your connection and try again.",
+  "@web.auth.secondFactor.error.unreachable": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): error when the server didn't answer.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.expires": "This step ends at {time}. After that, you’ll need to start again.",
+  "@web.auth.secondFactor.expires": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): note under the form. {time}: a time of day, already formatted.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.fresh.canceled": "Nothing was changed, because no code was entered.",
+  "@web.auth.secondFactor.fresh.canceled": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): error on the page behind the dialog, after the dialog was closed without a code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.fresh.description": "Silo asks for a code before a change like this. After that, it carries on with what you were doing.",
+  "@web.auth.secondFactor.fresh.description": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): text under the title of the dialog that asks for a code before a sensitive change.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.fresh.title": "Confirm it’s you",
+  "@web.auth.secondFactor.fresh.title": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): title of the dialog that asks for a code before a sensitive change.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.lostBoth": "No phone and no recovery codes? Ask an administrator of this server to reset your two-step sign-in.",
+  "@web.auth.secondFactor.lostBoth": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): help text shown with the recovery code field, for a person who has neither.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.noMethod": "This page can’t ask for the second step this account uses. Reload the page, or ask an administrator of this server for help.",
+  "@web.auth.secondFactor.noMethod": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): shown when the server names no kind of code this page knows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.recovery.hint": "Enter one of the codes you saved when you turned on two-step sign-in. Each code works once.",
+  "@web.auth.secondFactor.recovery.hint": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): help text under the recovery code field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.recovery.label": "Recovery code",
+  "@web.auth.secondFactor.recovery.label": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): label of the field for a recovery code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.startAgain": "That took too long, or there were too many wrong codes. Enter your password again.",
+  "@web.auth.secondFactor.startAgain": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): alert on the username and password form after the code step ended.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.title": "Two-step sign-in",
+  "@web.auth.secondFactor.title": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): heading of the step on the sign-in page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.totp.hint": "Open your authenticator app and enter the code it shows for this server.",
+  "@web.auth.secondFactor.totp.hint": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): help text under the 6-digit code field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.totp.label": "6-digit code",
+  "@web.auth.secondFactor.totp.label": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): label of the field for the authenticator app's code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.useApp": "Use your authenticator app instead",
+  "@web.auth.secondFactor.useApp": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): button that switches from a recovery code to the app's code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.secondFactor.useRecovery": "Use a recovery code instead",
+  "@web.auth.secondFactor.useRecovery": {
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): button that switches from the app's code to a recovery code.",
     "x-platforms": [
       "web"
     ]
@@ -216240,6 +216544,489 @@
   "web.settings.titlePages.title": "Title Pages",
   "@web.settings.titlePages.title": {
     "description": "Web Settings → Title Pages: page heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codes.copied": "Recovery codes copied",
+  "@web.settings.twoStep.codes.copied": {
+    "description": "Web Settings → Account → Two-step sign-in: toast after the recovery codes were copied.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codes.copy": "Copy codes",
+  "@web.settings.twoStep.codes.copy": {
+    "description": "Web Settings → Account → Two-step sign-in: button that copies the recovery codes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codes.description": "If you lose your phone, one of these codes signs you in instead. Each code works once. Silo shows them only now, so keep them somewhere safe that isn’t your phone.",
+  "@web.settings.twoStep.codes.description": {
+    "description": "Web Settings → Account → Two-step sign-in: text above the recovery codes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codes.download": "Download codes",
+  "@web.settings.twoStep.codes.download": {
+    "description": "Web Settings → Account → Two-step sign-in: button that saves the recovery codes as a text file.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codes.file": "Silo recovery codes for {username} on {server}",
+  "@web.settings.twoStep.codes.file": {
+    "description": "Web Settings → Account → Two-step sign-in: first line of the downloaded text file. {username}: the account's username. {server}: the server's name.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      },
+      "server": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codes.fileHint": "Each code works once.",
+  "@web.settings.twoStep.codes.fileHint": {
+    "description": "Web Settings → Account → Two-step sign-in: second line of the downloaded text file.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codes.list": "Recovery codes",
+  "@web.settings.twoStep.codes.list": {
+    "description": "Web Settings → Account → Two-step sign-in: screen reader label of the list of recovery codes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codes.saved": "I saved these codes",
+  "@web.settings.twoStep.codes.saved": {
+    "description": "Web Settings → Account → Two-step sign-in: checkbox that must be checked before the dialog can be closed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codes.title": "Save your recovery codes",
+  "@web.settings.twoStep.codes.title": {
+    "description": "Web Settings → Account → Two-step sign-in: title of the dialog that shows the recovery codes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codesLeft": "{count, plural, one {# recovery code left} other {# recovery codes left}}",
+  "@web.settings.twoStep.codesLeft": {
+    "description": "Web Settings → Account → Two-step sign-in: detail line under the status. {count}: unused recovery codes.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codesLow": "You’re running out of recovery codes. Make new ones, so you can still get in if you lose your phone.",
+  "@web.settings.twoStep.codesLow": {
+    "description": "Web Settings → Account → Two-step sign-in: warning when few recovery codes are left.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.codesNone": "You have no recovery codes left. Make new ones now, so you can still get in if you lose your phone.",
+  "@web.settings.twoStep.codesNone": {
+    "description": "Web Settings → Account → Two-step sign-in: warning when no recovery codes are left.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.copyFailed": "Couldn’t copy. Select the text and copy it yourself.",
+  "@web.settings.twoStep.copyFailed": {
+    "description": "Web Settings → Account → Two-step sign-in: error toast when copying the setup key or the recovery codes failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.description": "After your password, Silo asks for a code from an app on your phone. Someone who learns your password still can’t sign in.",
+  "@web.settings.twoStep.description": {
+    "description": "Web Settings → Account → Two-step sign-in: text under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.done.noCodes": "Two-step sign-in is on, but your recovery codes didn’t reach this page. Make new recovery codes now.",
+  "@web.settings.twoStep.done.noCodes": {
+    "description": "Web Settings → Account → Two-step sign-in: notice when the setup worked but its answer was lost on the way.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.done.off": "Two-step sign-in is off",
+  "@web.settings.twoStep.done.off": {
+    "description": "Web Settings → Account → Two-step sign-in: toast after it was turned off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.done.on": "Two-step sign-in is on",
+  "@web.settings.twoStep.done.on": {
+    "description": "Web Settings → Account → Two-step sign-in: toast after the setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.done.onSignedOut": "Two-step sign-in is on. Your other devices were signed out.",
+  "@web.settings.twoStep.done.onSignedOut": {
+    "description": "Web Settings → Account → Two-step sign-in: toast after the setup, when other devices were signed out.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.done.replaced": "Your new authenticator app is set up. The old one no longer works.",
+  "@web.settings.twoStep.done.replaced": {
+    "description": "Web Settings → Account → Two-step sign-in: toast after the authenticator app was replaced.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.error.failed": "Silo couldn’t finish that. Check your connection and try again.",
+  "@web.settings.twoStep.error.failed": {
+    "description": "Web Settings → Account → Two-step sign-in: error when the server didn't answer.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.error.keysChanged": "Your API keys changed in the meantime, so nothing was changed. Check the list and start again.",
+  "@web.settings.twoStep.error.keysChanged": {
+    "description": "Web Settings → Account → Two-step sign-in: error after an API key in the list was removed or replaced elsewhere during the setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.error.unavailable": "Two-step sign-in can’t be set up on this server right now.",
+  "@web.settings.twoStep.error.unavailable": {
+    "description": "Web Settings → Account → Two-step sign-in: error when the server refuses new setups.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.error.wrongPassword": "That isn’t your password. Try again.",
+  "@web.settings.twoStep.error.wrongPassword": {
+    "description": "Web Settings → Account → Two-step sign-in: error in the dialogs that ask for the password.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.explain.addPassword": "Two-step sign-in works together with a password. Set a password for this account first.",
+  "@web.settings.twoStep.explain.addPassword": {
+    "description": "Web Settings → Account → Two-step sign-in: shown instead of the controls for an account with no password.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.explain.mainProfile": "Only the main profile can change two-step sign-in. Switch to the main profile to set it up.",
+  "@web.settings.twoStep.explain.mainProfile": {
+    "description": "Web Settings → Account → Two-step sign-in: shown to other profiles instead of the controls.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.explain.noPassword": "This account doesn’t sign in with a password here, so there’s no second step to add.",
+  "@web.settings.twoStep.explain.noPassword": {
+    "description": "Web Settings → Account → Two-step sign-in: shown instead of the controls for an account that signs in through a provider, and as an error.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.keys.description": "An API key lets another program into your account without a code. Checked keys are removed when you turn on two-step sign-in. Uncheck a key only if you still need it.",
+  "@web.settings.twoStep.keys.description": {
+    "description": "Web Settings → Account → Two-step sign-in: text above the list of API keys in the setup dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.keys.loadFailed": "Silo couldn’t load your API keys. Load them before you continue.",
+  "@web.settings.twoStep.keys.loadFailed": {
+    "description": "Web Settings → Account → Two-step sign-in: error in the setup dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.keys.loading": "Loading your API keys",
+  "@web.settings.twoStep.keys.loading": {
+    "description": "Web Settings → Account → Two-step sign-in: screen reader label while the API keys load in the setup dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.keys.remove": "Remove {label}",
+  "@web.settings.twoStep.keys.remove": {
+    "description": "Web Settings → Account → Two-step sign-in: checkbox beside an API key in the setup dialog. {label}: the name the person gave the key.",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.keys.title": "Your API keys",
+  "@web.settings.twoStep.keys.title": {
+    "description": "Web Settings → Account → Two-step sign-in: heading above the account's API keys in the setup dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.lastUsed": "Last code used {time}",
+  "@web.settings.twoStep.lastUsed": {
+    "description": "Web Settings → Account → Two-step sign-in: detail line under the status. {time}: a relative time such as “2 hours ago”, already formatted.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.loadFailed": "Silo couldn’t load your two-step sign-in.",
+  "@web.settings.twoStep.loadFailed": {
+    "description": "Web Settings → Account → Two-step sign-in: error in place of the section's content.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.newCodes": "Make new recovery codes",
+  "@web.settings.twoStep.newCodes": {
+    "description": "Web Settings → Account → Two-step sign-in: button that replaces the recovery codes, and that dialog's title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.newCodesDialog.description": "Your old recovery codes stop working as soon as the new ones are made.",
+  "@web.settings.twoStep.newCodesDialog.description": {
+    "description": "Web Settings → Account → Two-step sign-in: text of the dialog that makes new recovery codes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.off": "Two-step sign-in is off. Your password alone signs you in.",
+  "@web.settings.twoStep.off": {
+    "description": "Web Settings → Account → Two-step sign-in: status while it is off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.on": "Two-step sign-in is on.",
+  "@web.settings.twoStep.on": {
+    "description": "Web Settings → Account → Two-step sign-in: status while it is on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.onSince": "Authenticator app set up {date}",
+  "@web.settings.twoStep.onSince": {
+    "description": "Web Settings → Account → Two-step sign-in: detail line under the status. {date}: a date, already formatted.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.replace": "Use a different app",
+  "@web.settings.twoStep.replace": {
+    "description": "Web Settings → Account → Two-step sign-in: button that replaces the authenticator app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.replaceDialog.description": "Your current app keeps working until the new one is set up. Your recovery codes stay the same.",
+  "@web.settings.twoStep.replaceDialog.description": {
+    "description": "Web Settings → Account → Two-step sign-in: text of the dialog that replaces the authenticator app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.replaceDialog.title": "Use a different authenticator app",
+  "@web.settings.twoStep.replaceDialog.title": {
+    "description": "Web Settings → Account → Two-step sign-in: title of the dialog that replaces the authenticator app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.codeLabel": "6-digit code from the app",
+  "@web.settings.twoStep.scan.codeLabel": {
+    "description": "Web Settings → Account → Two-step sign-in: label of the code field in the setup dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.copyKey": "Copy key",
+  "@web.settings.twoStep.scan.copyKey": {
+    "description": "Web Settings → Account → Two-step sign-in: button that copies the setup key.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.description": "Add an account in your authenticator app and scan this QR code.",
+  "@web.settings.twoStep.scan.description": {
+    "description": "Web Settings → Account → Two-step sign-in: text of the setup dialog's second step.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.expired": "That setup ran out of time, so nothing was changed. Enter your password to start again.",
+  "@web.settings.twoStep.scan.expired": {
+    "description": "Web Settings → Account → Two-step sign-in: error after the setup expired.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.keyCopied": "Key copied",
+  "@web.settings.twoStep.scan.keyCopied": {
+    "description": "Web Settings → Account → Two-step sign-in: toast after the setup key was copied.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.openApp": "Open an authenticator app on this device",
+  "@web.settings.twoStep.scan.openApp": {
+    "description": "Web Settings → Account → Two-step sign-in: link under the QR code, for a person who is setting this up on the phone that has the app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.qrLabel": "QR code for your authenticator app",
+  "@web.settings.twoStep.scan.qrLabel": {
+    "description": "Web Settings → Account → Two-step sign-in: screen reader label of the QR code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.switch": "Switch to this app",
+  "@web.settings.twoStep.scan.switch": {
+    "description": "Web Settings → Account → Two-step sign-in: button that finishes replacing the authenticator app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.title": "Connect your app",
+  "@web.settings.twoStep.scan.title": {
+    "description": "Web Settings → Account → Two-step sign-in: title of the setup dialog's second step.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.turnOn": "Turn on two-step sign-in",
+  "@web.settings.twoStep.scan.turnOn": {
+    "description": "Web Settings → Account → Two-step sign-in: button that finishes the setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.typeKey": "Can’t scan it? Enter this key in the app instead:",
+  "@web.settings.twoStep.scan.typeKey": {
+    "description": "Web Settings → Account → Two-step sign-in: text above the setup key.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.working": "Checking…",
+  "@web.settings.twoStep.scan.working": {
+    "description": "Web Settings → Account → Two-step sign-in: button while the setup is being finished.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.scan.wrong": "That code didn’t work. Wait for the app to show a new code and enter that one. If it keeps failing, check that the time on your phone is right.",
+  "@web.settings.twoStep.scan.wrong": {
+    "description": "Web Settings → Account → Two-step sign-in: error for a wrong code in the setup dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.setUp": "Set up two-step sign-in",
+  "@web.settings.twoStep.setUp": {
+    "description": "Web Settings → Account → Two-step sign-in: button that opens the setup, and the setup dialog's title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.setup.effectAudiobookshelf": "Audiobookshelf apps can no longer sign in with your password.",
+  "@web.settings.twoStep.setup.effectAudiobookshelf": {
+    "description": "Web Settings → Account → Two-step sign-in: list item, what changes when it is turned on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.setup.effectDevices": "Your other devices are signed out, and you sign in on them again. This browser stays signed in.",
+  "@web.settings.twoStep.setup.effectDevices": {
+    "description": "Web Settings → Account → Two-step sign-in: list item, what changes when it is turned on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.setup.effectJellyfin": "Jellyfin apps no longer accept your password. Use Quick Connect in the app instead.",
+  "@web.settings.twoStep.setup.effectJellyfin": {
+    "description": "Web Settings → Account → Two-step sign-in: list item, what changes when it is turned on. Quick Connect is a Jellyfin feature name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.setup.effectOldApps": "Silo apps that haven’t been updated yet have to sign in through the browser.",
+  "@web.settings.twoStep.setup.effectOldApps": {
+    "description": "Web Settings → Account → Two-step sign-in: list item, what changes when it is turned on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.setup.effects": "When you turn it on",
+  "@web.settings.twoStep.setup.effects": {
+    "description": "Web Settings → Account → Two-step sign-in: heading above the list of what changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.setup.intro": "You need an authenticator app: an app on your phone that shows a new 6-digit code every 30 seconds. Google Authenticator and Microsoft Authenticator are two free ones.",
+  "@web.settings.twoStep.setup.intro": {
+    "description": "Web Settings → Account → Two-step sign-in: text at the start of the setup dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.title": "Two-step sign-in",
+  "@web.settings.twoStep.title": {
+    "description": "Web Settings → Account → Two-step sign-in: heading of the section, and the setting's name in the settings search.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.turnOff": "Turn off",
+  "@web.settings.twoStep.turnOff": {
+    "description": "Web Settings → Account → Two-step sign-in: button that turns two-step sign-in off, and the confirm button in its dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.turnOffDialog.description": "Your password alone will sign you in again. Your authenticator app and recovery codes stop working for this server.",
+  "@web.settings.twoStep.turnOffDialog.description": {
+    "description": "Web Settings → Account → Two-step sign-in: text of the dialog that turns it off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.twoStep.turnOffDialog.title": "Turn off two-step sign-in?",
+  "@web.settings.twoStep.turnOffDialog.title": {
+    "description": "Web Settings → Account → Two-step sign-in: title of the dialog that turns it off.",
     "x-platforms": [
       "web"
     ]
