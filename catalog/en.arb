@@ -165270,6 +165270,147 @@
       "web"
     ]
   },
+  "web.auth.appSignIn.cancel": "Cancel and return to the app",
+  "@web.auth.appSignIn.cancel": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): button that stops the sign-in and goes back to the app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.canceled": "The app was not signed in. If it didn’t open, use the button below. You can then close this page.",
+  "@web.auth.appSignIn.canceled": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): message after the person canceled. The button below it is “Open the app”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.continueAs": "Continue as {username}",
+  "@web.auth.appSignIn.continueAs": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): button that signs the app in to the account this browser uses. {username}: the account's username.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.description": "The Silo app is asking to sign in on this server. Only go on if you started this in the app yourself.",
+  "@web.auth.appSignIn.description": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): under the heading, before the person signs in.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.differentAccount": "Use a different account",
+  "@web.auth.appSignIn.differentAccount": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): button that shows the username and password form instead of the account this browser uses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.documentTitle": "Sign in to the app",
+  "@web.auth.appSignIn.documentTitle": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): browser tab title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.done": "The app is finishing the sign-in. If it didn’t open, use the button below. You can then close this page.",
+  "@web.auth.appSignIn.done": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): message after a successful sign-in. The button below it is “Open the app”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.doneTitle": "Return to the app",
+  "@web.auth.appSignIn.doneTitle": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): heading once the browser has been sent back to the app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.ended": "This sign-in has expired or was already used. Go back to the Silo app and start the sign-in there again.",
+  "@web.auth.appSignIn.ended": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): message when the page's sign-in is unknown, expired or used, or was opened in another browser.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.endedTitle": "Start again in the app",
+  "@web.auth.appSignIn.endedTitle": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): heading when this sign-in is over.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.enterPassword": "This browser’s sign-in can’t be used for the app. Enter your username and password.",
+  "@web.auth.appSignIn.enterPassword": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): message above the password form when the server refused to use this browser's session.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.failed": "Silo couldn’t sign you in. Check your connection and try again.",
+  "@web.auth.appSignIn.failed": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): message when a step failed for a reason with no message of its own.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.loadFailed": "Silo couldn’t open this sign-in. Check your connection and try again.",
+  "@web.auth.appSignIn.loadFailed": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): message when the page could not reach the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.loading": "Opening the sign-in page",
+  "@web.auth.appSignIn.loading": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): spoken label of the loading spinner.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.openApp": "Open the app",
+  "@web.auth.appSignIn.openApp": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): button that goes back to the app when the browser did not do so by itself.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.signedInAs": "This browser is signed in as <name>{username}</name>. Use this account in the app?",
+  "@web.auth.appSignIn.signedInAs": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): question when the browser already has a session. <name> makes the username bold. {username}: the account's username.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.stepTitle": "Enter your code",
+  "@web.auth.appSignIn.stepTitle": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): heading while the page asks for the authenticator code or a recovery code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appSignIn.title": "Sign in to {server}",
+  "@web.auth.appSignIn.title": {
+    "description": "Web page where an app sends the browser to sign in (/login/app): heading. {server}: the server's name.",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.auth.card.rememberedIt": "Remembered it? <link>Sign in</link>",
   "@web.auth.card.rememberedIt": {
     "description": "Web password reset pages: line under the card; <link> marks the link to the sign-in page.",
