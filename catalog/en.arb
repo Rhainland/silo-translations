@@ -168233,7 +168233,7 @@
       }
     }
   },
-  "web.home.rows.profilePage.resetDescriptionOff": "{page_kind, select, home {Your Home goes back to the server’s rows from when you turned updates off.} other {Your {page} page goes back to the server’s rows for that page, without your changes.}}",
+  "web.home.rows.profilePage.resetDescriptionOff": "{page_kind, select, home {Your Home goes back to the server’s rows from when you turned updates off.} other {Your {page} page goes back to the server’s rows from when you turned updates off. A library added since then gets the server’s current rows.}}",
   "@web.home.rows.profilePage.resetDescriptionOff": {
     "description": "Web: Settings > Home Screen: text of the dialog that drops everything this profile changed on one page, while \"Get updates from the server\" is off. {page_kind}: home (Home), or other (a library page). {page}: the library's name.",
     "x-platforms": [
@@ -168511,6 +168511,13 @@
         "type": "String"
       }
     }
+  },
+  "web.home.rows.restore.resetHelpKept": "Profiles that turned off server updates go back to the server’s rows from then.",
+  "@web.home.rows.restore.resetHelpKept": {
+    "description": "Web: admin restore-defaults dialog: second line under the reset-profiles switch while it is on. A profile can turn off \"Get updates from the server\" on Settings > Home Screen; the reset then gives it the server's rows from that moment, not the restored defaults.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.home.rows.restore.resetHelpOff": "Profiles keep rows they added. What they hid or renamed on the old rows no longer applies.",
   "@web.home.rows.restore.resetHelpOff": {
