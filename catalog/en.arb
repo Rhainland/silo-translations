@@ -80893,9 +80893,9 @@
       "web"
     ]
   },
-  "web.admin.common.adminUserSignIn.twoStep.resetDone": "Two-step sign-in was reset for {username}.",
+  "web.admin.common.adminUserSignIn.twoStep.resetDone": "Two-step sign-in was reset for {username}. Silo emailed them about it.",
   "@web.admin.common.adminUserSignIn.twoStep.resetDone": {
-    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: status after the reset. {username}: the account's username.",
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: status after the reset when Silo emailed the person about it. {username}: the account's username.",
     "placeholders": {
       "username": {
         "type": "String"
@@ -80907,7 +80907,7 @@
   },
   "web.admin.common.adminUserSignIn.twoStep.resetDoneNoEmail": "Two-step sign-in was reset for {username}. Silo couldn’t email them about it, so tell them yourself.",
   "@web.admin.common.adminUserSignIn.twoStep.resetDoneNoEmail": {
-    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: status after the reset. {username}: the account's username, when the email that tells the person wasn’t sent.",
+    "description": "Web admin Users page, a person's Sign-in tab, Two-step sign-in card: status after the reset when Silo couldn’t email the person about it. {username}: the account's username.",
     "placeholders": {
       "username": {
         "type": "String"
