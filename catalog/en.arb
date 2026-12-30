@@ -138761,6 +138761,13 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.passwordsOff.reason.secondFactor": "Two-step sign-in is on",
+  "@web.admin.settings.signIn.passwordsOff.reason.secondFactor": {
+    "description": "Web admin, Sign-in settings page: label beside an account in the confirmation before turning password sign-in off, saying it uses two-step sign-in (email matching never connects such accounts).",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.passwordsOff.sessions": "This doesn't sign anyone out. People who are already signed in stay signed in, their API keys keep working, and they can still approve new devices. To sign someone out, end their sessions from their page in <link>Users</link>.",
   "@web.admin.settings.signIn.passwordsOff.sessions": {
     "description": "Web admin, Sign-in settings page: note in the confirmation before turning password sign-in off. Turning it off ends no session: people already signed in stay signed in until they sign out or an admin ends their sessions, their personal API keys keep working, and they can still approve sign-ins on new devices. <link> wraps a link to the admin Users page.",
