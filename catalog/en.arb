@@ -51390,6 +51390,227 @@
       "android"
     ]
   },
+  "signIn.twoStep.back": "Back to sign-in",
+  "@signIn.twoStep.back": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): button that leaves the step and returns to the username and password.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.checking": "Checking…",
+  "@signIn.twoStep.checking": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): button while the code is being checked.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.fresh.canceled": "Nothing was changed, because no code was entered.",
+  "@signIn.twoStep.fresh.canceled": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): neutral note after the person closed the step without a code.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.fresh.description": "Silo asks for a code before an action like this. After that, it carries on with what you were doing.",
+  "@signIn.twoStep.fresh.description": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): text under the title when the app asks for a code before a sensitive action.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.fresh.title": "Confirm it’s you",
+  "@signIn.twoStep.fresh.title": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): title when the app asks for a code before a sensitive action.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.noMethod": "This app can’t ask for the second step this account uses. Update the app, or sign in on this server’s website.",
+  "@signIn.twoStep.noMethod": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): error when the account only has kinds of second step this version of the app doesn't know.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.recovery.empty": "Enter a recovery code.",
+  "@signIn.twoStep.recovery.empty": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): error when the recovery code field is empty.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.recovery.hint": "Enter one of the codes you saved when you turned on two-step sign-in. Each code works once.",
+  "@signIn.twoStep.recovery.hint": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): text above the recovery code field.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.recovery.label": "Recovery code",
+  "@signIn.twoStep.recovery.label": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): label of the recovery code field.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.recovery.mayWork": "If you saved recovery codes, one of them may still work.",
+  "@signIn.twoStep.recovery.mayWork": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): follows “Too many tries…” when authenticator codes are refused for a while.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.recovery.use": "Use a recovery code instead",
+  "@signIn.twoStep.recovery.use": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): button that switches from the authenticator code to a recovery code.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.recovery.used": "That recovery code is used up. If you lost your phone or have a new one, set up an authenticator app again on this server’s website, under Settings.",
+  "@signIn.twoStep.recovery.used": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): message after signing in with a recovery code. The apps can't set up an authenticator app themselves.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.recovery.wrong": "That recovery code didn’t work. Check it for typing mistakes, or use another one. Each code works once.",
+  "@signIn.twoStep.recovery.wrong": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): error for a wrong or already used recovery code.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.startAgain": "That took too long, or there were too many wrong codes. Enter your password again.",
+  "@signIn.twoStep.startAgain": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): error on the password form after the step ended.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.submit": "Continue",
+  "@signIn.twoStep.submit": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): button that sends the code.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.title": "Two-step sign-in",
+  "@signIn.twoStep.title": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): title of the step.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.tooMany": "Too many tries. Try again at {time}.",
+  "@signIn.twoStep.tooMany": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): error after too many wrong codes. {time}: the clock time from which another try is allowed, already formatted.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.tooManyLater": "Too many tries. Try again later.",
+  "@signIn.twoStep.tooManyLater": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): error after too many wrong codes, when the wait isn't known.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.totp.format": "Enter the 6 digits your app shows.",
+  "@signIn.twoStep.totp.format": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): error when what was typed isn't a 6-digit code. \"Your app\" is the authenticator app.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.totp.hint": "Open your authenticator app and enter the code it shows for this server.",
+  "@signIn.twoStep.totp.hint": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): text above the code field.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.totp.label": "6-digit code",
+  "@signIn.twoStep.totp.label": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): label of the field for the authenticator app's code.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.totp.use": "Use your authenticator app instead",
+  "@signIn.twoStep.totp.use": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): button that switches from the recovery code back to the authenticator code.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.totp.wrong": "That code didn’t work. Wait until your app shows a new code, then enter that one. If it keeps failing, check that your phone sets its date and time automatically.",
+  "@signIn.twoStep.totp.wrong": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): error for a wrong or already used code. \"Your app\" is the authenticator app.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "signIn.twoStep.unreachable": "Silo couldn’t check the code. Check your connection and try again.",
+  "@signIn.twoStep.unreachable": {
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): error when the server didn't answer.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "signIn.useDifferentServer": "Use a different server",
   "@signIn.useDifferentServer": {
     "description": "Android phone sign-in screen: action on the server chip at the top that goes back to choosing or entering a server. Apple (iPhone, iPad, Mac): same menu item on the sign-in screen's server chip.",
