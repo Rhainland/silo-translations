@@ -17314,9 +17314,9 @@
   "@error.capability_unsupported": {
     "description": "Error message shown when the server answers with the v2 problem type `capability_unsupported` (server title: \"Capability unsupported\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
-  "error.challenge_invalid": "That took too long, or there were too many wrong codes. Sign in again.",
+  "error.challenge_invalid": "This sign-in attempt is no longer valid. Start again.",
   "@error.challenge_invalid": {
-    "description": "Error message shown when the server answers with the v2 problem type `challenge_invalid` (server title: \"Sign-in challenge invalid\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+    "description": "Error message shown when the server answers with the v2 problem type `challenge_invalid` (server title: \"Challenge invalid\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
   "error.client_upgrade_required": "Update this app to keep using this server.",
   "@error.client_upgrade_required": {
@@ -17594,9 +17594,9 @@
   "@error.rate_limited": {
     "description": "Error message shown when the server answers with the v2 problem type `rate_limited` (server title: \"Rate limited\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
-  "error.recent_second_factor_required": "Nothing was changed. Silo needs a code from your authenticator app first.",
+  "error.recent_second_factor_required": "Nothing was changed. Silo first needs a code from your authenticator app, or a recovery code.",
   "@error.recent_second_factor_required": {
-    "description": "Error message shown when the server answers with the v2 problem type `recent_second_factor_required` (server title: \"Recent second step required\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+    "description": "Error message shown when the server answers with the v2 problem type `recent_second_factor_required` (server title: \"Recent second factor required\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
   "error.recent_sign_in_required": "Sign in again, then try again right away.",
   "@error.recent_sign_in_required": {
@@ -17612,11 +17612,11 @@
   },
   "error.second_factor_required": "This account uses two-step sign-in. You need a code to continue.",
   "@error.second_factor_required": {
-    "description": "Error message shown when the server answers with the v2 problem type `second_factor_required` (server title: \"Second sign-in step required\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+    "description": "Error message shown when the server answers with the v2 problem type `second_factor_required` (server title: \"Second factor required\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
   "error.second_factor_unavailable": "Silo can’t check the codes for this account any more. Ask an administrator of this server to reset its two-step sign-in.",
   "@error.second_factor_unavailable": {
-    "description": "Error message shown when the server answers with the v2 problem type `second_factor_unavailable` (server title: \"Second sign-in step unavailable\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+    "description": "Error message shown when the server answers with the v2 problem type `second_factor_unavailable` (server title: \"Second factor unavailable\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
   "error.session_expired": "Your session expired. Sign in again.",
   "@error.session_expired": {
@@ -51515,7 +51515,7 @@
   },
   "signIn.twoStep.submit": "Continue",
   "@signIn.twoStep.submit": {
-    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): button that sends the code.",
+    "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): button that sends the code. Also the button that goes on after the notice that a recovery code is used up.",
     "x-platforms": [
       "apple",
       "android",
@@ -165553,7 +165553,7 @@
   },
   "web.auth.appSignIn.documentTitle": "Sign in to the app",
   "@web.auth.appSignIn.documentTitle": {
-    "description": "Web page where an app sends the browser to sign in (/login/app): browser tab title.",
+    "description": "Web page where an app sends the browser to sign in (/login/app): browser tab title, and the heading when the page can’t reach the server.",
     "x-platforms": [
       "web"
     ]
@@ -167112,7 +167112,7 @@
   },
   "web.auth.secondFactor.fresh.canceled": "Nothing was changed, because no code was entered.",
   "@web.auth.secondFactor.fresh.canceled": {
-    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): error on the page behind the dialog, after the dialog was closed without a code.",
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): neutral note on the page behind the dialog, after the dialog was closed without a code.",
     "x-platforms": [
       "web"
     ]
@@ -167133,7 +167133,7 @@
   },
   "web.auth.secondFactor.lostBoth": "No phone and no recovery codes? Ask an administrator of this server to reset your two-step sign-in. If you run this server yourself, run <code>{command}</code> on it.",
   "@web.auth.secondFactor.lostBoth": {
-    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): help text for a person who can’t enter any code. Also shown in Settings → Account when no recovery codes are left. {command}: a command to type, not translated.",
+    "description": "Web, the step that asks for a code after the password (sign-in page, and a dialog before sensitive changes): help text for a person who can’t enter any code. Also shown in Settings → Account when no recovery codes are left. <code>…</code> marks the command, which stays as it is. {command}: a command to type, not translated.",
     "placeholders": {
       "command": {
         "type": "String"
