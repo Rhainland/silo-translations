@@ -51413,8 +51413,7 @@
     "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): neutral note after the person closed the step without a code.",
     "x-platforms": [
       "apple",
-      "android",
-      "roku"
+      "android"
     ]
   },
   "signIn.twoStep.fresh.description": "Silo asks for a code before an action like this. After that, it carries on with what you were doing.",
@@ -51422,8 +51421,7 @@
     "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): text under the title when the app asks for a code before a sensitive action.",
     "x-platforms": [
       "apple",
-      "android",
-      "roku"
+      "android"
     ]
   },
   "signIn.twoStep.fresh.title": "Confirm it’s you",
@@ -51431,8 +51429,7 @@
     "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): title when the app asks for a code before a sensitive action.",
     "x-platforms": [
       "apple",
-      "android",
-      "roku"
+      "android"
     ]
   },
   "signIn.twoStep.noMethod": "This app can’t ask for the second step this account uses. Update the app, or sign in on this server’s website.",
