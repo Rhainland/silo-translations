@@ -217477,7 +217477,7 @@
       "web"
     ]
   },
-  "web.settings.twoStep.setup.effectOldApps": "Silo apps that haven’t been updated yet have to sign in through the browser.",
+  "web.settings.twoStep.setup.effectOldApps": "On a phone, tablet or computer, Silo apps that haven’t been updated yet have to sign in through the browser.",
   "@web.settings.twoStep.setup.effectOldApps": {
     "description": "Web Settings → Account → Two-step sign-in: list item, what changes when it is turned on.",
     "x-platforms": [
@@ -217515,18 +217515,6 @@
   "web.settings.twoStep.setup.phoneApps": "Silo apps that haven’t been updated yet won’t be able to sign in with your password, because this server has no public address. Update them first, or ask an administrator of this server to set one.",
   "@web.settings.twoStep.setup.phoneApps": {
     "description": "Web Settings → Account → Two-step sign-in: warning before it is turned on, on a server without a public address. It is only about Silo apps from before two-step sign-in, which can't ask for the code themselves.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.settings.twoStep.setup.phoneAppsCode": "Silo apps that haven’t been updated yet won’t be able to sign in with your password, because this server has no public address. Update them first, or use “{button}” on this page instead.",
-  "@web.settings.twoStep.setup.phoneAppsCode": {
-    "description": "Web Settings → Account → Two-step sign-in: warning before it is turned on, on a server without a public address. It is only about Silo apps from before two-step sign-in, which can't ask for the code themselves. {button}: the text of that button, already translated.",
-    "placeholders": {
-      "button": {
-        "type": "String"
-      }
-    },
     "x-platforms": [
       "web"
     ]
