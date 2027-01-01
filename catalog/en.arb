@@ -51390,6 +51390,15 @@
       "android"
     ]
   },
+  "signIn.twoStep.approveOnPhone": "Or open Silo on your phone or tablet and approve there.",
+  "@signIn.twoStep.approveOnPhone": {
+    "description": "TV apps (Apple TV, Android TV, Roku), the step that asks for a code after the password: line of text below the code field, shown while nearby phones and tablets can see this TV. The person can open the Silo app there and approve the sign-in instead of entering a code.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "signIn.twoStep.back": "Back to sign-in",
   "@signIn.twoStep.back": {
     "description": "Apps, the step that asks for a code after the password (sign-in, and before a sensitive action such as approving a TV): button that leaves the step and returns to the username and password.",
